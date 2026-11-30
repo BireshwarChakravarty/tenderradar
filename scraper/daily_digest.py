@@ -12,7 +12,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 from dates import days_until, now_ist
-from notify import email_page, email_section, send_email, send_telegram, telegram_message
+from notify import email_page, email_section, send_email, send_telegram, send_whatsapp, telegram_message
 from relevance import is_recommended
 from store import load_published
 
@@ -49,6 +49,8 @@ def run() -> None:
     send_telegram(telegram_message(f"☀️ TenderRadar · {date_str}\n{summary}",
                                    [("⏰ Closing this week", g["closing"]),
                                     ("✨ New since yesterday", g["new"])]))
+    send_whatsapp(f"Morning digest, {now_ist().day} {now_ist():%b}: {summary}",
+                  [("Closing this week", g["closing"]), ("New since yesterday", g["new"])])
 
 
 if __name__ == "__main__":

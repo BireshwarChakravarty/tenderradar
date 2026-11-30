@@ -74,10 +74,17 @@ def main() -> None:
         if age is None or age > MAX_VERIFY_AGE_HOURS:
             problems.append(f"{t.id}: last verified {t.verified_at or 'never'}")
 
-    first = cppp.fetch(cppp.LIST)
-    last = max(1, -(-cppp.total_tenders(first) // 10))
+    try:
+        first = cppp.fetch(cppp.LIST)
+    except cppp.SourceUnavailable as e:
+        # CPPP tenders can't be re-verified either, so they drop off the site within the window;
+        # nothing wrong can be shown. Report it and carry on with the rest of the audit.
+        first = None
+        log.warning("CPPP sample skipped: %s", e)
+        print(f"::warning title=CPPP unavailable::{e}", flush=True)
+    last = max(1, -(-cppp.total_tenders(first) // 10)) if first else 0
     n = int(os.getenv("AUDIT_PAGES") or 60)
-    pages = sorted(set(range(2, min(last, 10) + 1)) | set(random.sample(range(2, last + 1), min(n, last - 1))))
+    pages = sorted(set(range(2, min(last, 10) + 1)) | set(random.sample(range(2, last + 1), min(n, last - 1)))) if last > 1 else []
     log.info("Re-reading %d of %d CPPP list pages", len(pages) + 1, last)
 
     def get(p):
@@ -86,7 +93,7 @@ def main() -> None:
         except cppp.SourceUnavailable as e:
             return p, e
 
-    htmls = [(1, first)]
+    htmls = [(1, first)] if first else []
     failed = 0
     with ThreadPoolExecutor(3) as pool:
         for p, h in pool.map(get, pages):

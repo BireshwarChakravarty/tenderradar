@@ -23,6 +23,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
+import ai_scorer
 import cppp
 import store as store_mod
 import tenderdetail
@@ -80,7 +81,14 @@ def run() -> int:
 
     results, errors = collect(state, full, store, rejected)
     if errors:
-        run_info.update(ok=False, error=" | ".join(errors)[:300])
+        # One source down is a warning (the others still publish); none read is a failure
+        run_info["source_errors"] = [e[:200] for e in errors]
+        run_info["error"] = " | ".join(errors)[:300]
+        if not results:
+            run_info["ok"] = False
+        else:
+            for e in errors:
+                print(f"::warning title=Source unavailable::{e}", flush=True)
 
     if results:
         now = iso_now()
@@ -120,6 +128,11 @@ def run() -> int:
     if unscored:
         log.info("Scoring %d tenders…", len(unscored))
         run_info["scored"] = score(unscored)
+        if ai_scorer.problem:
+            # Nothing new can be published until this is fixed, so the run fails and the owner is emailed
+            run_info.update(ok=False, ai_error=f"AI assessment stopped: {ai_scorer.problem}",
+                            error=(f"AI assessment stopped: {ai_scorer.problem}. "
+                                   + run_info.get("error", ""))[:300])
 
     run_info["finished"] = iso_now()
     report = save(store, run_info, state)

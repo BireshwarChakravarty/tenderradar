@@ -84,7 +84,19 @@ EMAIL_ENABLED  = bool(SMTP_USER and SMTP_PASS and ALERT_EMAIL_TO)
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID", "")
-TELEGRAM_ENABLED   = bool(TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)
+TELEGRAM_ENABLED   = bool(TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)   # TELEGRAM_CHAT_ID: one or more, comma-separated
+
+# WhatsApp Business Platform (Meta Cloud API). WHATSAPP_TO is comma-separated:
+# phone numbers with country code (919812345678), and "group:<GROUP_ID>" for a
+# group (needs an Official Business Account). Every message uses the approved
+# utility template WHATSAPP_TEMPLATE; see README for its wording.
+WHATSAPP_TOKEN           = os.getenv("WHATSAPP_TOKEN", "")
+WHATSAPP_PHONE_NUMBER_ID = os.getenv("WHATSAPP_PHONE_NUMBER_ID", "")
+WHATSAPP_TO              = os.getenv("WHATSAPP_TO", "")
+WHATSAPP_TEMPLATE        = os.getenv("WHATSAPP_TEMPLATE") or "tenderradar_alert"
+WHATSAPP_LANG            = os.getenv("WHATSAPP_LANG") or "en"
+WHATSAPP_API             = os.getenv("WHATSAPP_API") or "https://graph.facebook.com/v27.0"
+WHATSAPP_ENABLED         = bool(WHATSAPP_TOKEN and WHATSAPP_PHONE_NUMBER_ID and WHATSAPP_TO)
 
 # ── Files ─────────────────────────────────────────────────────────────
 # Only the published file lives in docs/, so GitHub Pages serves it next to the dashboard.
