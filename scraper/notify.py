@@ -1,18 +1,21 @@
 """
-TenderRadar: email and Telegram delivery, plus the shared message templates
-used by alerts.py (new tenders) and daily_digest.py (morning summary).
+TenderRadar: email, Telegram and WhatsApp delivery, plus the shared message
+templates used by alerts.py (new tenders) and daily_digest.py (morning summary).
 """
 import html
 import json
 import logging
 import smtplib
+import urllib.error
 import urllib.parse
 import urllib.request
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
-from config import (ALERT_EMAIL_TO, DASHBOARD_URL, EMAIL_ENABLED, SMTP_HOST, SMTP_PASS,
-                    SMTP_PORT, SMTP_USER, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_ENABLED)
+from config import (ALERT_EMAIL_TO, DASHBOARD_URL, EMAIL_ENABLED, SMTP_HOST, SMTP_PASS, SMTP_PORT,
+                    SMTP_USER, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_ENABLED, WHATSAPP_API,
+                    WHATSAPP_ENABLED, WHATSAPP_LANG, WHATSAPP_PHONE_NUMBER_ID, WHATSAPP_TEMPLATE,
+                    WHATSAPP_TO, WHATSAPP_TOKEN)
 from dates import days_until, from_str
 from models import Tender
 
@@ -174,38 +177,166 @@ def telegram_line(t: Tender) -> str:
             f"  {score}{E(fmt_closing(t.deadline))}{value}")
 
 
+TELEGRAM_LIMIT = 4096        # characters per message, after entities are parsed
+
+
 def telegram_message(heading: str, sections: list[tuple[str, list[Tender]]], limit: int = 8) -> str:
+    """
+    Whole lines only: a message cut mid-way could split an HTML tag, and Telegram
+    rejects the entire message when its markup doesn't parse.
+    """
+    footer = f'\n<a href="{E(DASHBOARD_URL)}">Open dashboard →</a>' if DASHBOARD_URL else ""
+    budget = TELEGRAM_LIMIT - 200 - len(footer)      # room for the "...and N more" lines
     parts = [f"<b>{E(heading)}</b>"]
+    used = len(parts[0])
     for title, tenders in sections:
         if not tenders:
             continue
-        parts.append(f"\n<b>{E(title)}</b>" if title else "")
-        parts += [telegram_line(t) for t in tenders[:limit]]
-        if len(tenders) > limit:
-            parts.append(f"<i>…and {len(tenders) - limit} more</i>")
-    if DASHBOARD_URL:
-        parts.append(f'\n<a href="{E(DASHBOARD_URL)}">Open dashboard →</a>')
-    text = "\n".join(parts)
-    return text if len(text) <= 4000 else text[:3990] + "…"
+        if title:
+            parts.append(f"\n<b>{E(title)}</b>")
+            used += len(parts[-1]) + 1
+        shown = 0
+        for t in tenders[:limit]:
+            line = telegram_line(t)
+            if used + len(line) + 1 > budget:
+                break
+            parts.append(line)
+            used += len(line) + 1
+            shown += 1
+        if len(tenders) > shown:
+            parts.append(f"<i>…and {len(tenders) - shown} more</i>")
+            used += len(parts[-1]) + 1
+    return "\n".join(parts) + footer
+
+
+def chat_ids(raw: str) -> list[str]:
+    return [c.strip() for c in (raw or "").split(",") if c.strip()]
 
 
 def send_telegram(text: str) -> bool:
+    """Sends to every chat in TELEGRAM_CHAT_ID. True if at least one chat got it."""
     if not TELEGRAM_ENABLED:
         log.info("Telegram not configured, skipping")
         return False
-    data = urllib.parse.urlencode({
-        "chat_id": TELEGRAM_CHAT_ID, "text": text,
-        "parse_mode": "HTML", "disable_web_page_preview": "true",
-    }).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage", data=data)
+    sent = 0
+    for chat in chat_ids(TELEGRAM_CHAT_ID):
+        fields = {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+        if DASHBOARD_URL:
+            fields["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": "Open dashboard", "url": DASHBOARD_URL}]]})
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+                                     data=urllib.parse.urlencode(fields).encode())
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                body = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            body = safe_json(e)
+        except (OSError, ValueError) as e:
+            log.error("Telegram to chat %s failed: %s", _mask(chat), e)
+            continue
+        if body.get("ok"):
+            sent += 1
+        else:
+            log.error("Telegram rejected the message for chat %s: %s", _mask(chat), body.get("description", "no reason given"))
+    if sent:
+        log.info("Telegram message sent to %d of %d chats", sent, len(chat_ids(TELEGRAM_CHAT_ID)))
+    return sent > 0
+
+
+def safe_json(e) -> dict:
     try:
-        with urllib.request.urlopen(req, timeout=15) as r:
-            ok = json.loads(r.read()).get("ok")
-    except (OSError, ValueError) as e:
-        log.error("Telegram failed: %s", e)
+        return json.loads(e.read())
+    except (OSError, ValueError):
+        return {"description": f"HTTP {e.code}"}
+
+
+def _mask(s: str) -> str:
+    """Enough of an ID or phone number to tell recipients apart in a public log."""
+    s = str(s)
+    return ("…" + s[-4:]) if len(s) > 4 else s
+
+
+# ── WhatsApp ──────────────────────────────────────────────────────────
+# Business-initiated WhatsApp messages must use a template Meta has approved.
+# TenderRadar's template (utility category) has three body variables:
+#   {{1}} the heading, {{2}} the tenders in brief, {{3}} the dashboard link.
+# Template variables can't contain line breaks, so {{2}} is a single line.
+
+WA_PARAM_LIMIT = 700
+
+
+def _clip(s: str, n: int) -> str:
+    s = " ".join((s or "").split())
+    return s if len(s) <= n else s[:n - 1].rstrip() + "…"
+
+
+def whatsapp_brief(sections: list[tuple[str, list[Tender]]], limit: int = 5) -> str:
+    """One line: '1) PR agency for Bihar Samvad Samiti: fit 8.5 Bid, Tue 8 Dec · 8 days left. 2) …'"""
+    items, total = [], 0
+    for title, tenders in sections:
+        total += len(tenders)
+        for t in tenders:
+            if len(items) >= limit:
+                break
+            score = f"fit {t.score:.1f} {t.recommendation}".strip() if t.score is not None else ""
+            bits = ", ".join(x for x in (score, fmt_closing(t.deadline), fmt_inr(t.value_inr)) if x)
+            items.append(f"{len(items) + 1}) {_clip(title_of(t), 90)}: {bits}.")
+    text = " ".join(items)
+    if total > len(items):
+        text += f" Plus {total - len(items)} more."
+    return _clip(text, WA_PARAM_LIMIT) or "No tenders."
+
+
+def whatsapp_recipients(raw: str) -> list[tuple[str, str]]:
+    """[("individual", "919812345678"), ("group", "<group id>")] from WHATSAPP_TO."""
+    out = []
+    for r in (raw or "").split(","):
+        r = r.strip()
+        if r.lower().startswith("group:"):
+            out.append(("group", r.split(":", 1)[1].strip()))
+        elif r:
+            out.append(("individual", "".join(ch for ch in r if ch.isdigit())))
+    return [(k, v) for k, v in out if v]
+
+
+def whatsapp_payload(kind: str, to: str, heading: str, brief: str) -> dict:
+    return {
+        "messaging_product": "whatsapp", "recipient_type": kind, "to": to, "type": "template",
+        "template": {"name": WHATSAPP_TEMPLATE, "language": {"code": WHATSAPP_LANG}, "components": [
+            {"type": "body", "parameters": [
+                {"type": "text", "text": _clip(heading, 120)},
+                {"type": "text", "text": brief},
+                {"type": "text", "text": DASHBOARD_URL or "the TenderRadar dashboard"},
+            ]}]},
+    }
+
+
+def send_whatsapp(heading: str, sections: list[tuple[str, list[Tender]]]) -> bool:
+    """Sends the template to every recipient in WHATSAPP_TO. True if at least one accepted it."""
+    if not WHATSAPP_ENABLED:
+        log.info("WhatsApp not configured, skipping")
         return False
-    if not ok:
-        log.error("Telegram API rejected the message")
-        return False
-    log.info("Telegram message sent")
-    return True
+    brief = whatsapp_brief(sections)
+    recipients = whatsapp_recipients(WHATSAPP_TO)
+    sent = 0
+    for kind, to in recipients:
+        req = urllib.request.Request(
+            f"{WHATSAPP_API}/{WHATSAPP_PHONE_NUMBER_ID}/messages",
+            data=json.dumps(whatsapp_payload(kind, to, heading, brief)).encode(),
+            headers={"Authorization": f"Bearer {WHATSAPP_TOKEN}", "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                body = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            body = safe_json(e)
+        except (OSError, ValueError) as e:
+            log.error("WhatsApp to %s %s failed: %s", kind, _mask(to), e)
+            continue
+        if body.get("messages"):
+            sent += 1
+        else:
+            err = body.get("error", {})
+            log.error("WhatsApp rejected the message for %s %s: %s", kind, _mask(to),
+                      err.get("message") or body.get("description") or "no reason given")
+    if sent:
+        log.info("WhatsApp message accepted for %d of %d recipients", sent, len(recipients))
+    return sent > 0
