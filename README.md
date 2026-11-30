@@ -11,12 +11,15 @@ dashboard, email and Telegram.
 
 ## What it does
 
-- **Discovers** new tenders on the Central Public Procurement Portal (CPPP), which lists open
-  tenders from central ministries, PSUs and state e-procurement portals, several times a day.
+- **Discovers** new tenders several times a day from three sources: the Central Public
+  Procurement Portal (CPPP), which lists open tenders from central ministries, PSUs and state
+  e-procurement portals; the Government e-Marketplace (GeM) bids that CPPP lists; and
+  TenderDetail.com, which adds state, municipal, university and PSU portals that CPPP doesn't
+  carry. When the same tender appears in more than one, the official listing is kept.
 - **Screens out** what is never a fit, such as goods supply, civil works and auctions.
 - **Assesses** every remaining tender with AI: a plain-English headline, a fit score, a
   Bid / Watch / Skip recommendation, and notes on fit, risk and eligibility.
-- **Verifies** every published tender against the source twice a day, and publishes only tenders
+- **Verifies** every published tender against its source at least once a day, and publishes only tenders
   that are open, current and confirmed. A tender the source stops listing comes down within
   36 hours.
 - **Alerts** the team when a strong new match appears, and sends a morning digest of what is
@@ -36,14 +39,15 @@ Anything that fails a check is held back, never shown. Contradictory values are 
 than displayed, and the dashboard hides any tender that passes its closing date between updates.
 
 An independent audit runs every night. It re-checks every published tender against these rules,
-re-reads a sample of the source with a second, separate parser, and compares closing dates. If a
+re-reads a sample of the sources (CPPP with a second, separate parser, and TenderDetail notice
+pages), and compares closing dates. If a
 single date disagrees, the audit fails and the repository owner is notified by email.
 
 ## Architecture
 
 ```
 GitHub Actions   every 4 hours   discover, verify, assess, publish, alert
-                                 (every listing re-read twice a day)
+                                 (every listing re-read about once a day)
                  08:00 IST       morning digest
                  03:47 IST       independent audit of published data
 GitHub Pages     dashboard (docs/), reading only the published data

@@ -1,10 +1,8 @@
 name: TenderRadar Daily Digest
 
 on:
-  # ON HOLD since 24 Oct 2026: schedule removed so nothing runs automatically.
-  # To resume, restore:
-  #   schedule:
-  #   - cron: '30 2 * * *'       # 8:00 AM IST
+  schedule:
+    - cron: '30 2 * * *'       # 8:00 AM IST
   workflow_dispatch: {}
 
 permissions:
