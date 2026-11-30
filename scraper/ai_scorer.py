@@ -121,8 +121,14 @@ def _describe(t: Tender) -> str:
     return "\n".join(lines)
 
 
+# Why the last score() call stopped early, for the run report ("" when it didn't)
+problem = ""
+
+
 def score(tenders: list[Tender]) -> int:
     """Assess each tender in place. Returns how many were scored."""
+    global problem
+    problem = ""
     client = _client()
     if client is None:
         if tenders:
@@ -146,9 +152,16 @@ def score(tenders: list[Tender]) -> int:
                 output_format=Assessment,
             )
         except anthropic.AuthenticationError:
+            problem = "the Anthropic API key was rejected"
             log.error("Anthropic API key rejected, stopping AI scoring for this run")
             break
         except anthropic.APIError as e:
+            # The account itself can't be used: every further call would fail the same way
+            if "credit balance" in str(e).lower() or isinstance(e, anthropic.PermissionDeniedError):
+                problem = ("the Anthropic account has run out of credit" if "credit" in str(e).lower()
+                           else "the Anthropic account is not permitted to use the API")
+                log.error("%s; stopping AI scoring for this run (%d tenders wait)", problem.capitalize(), len(tenders) - i + 1)
+                break
             log.warning("[%d/%d] %s: API error, will retry next run: %s", i, len(tenders), t.id, e)
             continue
 

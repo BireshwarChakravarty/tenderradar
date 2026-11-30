@@ -71,12 +71,42 @@ GitHub Pages     dashboard (docs/), reading only the published data
    | `ANTHROPIC_API_KEY` | AI assessment | Yes |
    | `COMPANY_KNOWLEDGE` | Private company profile used for assessment | Yes |
    | `SMTP_USER`, `SMTP_PASS`, `ALERT_EMAIL_TO` | Email alerts and digest (Gmail App Password) | For email |
-   | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Telegram alerts | For Telegram |
+   | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Telegram alerts; the chat ID can list several chats, comma-separated | For Telegram |
+   | `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_TO` | WhatsApp alerts and digest (see below) | For WhatsApp |
    | `MIN_RELEVANCE_SCORE` | Score treated as recommended (default 6.0) | No |
 
 3. **First run:** Actions, TenderRadar Scraper, Run workflow. The first run reads the whole
    source list, which takes one or two runs of up to 90 minutes; later runs take about half an
    hour each.
+
+### WhatsApp
+
+WhatsApp messages go through Meta's WhatsApp Business Platform (Cloud API), which only allows
+a business to start a conversation with an approved message template.
+
+1. In Meta Business Suite, create a WhatsApp Business account and add a phone number that is
+   not used in the WhatsApp app. Note its **Phone number ID**.
+2. Create a system user with the `whatsapp_business_messaging` permission and generate a
+   permanent access token: this is `WHATSAPP_TOKEN`.
+3. In WhatsApp Manager, create a template named `tenderradar_alert`, category **Utility**,
+   language **English**, with this body:
+
+   ```
+   TenderRadar: {{1}}
+
+   {{2}}
+
+   Full details on the dashboard: {{3}}
+   ```
+
+   Example values for approval: `2 new tenders worth a look`, `1) PR agency for Bihar Samvad
+   Samiti: fit 8.5 Bid, Tue 8 Dec · 8 days left.`, `https://example.com/`.
+4. Set `WHATSAPP_TO` to the recipients, comma-separated: phone numbers with the country code
+   (`919812345678`), and `group:<GROUP_ID>` for a WhatsApp group. Groups need an Official
+   Business Account and hold up to 8 people; each recipient is billed per message at Meta's
+   utility rate.
+
+Optional: `WHATSAPP_TEMPLATE` and `WHATSAPP_LANG` if the template has another name or language.
 
 ## Operations
 
@@ -86,6 +116,7 @@ GitHub Pages     dashboard (docs/), reading only the published data
 | Audit run fails | A published date no longer matches its source | Usually corrected by the next update; check the audit log |
 | Dashboard says an update didn't finish | The latest run stopped early | Data shown is still verified; check Actions |
 | No email | Gmail rejected the login | Use an App Password; check spam |
+| No WhatsApp message | Meta rejected it (reason in the run log) | Check the template is approved and the token is valid |
 
 GitHub pauses scheduled workflows in repositories with no activity for 60 days. Re-enable them
 from the Actions tab if that happens.
@@ -100,11 +131,13 @@ python scraper/main.py
 python -m http.server -d docs                          # dashboard at http://localhost:8000
 ```
 
-## Data source
+## Data sources
 
-Tender data comes from the Central Public Procurement Portal (eprocure.gov.in), Government of
-India, and is shown with the source acknowledged. Only its public tender list is read, at a
-measured pace; search forms and anything behind a captcha are never used.
+Tender data comes from the Central Public Procurement Portal (eprocure.gov.in) and the
+Government e-Marketplace bids it lists, Government of India, and from TenderDetail.com. Each is
+shown with the source acknowledged. Only public listing and notice pages are read, at a measured
+pace and within each site's robots.txt; search forms and anything behind a captcha or bot check
+are never used.
 
 ---
 

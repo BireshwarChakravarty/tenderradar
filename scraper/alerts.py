@@ -1,14 +1,16 @@
 """
 TenderRadar: instant alerts.
 
-Runs after each scrape. Sends one email and one Telegram message listing the
-recommended open tenders that haven't been alerted yet, best fit first.
+Runs after each scrape. Sends one email, one Telegram message and one WhatsApp
+message listing the recommended open tenders that haven't been alerted yet,
+best fit first.
 """
 import logging
 import sys
 
-from config import EMAIL_ENABLED, TELEGRAM_ENABLED
-from notify import email_page, email_section, send_email, send_telegram, telegram_message
+from config import EMAIL_ENABLED, TELEGRAM_ENABLED, WHATSAPP_ENABLED
+from notify import (email_page, email_section, send_email, send_telegram, send_whatsapp,
+                    telegram_message)
 from relevance import is_recommended
 from store import load_alerted, load_published, save_alerted
 
@@ -33,10 +35,11 @@ def run() -> None:
     sent_email = send_email(subject, email_page(f"{n} new {noun} worth a look", sub,
                                                 email_section("New matches", fresh)))
     sent_tg = send_telegram(telegram_message(f"🔔 {n} new {noun} worth a look", [("", fresh)]))
+    sent_wa = send_whatsapp(f"{n} new {noun} worth a look", [("", fresh)])
 
     # Mark as alerted only if something actually went out (or nothing is configured,
     # so we don't pile up a backlog that floods the first message once it is).
-    if sent_email or sent_tg or not (EMAIL_ENABLED or TELEGRAM_ENABLED):
+    if sent_email or sent_tg or sent_wa or not (EMAIL_ENABLED or TELEGRAM_ENABLED or WHATSAPP_ENABLED):
         save_alerted(alerted | {t.id for t in fresh})
         log.info("Marked %d tenders as alerted.", n)
 
