@@ -1,26 +1,1076 @@
 {
- "checked_at": "2026-11-30T11:24:22Z",
- "published": 1,
- "held_back": 302,
+ "checked_at": "2026-11-30T11:45:06Z",
+ "published": 75,
+ "held_back": 233,
  "held_reasons": {
+  "not relevant (fit under 3)": 35,
+  "not relevant (goods, works or auction)": 132,
+  "no closing date stated": 4,
+  "not yet assessed": 2,
   "closed": 96,
   "not re-verified recently": 96,
-  "not relevant (goods, works or auction)": 25,
-  "not relevant (fit under 3)": 10,
-  "no closing date stated": 4,
-  "never verified against the source": 2,
-  "not yet assessed": 203
+  "never verified against the source": 2
  },
  "fields_fixed": 0,
  "ai_text_reset": 0,
  "held": [
+  {
+   "id": "td-58776784",
+   "title": "Bids Are invited for E-Content Service Subscription Based Model - Is Code As Per Tender; Websites; Yes - Renewal Online ",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58450515",
+   "title": "Bids Are invited for Procurement Of Aws Cloud Services",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58509846",
+   "title": "Bids Are invited for Cyber Security Audit - Engagement Of Cert-In Empanelled Auditor For Conducting Vulnerability Assess",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58646641",
+   "title": "Tender For For Construction And Maintenance For Five Years Of The Works (List Of Schemes Shall Be Displayed In The Websi",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58727183",
+   "title": "Tender Of Labour Work For Capital And Maintenance And Any Scheme Work For Ht/Lt Line & Tc Under Limbdi Rural, Limbdi Tow",
+   "deadline": "",
+   "reasons": [
+    "no closing date stated",
+    "not yet assessed"
+   ]
+  },
+  {
+   "id": "td-58683275",
+   "title": "Bids Are invited for Facility Management Services - Lumpsum Based - Rrate Contract For Supply Of Rfid Injectable Microch",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58646829",
+   "title": "Tender For Construction And Maintenance For Five Years Of The Works (List Of Schemes Shall Be Displayed In The Website P",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58770037",
+   "title": "Bids Are invited for E-Content Service Subscription Based Model - Database Jstor Archive Journal And Primary Collection;",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58557243",
+   "title": "Tender For Periodic Maintenance Of One Maruti Ciaz Diesel Car (Up 64 Aa 4077) Including Head Lamp Assemblies & Rear Powe",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58550494",
+   "title": "Ttps – Mech.Ii – Bm – Full Reconditioning Of Worn Out Coal Nozzle Tips Released From Unit V Boiler During 2026 - 2027 Ov",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58421976",
+   "title": "Bids Are invited for Managed Services For Cloud ( Beyond Meity List) - Virtual Private Cloud (Vpc); Cloud Provisioning S",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58550491",
+   "title": "Ttps – Mech.Ii – Bm – Complete Overhauling And Reconditioning Of Radial Drilling Machine (Hmt Make /Type Rm 62) Availabl",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58187849",
+   "title": "Bids Are Invited For Procurement Of Lifting Tools And Tackles - Shackles , M Pulley Block, Chain, Rope, Fibre, Sling Wir",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58483114",
+   "title": "Bids Are invited for Mobile Application - Designed For Field Enumerators To Conduct Door To Door Surveys Housing Listing",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58610507",
+   "title": "Tender for Selection of System Integrator for establishment of Command Control Centre, Sub Command Centres including Web",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58689292",
+   "title": "Tender For Selection Of System Integrator For Establishment Of Command & Control Centre, Sub Command Centres Including W",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58754088",
+   "title": "Tender For Rates Of Different Type Of Plantation / Nursery / Display Board / Construction Related Materials Of Vb-G Ram ",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58754087",
+   "title": "Tender For Rates Of Different Type Of Plantation / Nursery / Display Board / Construction Related Materials Of Vb-G Ram ",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58698170",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Pipulberia-Ii Under Tamluk Development Block",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58698169",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-I Under Tamluk Development Block (",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58698201",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-Ii Under Tamluk Development Block (",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58698167",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-I Under Tamluk Development Block (W",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58698192",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-Ii Under Tamluk Development Block ",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58018367",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Under Vb-G Ram G Works For Sidhi-Jamra Gp Under Joypur Development",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58689830",
+   "title": "Tender For Material Procurement Under Vb-G Ram G Scheme For 08 (Eight) Gram Panchayats Under Haringhata Development Bloc",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58676417",
+   "title": "Tender For Selection Of Suppliers Of Material Items For Implementation Of Vbgramg Schemes All Area Of Sahapur Gram Panch",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58401921",
+   "title": "Bids Are invited for Upha Development Works At Anjengo Fort At Anjnego Thiruvananthapuram Dist Keralam",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58712596",
+   "title": "Tender For Supply Of Departmental Library Books 1 Advanced Accounting(Vol 1) 2 Advanced Accounting(Vol Ii) 3 Management ",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58600874",
+   "title": "Tenders For The Selection Of An Agency For The Installation, Operation, And Management Of A Digital Out-Of-Home (Dooh) A",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58580988",
+   "title": "Tender For Request For Bids For The Selection Of An Agency For Installation, Operation And Management Of A Digital Out-O",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58779273",
+   "title": "Corrigendum : Supply Of Supply of Vinyl Films (Polymeric Calendared graphic Film option-A) for advertising on Exterior o",
+   "deadline": "2026-12-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58582285",
+   "title": "Tender For Selection Of Advertising Agency For Publication Of Mfl’S Recruitment Notifications For One Year With Extensio",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58709459",
+   "title": "Bids Are invited for Custom Bid For Services - Hiring Of Services For Placing Of Various Advertising Banners, Flexes At ",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58676080",
+   "title": "Tender For Empanelment Of Advertising Agencies For Supply Of Catering Disposables, Railneer Bottles Labels, Other Permis",
+   "deadline": "2026-12-15",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58322598",
+   "title": "Tender For Tender For Licensing Of Space For Advertising Media On Median Of Priority Corridor Of Uttar Pradesh Metro Rai",
+   "deadline": "2026-12-10",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58780262",
+   "title": "Tender for Bot Aadhaar 09 Site (Gantry, T-Gantry, Unipol) Advertising Work",
+   "deadline": "2026-12-14",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58713750",
+   "title": "Tender For The Collection Of Advertising And Publicity-Related Charges",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58738588",
+   "title": "Tender For Expression Of Interest For Selection Of Empanelled System Integrator Of Bsnl To Establish A Centralized Ai Cc",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58772561",
+   "title": "Bids Are invited for Manpower Outsourcing Services - Fixed Remuneration - Admin; Team Leader; As Per Rfp , Manpower Outs",
+   "deadline": "2026-12-18",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58609103",
+   "title": "Tender For Providing Interior Works And It Infrastructure Works For Customer Care Centre, Booking / Enquiry Office, Tnhb",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58612229",
+   "title": "Expression Of Interest For Providing Of Professional Social Media Management Agency",
+   "deadline": "",
+   "reasons": [
+    "no closing date stated",
+    "not yet assessed"
+   ]
+  },
+  {
+   "id": "td-58773062",
+   "title": "Tender for RATE CONTRACT OF VARIOUS PRINTING, BINDING AND FINISHED GOODS ITEMS",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58710490",
+   "title": "Tender for procurement of printing and iec items for the office of the chief medical officer of health and the secretary",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58715772",
+   "title": "Tender for strengthening of signalling arrangements/infrastructures for dual detection using msdac in parallel to dc tra",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58591678",
+   "title": "Bids Are invited for Bichayat Tentage Light Soundgenerator Services For Shilpgram 2026",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58683682",
+   "title": "Tender For Provide Computer Maintainance Service At V.P. Sajgaon Tal Khalapur Dist Raigad",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58451989",
+   "title": "Bids Are invited for Liquid Nitrogen Vapour Storage System And Cryostorage Related Equipment",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58727165",
+   "title": "Tender For Rehabilitation And Improvement Of Kelavarapalli Dam And Park Under Drip-Ii In Hosur Taluk Of Krishnagiri Dist",
+   "deadline": "2026-12-10",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58452613",
+   "title": "Bids Are invited for Ict Enabled Audio Visual Modernization Of Studio Room",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58498535",
+   "title": "Tender For Wanakbori Thermal Power Station Supply of Operational Technology (OT) Spares for Unit 8 - WTPS, GSECL- 2 tb e",
+   "deadline": "2026-12-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58582688",
+   "title": "Bids Are invited for Purchase Of Total Transformer Monitoring System",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-49223198",
+   "title": "Tender For Drinking Wsp For 1473Vill Of Chittorgarh Pratapgarh Rajsamand Udaipur District From Jakhamdam Under Jjm Pkg2 ",
+   "deadline": "2026-12-10",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58581027",
+   "title": "Tender for equipment for advanced survey, civil & plumbing lab (advanced)",
+   "deadline": "2026-12-18",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58709841",
+   "title": "Tender For Provision Of Electronic Interlocking System With Digital Axle Counter (Msdac) In Station Yard, Along With S&T",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58675577",
+   "title": "Bids Are invited for Procurement Of Provn And Instln Of Biometric Device To Cont Unauth Access",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58420919",
+   "title": "Bids Are invited for Sitc Of Scctv System At Amritsar Airport",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58124593",
+   "title": "Tender For Purchase of 132/33 kV 50 MVA Power Transformer for Project 2026-27 (Variable price) against tender no. ACE(P ",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58395912",
+   "title": "Bids Are invited for Boq Boq",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58751830",
+   "title": "Bids Are invited for Supply Of Books",
+   "deadline": "2026-12-21",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58554663",
+   "title": "Bids Are invited for Drones Components",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58554544",
+   "title": "Bids Are invited for Earthquake Early Warning System On Turnkey Basis",
+   "deadline": "2026-12-31",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58723170",
+   "title": "Bids Are invited for Sitc Of 300 Kva Modular Online Ups System",
+   "deadline": "2026-12-16",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58599110",
+   "title": "Comprehensive AMC of Auto setting type portable VSAT for accident site communication system on A-route ARTs for two year",
+   "deadline": "2026-12-11",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58776342",
+   "title": "Tender For Implementation Of Integrated Computerized Education Using Information & Communication Technology (Ict) In 200",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58776335",
+   "title": "Tender For Implementation Of Integrated Computerized Education Using Information & Communication Technology (Ict) In 559",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58747810",
+   "title": "Comprehensive Annual Maintenance Contract Of SDH Equipment Installed Under Various Projects In The Communication Network",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58335936",
+   "title": "Supply Of Ethernet switches for communication",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58675679",
+   "title": "Bids Are invited for Integrated High Fidelity Audio Communication Presentation System Centralized Av Control Facility",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58322588",
+   "title": "Tender For Provision Of Power Supply & Data Communication For Rvr At Runway-26, Dehradun Airport",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58713377",
+   "title": "Supply Of Ration, Medicine, Clothing Etc. For The Children Residing In The Communication Home, Palamu",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58639289",
+   "title": "Supply Of upply & Installation of Two way Counter Communication System",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58781823",
+   "title": "Short Dated Tender - Bids Are Invited For Lora-Based Situational Awareness And Communication System",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58755924",
+   "title": "Bids Are invited for Active Noise Cancellation (Anc) Featured Headphone For Voice Communication",
+   "deadline": "2026-12-21",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58674887",
+   "title": "Tender For Tender For Special Repair Work Of Communication Route From Nh0-730",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58740542",
+   "title": "Bids Are invited for Conet Communication Protocol Card With Multimode Simplex Fiber Cables",
+   "deadline": "2026-12-21",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58656299",
+   "title": "Bids Are invited for Ntn/Satellite Communication Link Simulation Tool , Xdsp/Adsp-Ai And Data Science Platform , Xdrp-Ai",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58513464",
+   "title": "Tender For Supply Of Digital Trainer Kit For Electronics And Communication Engineering",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58508019",
+   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58752799",
+   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58101128",
+   "title": "Bids Are Invited For Fire Alarm, Plant Communication & Control Paired Cables",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58752533",
+   "title": "Tender For Repair Of Chajjas Of Old Communication Building, Pau, Ludhiana",
+   "deadline": "2026-12-11",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58730141",
+   "title": "Bids Are invited for Wireless Headphones, Earphones And Communication Headsets (Q2)",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58472939",
+   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58745500",
+   "title": "Tender For Purchase Of Water Purifier In Electronics & Communication Engineering",
+   "deadline": "2026-12-09",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58765244",
+   "title": "Supply Of Inter communication Door",
+   "deadline": "2026-12-28",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58500153",
+   "title": "Bids Are invited for Counter Communication System (Q4)",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58754317",
+   "title": "Bids Are invited for Aviation Communication Device",
+   "deadline": "2026-12-18",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58679283",
+   "title": "Bids Are invited for Aviation Communication Device",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58499040",
+   "title": "Bids Are invited for Handset For Communication",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58636033",
+   "title": "Tender For Kasianpurwa Communication Route",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58646781",
+   "title": "Tender For Dhomanhawa Communication Route",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58717679",
+   "title": "Bids Are invited for Desktop Based Programming Hmi Unit, Pr: 20045122, Mat: 2134777",
+   "deadline": "2026-12-10",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58753967",
+   "title": "Regarding Tender No. Pr.35-B, For Electrical Works At Rock Garden And Lily Garden",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58494138",
+   "title": "Bids Are invited for Limestone (Ntpc) , Pr 100279203 Schedule 2 - 20 - Freight Charges",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58638413",
+   "title": "Tender For Annual Plan- Pr No. 112/26-27- Koprakkalam Vayal Road Retarring",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58774517",
+   "title": "Tender For Providing & Laying Sewer Line At Various Places In Payal Pallavi In Pr. No. 35",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58774396",
+   "title": "Tender For Providing And Laying Strom Water Drain Line At Navnath Society In Pr. No. 35 (A)",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58750631",
+   "title": "Tender For Various Development Works At The Bapusaheb Kedari Jaltaram Lake (Pr. Kar. 18)",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58777956",
+   "title": "Tender For Providing & Laying Sewer Line At Kartik Nagar & Various Places In Pr. No. 11",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58774378",
+   "title": "Tender For Providing And Laying Underground Pipeline At New Manish Nagar In Pr. No. 35 (B)",
+   "deadline": "2026-12-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58685804",
+   "title": "Tender For Providing And Fixing I Block And Beautification Of Idgah Parisar At Mominpura In Pr No-8",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58611022",
+   "title": "Regarding Tender No. Pr.28, This Pertains To The Resurfacing Work (Bituminization) Of The Madhil Hing Road",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58685810",
+   "title": "Tender For Providing And Laying Sewer Line Near Hansapuri At Mominpura In Pr No-8D",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58737570",
+   "title": "Bids Are invited for Wafer Type Swing Check Valve (Nrv) -96F485031080-Wfr- Nrv-80 Lft Pr 0.5B Ss , Wafer Type Swing Chec",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58776064",
+   "title": "Bids Are invited for Quick Erect Scaffolding Pr 100283137 Talcher Super Thermal",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58686384",
+   "title": "Tender For Providing And Laying Sewer Line At Mahatma Phule Nagar In Pr. No. 01",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58631296",
+   "title": "Bids Are invited for M3381700015 Pr-60: Complete Pump Assembly, Model: - Pr6",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58676727",
+   "title": "Supply Of SET OF KITS DUP CHK VLV&PR CON",
+   "deadline": "2026-12-14",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58771971",
+   "title": "Bids Are invited for Repair, Maintenance, And Installation Of Plant/ Systems/Equipments (Version 2) - Pr Cell Cgdhq-8, H",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58696046",
+   "title": "Bids Are invited for Pump, High Pressure Jet, Pr: 500Bar, 30Lpm",
+   "deadline": "2026-12-15",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58694012",
+   "title": "Tender For Providing And Laying Sewer Line At Natraj Society In Pr. No. 01",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58740455",
+   "title": "Bids Are invited for Mill Duty Pr. Transducer 0-350 Bar",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58750664",
+   "title": "Tender For Various Development Works At Madhil Netajinagar (Pr. Kar. 18)",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58776063",
+   "title": "Bids Are invited for Bearing Induction Heater[ Mcode- M6235906002 Pr 100282952 North Karanpura Item 10] , Bearing Induct",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58776067",
+   "title": "Bids Are invited for Oil Filtration Machine Pr 100281940 Nabhinagar",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58543227",
+   "title": "Bids Are invited for Dry Chemical Powder Pr 100281404 Vindhyachal",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58575236",
+   "title": "Bids Are invited for Plug Transit 42 Mm B For Body-E As Per Enclosed Annexure Pt-01 , Plug Rear As Pr Enclosed Annexure ",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58314299",
+   "title": "Bids Are invited for Goods Transport Services - Per Mt - Food Grains; As Pr Nit Mtf Rtc Babain To Roorkee; As Pr Nit Mtf",
+   "deadline": "2026-12-04",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58776066",
+   "title": "Bids Are invited for Scissor Lift Pr 100281639 Tanda",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58679325",
+   "title": "Bids Are invited for Dsr Modification Tripod G-Pr",
+   "deadline": "2026-12-14",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58544015",
+   "title": "Bids Are Invited For Scaffolding Material Pr 100278729 Barauni",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58671332",
+   "title": "Bids Are invited for Impellar Assembly (Mcode- M5145906195 Pr- 100280762 Korba Item 10) , Gear Coupling (Mcode- M5145906",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58661728",
+   "title": "Bids Are invited for Air Starting Reducer And Prs Of Pme",
+   "deadline": "2026-12-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58682978",
+   "title": "Supply Of MESALAMINE 1GM SUPPOSITORY/ PR TAB => Limited",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58741715",
+   "title": "Tender For Erection Of Additional 16Mva, 110/11Kv Pr. Tr Bay ( 5Th Pr. Tr, 110/11Kv) At 110/33 -11Kv Velachery Ss",
+   "deadline": "2026-12-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58221592",
+   "title": "Bids Are invited for Fluidising Pad Assembly (Mcode- M5678083038 Pr- Ramagundum Item 10) , Fluidising Stone (Mcode- M567",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58696201",
+   "title": "Bids Are invited for Arm, Beater[ Pr 4203085853]",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58512814",
+   "title": "Supply Of LAMOTRIGINE PR 50 MG TAB => Limited",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58500819",
+   "title": "Bids Are invited for Services - Fixed Remuneration - Others; Deputy Accountant; Graduate , Manpower Outsourcing Services",
+   "deadline": "2026-12-16",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58764049",
+   "title": "Bids Are invited for Printing Books",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58715924",
+   "title": "Tender For To Provide 02 (Two) Nos. Of Service For Group-D Manpower For District Information & Public Relations Officer,",
+   "deadline": "2026-12-03",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
   {
    "id": "cppp-gem-8189828",
    "title": "Sophos XGS 3300– Web Server Protection (Web Application Firewall) Add-on Subscription– 36 Months",
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -30,7 +1080,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -39,7 +1089,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -48,7 +1098,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -57,7 +1107,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -67,7 +1117,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -76,7 +1126,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -85,7 +1135,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -94,7 +1144,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -104,7 +1154,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -113,7 +1163,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -122,7 +1172,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -131,7 +1181,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -141,7 +1191,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -151,7 +1201,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -160,7 +1210,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -170,7 +1220,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -180,7 +1230,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -189,7 +1239,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -198,7 +1248,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -208,7 +1258,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -217,7 +1267,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours",
+    "not re-verified for 915 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -227,7 +1277,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -236,7 +1286,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -245,7 +1295,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -254,7 +1304,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -263,7 +1313,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -272,7 +1322,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -281,7 +1331,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 962 hours"
+    "not re-verified for 963 hours"
    ]
   },
   {
@@ -356,7 +1406,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -365,7 +1415,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -374,7 +1424,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -383,7 +1433,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -401,7 +1451,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -410,7 +1460,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours",
+    "not re-verified for 925 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -439,7 +1489,7 @@
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -448,7 +1498,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -457,7 +1507,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -475,7 +1525,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 924 hours"
+    "not re-verified for 925 hours"
    ]
   },
   {
@@ -512,7 +1562,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -521,7 +1571,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -530,7 +1580,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours",
+    "not re-verified for 939 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -540,7 +1590,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours",
+    "not re-verified for 939 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -550,7 +1600,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -559,7 +1609,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -568,7 +1618,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -577,7 +1627,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -586,7 +1636,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -595,7 +1645,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours"
+    "not re-verified for 939 hours"
    ]
   },
   {
@@ -640,7 +1690,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -649,7 +1699,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -658,7 +1708,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 914 hours"
+    "not re-verified for 915 hours"
    ]
   },
   {
@@ -676,7 +1726,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours",
+    "not re-verified for 939 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -686,7 +1736,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 938 hours",
+    "not re-verified for 939 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -696,7 +1746,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -705,7 +1755,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -715,7 +1765,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -763,7 +1813,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -772,7 +1822,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -781,7 +1831,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -821,7 +1871,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -831,7 +1881,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -840,7 +1890,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -849,7 +1899,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -858,7 +1908,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -875,7 +1925,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours"
+    "not re-verified for 1145 hours"
    ]
   },
   {
@@ -884,7 +1934,7 @@
    "deadline": "2026-11-09",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -894,7 +1944,7 @@
    "deadline": "2026-10-31",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -904,7 +1954,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -914,7 +1964,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -924,7 +1974,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -934,1634 +1984,32 @@
    "deadline": "2026-11-13",
    "reasons": [
     "closed",
-    "not re-verified for 1144 hours",
+    "not re-verified for 1145 hours",
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58341523",
-   "title": "Request For Proposal (RFP) For The Selection Of A Public Relations (PR) Agency For Bihar Samvad Samiti, Information And ",
-   "deadline": "2026-12-08",
+   "id": "td-58783825",
+   "title": "Bids Are Invited For Winch Pr 100282914 North Karanpura",
+   "deadline": "2026-12-12",
    "reasons": [
-    "not yet assessed"
+    "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58567527",
-   "title": "Tender For Empanelment Of National & International Public Relations, Global Media Outreach And Strategic Communications ",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58578408",
-   "title": "Tender For Request For Empanelmentof National & International Public Relations, Global Media Outreach And Strategic Comm",
+   "id": "td-58784551",
+   "title": "Bids Are Invited For Pr 100280192 00010 M4801164756 Tube, Strt, As, A213- T91, 51Mm, 7.1Mm, 4-7M , Pr 100280192 00020 M4",
    "deadline": "2026-12-11",
    "reasons": [
-    "not yet assessed"
+    "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58366554",
-   "title": "Tender For Selection Of A Public Relations Agency For Media Management, News Tracking And Monitoring, Content Developmen",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58715924",
-   "title": "Tender For To Provide 02 (Two) Nos. Of Service For Group-D Manpower For District Information & Public Relations Officer,",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58764049",
-   "title": "Bids Are invited for Printing Books",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58500819",
-   "title": "Bids Are invited for Services - Fixed Remuneration - Others; Deputy Accountant; Graduate , Manpower Outsourcing Services",
-   "deadline": "2026-12-16",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58769990",
-   "title": "Bids Are invited for Hiring Of Pr Agency",
-   "deadline": "2026-12-19",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58769915",
-   "title": "Bids Are invited for Hiring Of Pr Agency",
-   "deadline": "2026-12-11",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58370898",
-   "title": "Bids Are invited for Hiring Of Pr Agency",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58512814",
-   "title": "Supply Of LAMOTRIGINE PR 50 MG TAB => Limited",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58696201",
-   "title": "Bids Are invited for Arm, Beater[ Pr 4203085853]",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58221592",
-   "title": "Bids Are invited for Fluidising Pad Assembly (Mcode- M5678083038 Pr- Ramagundum Item 10) , Fluidising Stone (Mcode- M567",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58741715",
-   "title": "Tender For Erection Of Additional 16Mva, 110/11Kv Pr. Tr Bay ( 5Th Pr. Tr, 110/11Kv) At 110/33 -11Kv Velachery Ss",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58682978",
-   "title": "Supply Of MESALAMINE 1GM SUPPOSITORY/ PR TAB => Limited",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58661728",
-   "title": "Bids Are invited for Air Starting Reducer And Prs Of Pme",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58671332",
-   "title": "Bids Are invited for Impellar Assembly (Mcode- M5145906195 Pr- 100280762 Korba Item 10) , Gear Coupling (Mcode- M5145906",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58544015",
-   "title": "Bids Are Invited For Scaffolding Material Pr 100278729 Barauni",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58679325",
-   "title": "Bids Are invited for Dsr Modification Tripod G-Pr",
-   "deadline": "2026-12-14",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776066",
-   "title": "Bids Are invited for Scissor Lift Pr 100281639 Tanda",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58314299",
-   "title": "Bids Are invited for Goods Transport Services - Per Mt - Food Grains; As Pr Nit Mtf Rtc Babain To Roorkee; As Pr Nit Mtf",
-   "deadline": "2026-12-04",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58575236",
-   "title": "Bids Are invited for Plug Transit 42 Mm B For Body-E As Per Enclosed Annexure Pt-01 , Plug Rear As Pr Enclosed Annexure ",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58543227",
-   "title": "Bids Are invited for Dry Chemical Powder Pr 100281404 Vindhyachal",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776067",
-   "title": "Bids Are invited for Oil Filtration Machine Pr 100281940 Nabhinagar",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776063",
-   "title": "Bids Are invited for Bearing Induction Heater[ Mcode- M6235906002 Pr 100282952 North Karanpura Item 10] , Bearing Induct",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58750664",
-   "title": "Tender For Various Development Works At Madhil Netajinagar (Pr. Kar. 18)",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58740455",
-   "title": "Bids Are invited for Mill Duty Pr. Transducer 0-350 Bar",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58694012",
-   "title": "Tender For Providing And Laying Sewer Line At Natraj Society In Pr. No. 01",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58696046",
-   "title": "Bids Are invited for Pump, High Pressure Jet, Pr: 500Bar, 30Lpm",
-   "deadline": "2026-12-15",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58771971",
-   "title": "Bids Are invited for Repair, Maintenance, And Installation Of Plant/ Systems/Equipments (Version 2) - Pr Cell Cgdhq-8, H",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58676727",
-   "title": "Supply Of SET OF KITS DUP CHK VLV&PR CON",
-   "deadline": "2026-12-14",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58631296",
-   "title": "Bids Are invited for M3381700015 Pr-60: Complete Pump Assembly, Model: - Pr6",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58686384",
-   "title": "Tender For Providing And Laying Sewer Line At Mahatma Phule Nagar In Pr. No. 01",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776064",
-   "title": "Bids Are invited for Quick Erect Scaffolding Pr 100283137 Talcher Super Thermal",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58737570",
-   "title": "Bids Are invited for Wafer Type Swing Check Valve (Nrv) -96F485031080-Wfr- Nrv-80 Lft Pr 0.5B Ss , Wafer Type Swing Chec",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58685810",
-   "title": "Tender For Providing And Laying Sewer Line Near Hansapuri At Mominpura In Pr No-8D",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58611022",
-   "title": "Regarding Tender No. Pr.28, This Pertains To The Resurfacing Work (Bituminization) Of The Madhil Hing Road",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58685804",
-   "title": "Tender For Providing And Fixing I Block And Beautification Of Idgah Parisar At Mominpura In Pr No-8",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774378",
-   "title": "Tender For Providing And Laying Underground Pipeline At New Manish Nagar In Pr. No. 35 (B)",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58777956",
-   "title": "Tender For Providing & Laying Sewer Line At Kartik Nagar & Various Places In Pr. No. 11",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58750631",
-   "title": "Tender For Various Development Works At The Bapusaheb Kedari Jaltaram Lake (Pr. Kar. 18)",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774396",
-   "title": "Tender For Providing And Laying Strom Water Drain Line At Navnath Society In Pr. No. 35 (A)",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774517",
-   "title": "Tender For Providing & Laying Sewer Line At Various Places In Payal Pallavi In Pr. No. 35",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58638413",
-   "title": "Tender For Annual Plan- Pr No. 112/26-27- Koprakkalam Vayal Road Retarring",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58494138",
-   "title": "Bids Are invited for Limestone (Ntpc) , Pr 100279203 Schedule 2 - 20 - Freight Charges",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58753967",
-   "title": "Regarding Tender No. Pr.35-B, For Electrical Works At Rock Garden And Lily Garden",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58717679",
-   "title": "Bids Are invited for Desktop Based Programming Hmi Unit, Pr: 20045122, Mat: 2134777",
+   "id": "td-58783385",
+   "title": "Bids Are invited for Demand Of Signal Store",
    "deadline": "2026-12-10",
    "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58646781",
-   "title": "Tender For Dhomanhawa Communication Route",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58636033",
-   "title": "Tender For Kasianpurwa Communication Route",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58499040",
-   "title": "Bids Are invited for Handset For Communication",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58679283",
-   "title": "Bids Are invited for Aviation Communication Device",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58754317",
-   "title": "Bids Are invited for Aviation Communication Device",
-   "deadline": "2026-12-18",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58500153",
-   "title": "Bids Are invited for Counter Communication System (Q4)",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58642029",
-   "title": "Tender for Tender for Tender For Direct Communication Route",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58765244",
-   "title": "Supply Of Inter communication Door",
-   "deadline": "2026-12-28",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58745500",
-   "title": "Tender For Purchase Of Water Purifier In Electronics & Communication Engineering",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58472939",
-   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58730141",
-   "title": "Bids Are invited for Wireless Headphones, Earphones And Communication Headsets (Q2)",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58752533",
-   "title": "Tender For Repair Of Chajjas Of Old Communication Building, Pau, Ludhiana",
-   "deadline": "2026-12-11",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58101128",
-   "title": "Bids Are Invited For Fire Alarm, Plant Communication & Control Paired Cables",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58752799",
-   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58508019",
-   "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58513464",
-   "title": "Tender For Supply Of Digital Trainer Kit For Electronics And Communication Engineering",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58656299",
-   "title": "Bids Are invited for Ntn/Satellite Communication Link Simulation Tool , Xdsp/Adsp-Ai And Data Science Platform , Xdrp-Ai",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58740542",
-   "title": "Bids Are invited for Conet Communication Protocol Card With Multimode Simplex Fiber Cables",
-   "deadline": "2026-12-21",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58674887",
-   "title": "Tender For Tender For Special Repair Work Of Communication Route From Nh0-730",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58755924",
-   "title": "Bids Are invited for Active Noise Cancellation (Anc) Featured Headphone For Voice Communication",
-   "deadline": "2026-12-21",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58781823",
-   "title": "Short Dated Tender - Bids Are Invited For Lora-Based Situational Awareness And Communication System",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58639289",
-   "title": "Supply Of upply & Installation of Two way Counter Communication System",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58713377",
-   "title": "Supply Of Ration, Medicine, Clothing Etc. For The Children Residing In The Communication Home, Palamu",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58322588",
-   "title": "Tender For Provision Of Power Supply & Data Communication For Rvr At Runway-26, Dehradun Airport",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58675679",
-   "title": "Bids Are invited for Integrated High Fidelity Audio Communication Presentation System Centralized Av Control Facility",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58335936",
-   "title": "Supply Of Ethernet switches for communication",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58387196",
-   "title": "Tender For Selection Of Agency For Iec Activites, Citizen Voice And Communication, Documention For Swachh Survekshan",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58747810",
-   "title": "Comprehensive Annual Maintenance Contract Of SDH Equipment Installed Under Various Projects In The Communication Network",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776335",
-   "title": "Tender For Implementation Of Integrated Computerized Education Using Information & Communication Technology (Ict) In 559",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776342",
-   "title": "Tender For Implementation Of Integrated Computerized Education Using Information & Communication Technology (Ict) In 200",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58499428",
-   "title": "Tender For Request For Proposal (Rfp) For Selection Of Agency For Providing Various Services Under Implementation Of Int",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58499427",
-   "title": "Tender For Request For Proposal (Rfp) For Selection Of Agency For Providing Various Services Under Implementation Of Int",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58646006",
-   "title": "Tender For Expression Of Interest Document For Selection Of A Prebid Partner For Providing Various Services Under Implem",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58518824",
-   "title": "Tender For For Selection Of An Agency For Integrated 3 Nos. Citizen Facilitation Centre (Cfc), Doorstep Delivery Of Muni",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58599110",
-   "title": "Comprehensive AMC of Auto setting type portable VSAT for accident site communication system on A-route ARTs for two year",
-   "deadline": "2026-12-11",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58723170",
-   "title": "Bids Are invited for Sitc Of 300 Kva Modular Online Ups System",
-   "deadline": "2026-12-16",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58554544",
-   "title": "Bids Are invited for Earthquake Early Warning System On Turnkey Basis",
-   "deadline": "2026-12-31",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58554663",
-   "title": "Bids Are invited for Drones Components",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58751830",
-   "title": "Bids Are invited for Supply Of Books",
-   "deadline": "2026-12-21",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58395912",
-   "title": "Bids Are invited for Boq Boq",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58124593",
-   "title": "Tender For Purchase of 132/33 kV 50 MVA Power Transformer for Project 2026-27 (Variable price) against tender no. ACE(P ",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58420919",
-   "title": "Bids Are invited for Sitc Of Scctv System At Amritsar Airport",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58675577",
-   "title": "Bids Are invited for Procurement Of Provn And Instln Of Biometric Device To Cont Unauth Access",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58709841",
-   "title": "Tender For Provision Of Electronic Interlocking System With Digital Axle Counter (Msdac) In Station Yard, Along With S&T",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58581027",
-   "title": "Tender for equipment for advanced survey, civil & plumbing lab (advanced)",
-   "deadline": "2026-12-18",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-49223198",
-   "title": "Tender For Drinking Wsp For 1473Vill Of Chittorgarh Pratapgarh Rajsamand Udaipur District From Jakhamdam Under Jjm Pkg2 ",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58582688",
-   "title": "Bids Are invited for Purchase Of Total Transformer Monitoring System",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58498535",
-   "title": "Tender For Wanakbori Thermal Power Station Supply of Operational Technology (OT) Spares for Unit 8 - WTPS, GSECL- 2 tb e",
-   "deadline": "2026-12-04",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58751087",
-   "title": "Tender For Effective Implementation Of Public Awareness Program Under Iec And Cb Component Under Swachh Bharat Abhiyan A",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58452613",
-   "title": "Bids Are invited for Ict Enabled Audio Visual Modernization Of Studio Room",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58727165",
-   "title": "Tender For Rehabilitation And Improvement Of Kelavarapalli Dam And Park Under Drip-Ii In Hosur Taluk Of Krishnagiri Dist",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58451989",
-   "title": "Bids Are invited for Liquid Nitrogen Vapour Storage System And Cryostorage Related Equipment",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58683682",
-   "title": "Tender For Provide Computer Maintainance Service At V.P. Sajgaon Tal Khalapur Dist Raigad",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58591678",
-   "title": "Bids Are invited for Bichayat Tentage Light Soundgenerator Services For Shilpgram 2026",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58715772",
-   "title": "Tender for strengthening of signalling arrangements/infrastructures for dual detection using msdac in parallel to dc tra",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58512193",
-   "title": "Bids Are invited for Dglp Re 13",
-   "deadline": "2026-12-04",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58710490",
-   "title": "Tender for procurement of printing and iec items for the office of the chief medical officer of health and the secretary",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58773062",
-   "title": "Tender for RATE CONTRACT OF VARIOUS PRINTING, BINDING AND FINISHED GOODS ITEMS",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58483913",
-   "title": "Tender For Selection Of An Agency For Social Media Management For Hci Colombo",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58612229",
-   "title": "Expression Of Interest For Providing Of Professional Social Media Management Agency",
-   "deadline": "",
-   "reasons": [
-    "no closing date stated",
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58772900",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Management-Aspirant Outreach, Digital Promotion, Student Engagement",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58609103",
-   "title": "Tender For Providing Interior Works And It Infrastructure Works For Customer Care Centre, Booking / Enquiry Office, Tnhb",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58657852",
-   "title": "Tender For Selection Of Agencies For Communication Management Using Media & Social Media Platforms; Citizens Outreach & ",
-   "deadline": "2026-12-21",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58754290",
-   "title": "Tender For Manage Official Social Media Accounts And Create Photos, Videos, Short Videos, And Posters When Requested By ",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58753118",
-   "title": "Tender For Bids To Create And Manage Social Media Accounts In The MunicipalityS Name For One Year To Share Its Activitie",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58211422",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Content Response And Content Moderation, Response",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774875",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Content Response And Content Moderation, Campaign",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58772379",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Content Response And Content Moderation, Campaign",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58517960",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Content Response And Content Moderation, Basic Re",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58484816",
-   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Basic Reporting And Analytics, Campaign Managemen",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58235613",
-   "title": "Tender For Establishment, Supply And Implementation Of A Centralized E-Command Centre Comprising An Agentic-Ai-Enabled U",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58688840",
-   "title": "Bids Are invited for Hiring Of Multimedia Creative Consultants - Manpower Based - Chief Consultant; Off Site; Postgradua",
-   "deadline": "2026-12-14",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58772561",
-   "title": "Bids Are invited for Manpower Outsourcing Services - Fixed Remuneration - Admin; Team Leader; As Per Rfp , Manpower Outs",
-   "deadline": "2026-12-18",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58634936",
-   "title": "Corrigendum Tender For Engagement Of Agency For Providing Digital Marketing And Creative Services",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58633290",
-   "title": "Corrigendum Tender For Request For Proposal (Rfp) For Engagement Of Agency For Providing Digital Marketing And Creative ",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58633260",
-   "title": "Corrigendum : Tender for Services of Digital Marketing, Creative Media and Video Production Agency for a period of one y",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58676081",
-   "title": "Tender For Notice Inviting Tender For Design Development Implementation And Maintenance Of Csez Space And Infrastructure",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58738588",
-   "title": "Tender For Expression Of Interest For Selection Of Empanelled System Integrator Of Bsnl To Establish A Centralized Ai Cc",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58630489",
-   "title": "Tender For Nit For For Empanelment Of Advertising Agencies",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58713750",
-   "title": "Tender For The Collection Of Advertising And Publicity-Related Charges",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58780262",
-   "title": "Tender for Bot Aadhaar 09 Site (Gantry, T-Gantry, Unipol) Advertising Work",
-   "deadline": "2026-12-14",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58643654",
-   "title": "Tender For Selection Of An Integrated Advertising, Branding, periodical renewal And Media Buying Agency For Internationa",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58322598",
-   "title": "Tender For Tender For Licensing Of Space For Advertising Media On Median Of Priority Corridor Of Uttar Pradesh Metro Rai",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58676080",
-   "title": "Tender For Empanelment Of Advertising Agencies For Supply Of Catering Disposables, Railneer Bottles Labels, Other Permis",
-   "deadline": "2026-12-15",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58709459",
-   "title": "Bids Are invited for Custom Bid For Services - Hiring Of Services For Placing Of Various Advertising Banners, Flexes At ",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58605492",
-   "title": "Tender For Applications For Empanelment Of Advertising Agencies Having Their Office In Kanpur For Undertaking Pr & Media",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58551226",
-   "title": "Tender For Limited Tender Enquiry For Selection Of Advertising Agency For Publication Of Mfl Recruitment Notifications F",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58582285",
-   "title": "Tender For Selection Of Advertising Agency For Publication Of Mfl’S Recruitment Notifications For One Year With Extensio",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58779273",
-   "title": "Corrigendum : Supply Of Supply of Vinyl Films (Polymeric Calendared graphic Film option-A) for advertising on Exterior o",
-   "deadline": "2026-12-04",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58580988",
-   "title": "Tender For Request For Bids For The Selection Of An Agency For Installation, Operation And Management Of A Digital Out-O",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58600874",
-   "title": "Tenders For The Selection Of An Agency For The Installation, Operation, And Management Of A Digital Out-Of-Home (Dooh) A",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58712596",
-   "title": "Tender For Supply Of Departmental Library Books 1 Advanced Accounting(Vol 1) 2 Advanced Accounting(Vol Ii) 3 Management ",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58642836",
-   "title": "Tender For The Work Related To Engagement Of Event Management Agency For Stage Decoration, Venue Branding, Outdoor Publi",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58629160",
-   "title": "Tender For Providing Various Services And Materials At The Local Level For The Organization Of Departmental Programmes A",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58540430",
-   "title": "Tender for Engagement of an agency for content development and execution for media campaign for IEC under Swachh Bharat ",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58548669",
-   "title": "Corrigendum Engagement Of Specialist Consultant For Specification Generation And Content Development For Apj Abdul Kalam",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58294869",
-   "title": "Bids Are invited for E-Learning Content Development - Non-Igot; Storyboarding And Conversion Of Content To Multimedia Fo",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58507489",
-   "title": "Tender For Empanelment Information, Education And Communication (Iec), Including Communication Strategy, Content Develop",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58673227",
-   "title": "Tender For Design, Development, Implementation, Content Migration, Hosting, Security, Integration, Training And Comprehe",
-   "deadline": "2026-12-09",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58673203",
-   "title": "Tender For Design, Development, Implementation, Content Migration, Hosting, Security, Integration, Training And Comprehe",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58566279",
-   "title": "Tender For Selection Of Agency For Content Design And Development",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58401921",
-   "title": "Bids Are invited for Upha Development Works At Anjengo Fort At Anjnego Thiruvananthapuram Dist Keralam",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58676417",
-   "title": "Tender For Selection Of Suppliers Of Material Items For Implementation Of Vbgramg Schemes All Area Of Sahapur Gram Panch",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58689830",
-   "title": "Tender For Material Procurement Under Vb-G Ram G Scheme For 08 (Eight) Gram Panchayats Under Haringhata Development Bloc",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58018367",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Under Vb-G Ram G Works For Sidhi-Jamra Gp Under Joypur Development",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58698192",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-Ii Under Tamluk Development Block ",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58698167",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-I Under Tamluk Development Block (W",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58698201",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-Ii Under Tamluk Development Block (",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58698169",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-I Under Tamluk Development Block (",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58698170",
-   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Pipulberia-Ii Under Tamluk Development Block",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58754087",
-   "title": "Tender For Rates Of Different Type Of Plantation / Nursery / Display Board / Construction Related Materials Of Vb-G Ram ",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58754088",
-   "title": "Tender For Rates Of Different Type Of Plantation / Nursery / Display Board / Construction Related Materials Of Vb-G Ram ",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58775701",
-   "title": "Bids Are invited for Event Or Seminar Or Workshop Or Exhibition Or Expo Management Service - National; Aero India 2027; ",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58689292",
-   "title": "Tender For Selection Of System Integrator For Establishment Of Command & Control Centre, Sub Command Centres Including W",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58684700",
-   "title": "Tender For Design Development & Maintenance Of University Website",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58566804",
-   "title": "Tender For Design And Development Of The Nls Law And Society Archives Website",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58630705",
-   "title": "Bids Are Invited For Custom Bid For Services - Redesign And Development And Development Of Website Of Cbmr",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58251322",
-   "title": "Tender For Request For Empanelment (Rfe) Of Agencies For Design, Development, Implementation And Maintenance Of Websites",
-   "deadline": "2026-12-14",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58764519",
-   "title": "Tender For Formation, Design, Development, And Hosting Of The Official Hospital Website At District Hospital, Howrah",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58610507",
-   "title": "Tender for Selection of System Integrator for establishment of Command Control Centre, Sub Command Centres including Web",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58679928",
-   "title": "Hiring Of IT Professional Service For The Development Of Software/Applications And Operation And Up Keeping / Updating T",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58113868",
-   "title": "Tender For Empanelment Of Companies/Firms As Start-Up Company For Solution Design, Development Of Application Software/ ",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58365666",
-   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Request For Proposal (Rfp) Design, Development, ",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58781759",
-   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58782207",
-   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis - Project Study & Writing Srs (System Requirement",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58483114",
-   "title": "Bids Are invited for Mobile Application - Designed For Field Enumerators To Conduct Door To Door Surveys Housing Listing",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58187849",
-   "title": "Bids Are Invited For Procurement Of Lifting Tools And Tackles - Shackles , M Pulley Block, Chain, Rope, Fibre, Sling Wir",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58202678",
-   "title": "Tender For Annual Maintenance Contract For Hosting, Designing And Management Of Website",
-   "deadline": "2026-12-04",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58781725",
-   "title": "Short Dated Tender - Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Selection Of Service Provid",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58560384",
-   "title": "Tender For Selection Of Service Provider For Enhancement, Operation And Maintenance Of Website For Pune Municipal Corpor",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58781840",
-   "title": "Bids Are Invited For Custom Bid For Services - Custom Bid For Service-Amc For Website And Deployment Of Ssl And Redesign",
-   "deadline": "2026-12-16",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58550491",
-   "title": "Ttps – Mech.Ii – Bm – Complete Overhauling And Reconditioning Of Radial Drilling Machine (Hmt Make /Type Rm 62) Availabl",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58421976",
-   "title": "Bids Are invited for Managed Services For Cloud ( Beyond Meity List) - Virtual Private Cloud (Vpc); Cloud Provisioning S",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58517958",
-   "title": "Bids Are invited for Examination Service - Online; Candidate Registration, Payment Process To Be Handled By Service Prov",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58491314",
-   "title": "Rfp For Selection Of Service Provider For End-To-End Managed Hosting (Infrastructure), Content Management Services (Cms)",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58549991",
-   "title": "Tender For Annual Website Maintenance Contract For University 2026-27 And 2027-28",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774307",
-   "title": "Bids Are invited for Custom Bid For Services - Stqc Of Hudco Website From Empaneled Bidders Of Stqc Cert-In",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770069",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Law Database; Website And Mobile Application; Yes",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58774034",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Psychology Database; Website And Mobile Application; Y",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770067",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Capitaline Database; Website And Mobile Application; Y",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58478712",
-   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Request For Proposal (Rfp) For Selection Of Serv",
-   "deadline": "2026-12-10",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770075",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Food Science Source Database; Website And Mobile Appli",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58550494",
-   "title": "Ttps – Mech.Ii – Bm – Full Reconditioning Of Worn Out Coal Nozzle Tips Released From Unit V Boiler During 2026 - 2027 Ov",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58557243",
-   "title": "Tender For Periodic Maintenance Of One Maruti Ciaz Diesel Car (Up 64 Aa 4077) Including Head Lamp Assemblies & Rear Powe",
-   "deadline": "2026-12-01",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770078",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Cinahl Plus With Full Text Database; Website And Mobil",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770037",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Database Jstor Archive Journal And Primary Collection;",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770033",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Database Hs-Talks-Business And Management Collection; ",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58414237",
-   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis - Request For Proposal (Bid) For “Selection Of Ve",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58770039",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Packt E- Learning Facilities With 5400 E-Books And Vid",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58646829",
-   "title": "Tender For Construction And Maintenance For Five Years Of The Works (List Of Schemes Shall Be Displayed In The Website P",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58683275",
-   "title": "Bids Are invited for Facility Management Services - Lumpsum Based - Rrate Contract For Supply Of Rfid Injectable Microch",
-   "deadline": "2026-12-02",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58727183",
-   "title": "Tender Of Labour Work For Capital And Maintenance And Any Scheme Work For Ht/Lt Line & Tc Under Limbdi Rural, Limbdi Tow",
-   "deadline": "",
-   "reasons": [
-    "no closing date stated",
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58646641",
-   "title": "Tender For For Construction And Maintenance For Five Years Of The Works (List Of Schemes Shall Be Displayed In The Websi",
-   "deadline": "2026-12-07",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58509846",
-   "title": "Bids Are invited for Cyber Security Audit - Engagement Of Cert-In Empanelled Auditor For Conducting Vulnerability Assess",
-   "deadline": "2026-12-05",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58450515",
-   "title": "Bids Are invited for Procurement Of Aws Cloud Services",
-   "deadline": "2026-11-30",
-   "reasons": [
-    "not yet assessed"
-   ]
-  },
-  {
-   "id": "td-58776784",
-   "title": "Bids Are invited for E-Content Service Subscription Based Model - Is Code As Per Tender; Websites; Yes - Renewal Online ",
-   "deadline": "2026-12-08",
-   "reasons": [
-    "not yet assessed"
+    "not relevant (goods, works or auction)"
    ]
   }
  ],
