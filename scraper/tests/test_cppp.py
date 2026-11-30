@@ -170,22 +170,41 @@ class GateTests(unittest.TestCase):
 
 
 class StoreTests(unittest.TestCase):
-    def _legacy(self):
-        return Tender(id="td-1", ref_no="1", url="https://www.tenderdetail.com/Indian-Tenders/TenderNotice/1/a",
-                      title="Hiring of PR agency for publicity of flagship schemes", deadline="2026-11-04",
-                      first_seen=_ts(200), last_seen=_ts(100), verified_at=_ts(100), source="TenderDetail",
-                      score=7.5, recommendation="Bid", kind="services", headline="PR agency for schemes",
-                      value_inr=5_00_000)
+    # merge() compares with the real date, so these close a month from now
+    DUE = (date.today() + timedelta(days=30)).isoformat()
 
-    def test_live_source_replaces_legacy_duplicate_and_keeps_its_assessment(self):
-        store = {"td-1": self._legacy()}
-        stats = merge(store, [_cppp(score=None, recommendation="", kind="")])
-        self.assertEqual(stats["new"], 1)          # not rejected as a duplicate of the legacy record
+    def _aggregator(self, **kw):
+        t = Tender(id="td-1", ref_no="1", url="https://www.tenderdetail.com/Indian-Tenders/TenderNotice/1/a",
+                   title="Hiring of PR agency for publicity of flagship schemes", deadline=self.DUE,
+                   first_seen=_ts(200), last_seen=_ts(100), verified_at=_ts(100), source="TenderDetail",
+                   score=7.5, recommendation="Bid", kind="services", headline="PR agency for schemes",
+                   value_inr=5_00_000)
+        for k, v in kw.items():
+            setattr(t, k, v)
+        return t
+
+    def test_official_source_replaces_aggregator_duplicate_and_keeps_its_assessment(self):
+        store = {"td-1": self._aggregator()}
+        stats = merge(store, [_cppp(deadline=self.DUE, score=None, recommendation="", kind="")])
+        self.assertEqual(stats["new"], 1)          # not rejected as a duplicate of the aggregator copy
         prune(store)
         self.assertEqual(list(store), ["cppp-14203125"])
         kept = store["cppp-14203125"]
         self.assertEqual((kept.score, kept.headline, kept.value_inr), (7.5, "PR agency for schemes", 5_00_000))
         self.assertEqual(store_mod.replaced, {"td-1": "cppp-14203125"})
+
+    def test_aggregator_copy_of_an_official_tender_is_a_duplicate(self):
+        store = {"cppp-14203125": _cppp(deadline=self.DUE)}
+        stats = merge(store, [self._aggregator(id="td-2", ref_no="2", score=None,
+                                               title="Tender for Hiring of PR agency for publicity of flagship schemes")])
+        self.assertEqual((stats["new"], stats["duplicates"]), (0, 1))
+        self.assertEqual(list(store), ["cppp-14203125"])
+
+    def test_aggregator_corrigendum_of_an_aggregator_tender_is_a_duplicate(self):
+        store = {"td-1": self._aggregator()}
+        stats = merge(store, [self._aggregator(id="td-2", ref_no="2", score=None,
+                                               title="Corrigendum Hiring of PR agency for publicity of flagship schemes")])
+        self.assertEqual(stats["duplicates"], 1)
 
 
 class AuditParserTests(unittest.TestCase):

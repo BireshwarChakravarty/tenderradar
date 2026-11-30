@@ -1,10 +1,8 @@
 name: TenderRadar Scraper
 
 on:
-  # ON HOLD since 24 Oct 2026: schedule removed so nothing runs automatically.
-  # To resume, restore:
-  #   schedule:
-  #   - cron: '0 */4 * * *'      # every 4 hours; every listing is re-read about once a day
+  schedule:
+    - cron: '0 */4 * * *'      # every 4 hours; every listing is re-read about once a day
   workflow_dispatch:
     inputs:
       mode:
@@ -30,10 +28,6 @@ jobs:
       DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       MIN_RELEVANCE_SCORE: ${{ secrets.MIN_RELEVANCE_SCORE || '6.0' }}
       SCRAPE_MODE: ${{ github.event.inputs.mode || 'auto' }}
-      # TEMPORARY (15 Oct 2026): keeps the last TenderDetail tenders visible
-      # while CPPP data builds up; expired tenders are still never shown.
-      # Remove this line to return to 36.
-      MAX_VERIFY_AGE_HOURS: '96'
 
     steps:
       - uses: actions/checkout@v7

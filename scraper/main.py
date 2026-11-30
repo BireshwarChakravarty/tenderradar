@@ -1,9 +1,12 @@
 """
 TenderRadar: scrape run (every 4 hours via GitHub Actions).
 
-  read CPPP's tender list and its copy of the GeM bid list, side by side
-  (the newest tenders, then the next slice of each list, so every open tender
-  is re-verified about once a day)
+  read three sources side by side:
+    - CPPP's tender list and its copy of the GeM bid list (the newest
+      tenders, then the next slice of each list, so every open tender is
+      re-verified about once a day)
+    - TenderDetail.com, which adds state, municipal and PSU portals that CPPP
+      doesn't carry (its keyword listings, then new and due detail pages)
   → merge into the store → AI-score what can be published → prune
   → save data/store.json, and publish only what passes integrity.gate
     to docs/data/tenders.json
@@ -22,6 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import cppp
 import store as store_mod
+import tenderdetail
 from ai_scorer import SCORING_VERSION, score
 from dates import iso_now, today_ist
 from integrity import blockers, gate
@@ -36,25 +40,31 @@ WORKERS = {"cppp": 3, "gem": 4}                         # GeM pages are slower t
 FULL_BUDGET_MIN = float(os.getenv("FULL_BUDGET_MIN") or 100)
 
 
-def collect(state: dict, full: bool) -> tuple[list, list[str]]:
-    """Read every feed side by side. Returns (results, errors)."""
+def collect(state: dict, full: bool, store: dict, rejected: dict) -> tuple[list, list[str]]:
+    """Read every source side by side. Returns (results, errors)."""
+    budget = FULL_BUDGET_MIN if full else None
+
     def one(key):
+        if key == "tenderdetail":
+            return tenderdetail.crawl(store, rejected, full=full, budget_min=budget)
         return cppp.crawl(key, since_published=state.get(f"{key}_newest_published", ""),
                           cursor=int(state.get(f"{key}_cursor") or 0), cycle_runs=CYCLE_RUNS, full=full,
-                          workers=WORKERS[key], budget_min=FULL_BUDGET_MIN if full else None)
+                          workers=WORKERS[key], budget_min=budget)
+    names = {**{k: f.name for k, f in cppp.FEEDS.items()}, "tenderdetail": "TenderDetail"}
     results, errors = [], []
-    with ThreadPoolExecutor(max_workers=len(cppp.FEEDS)) as pool:
-        futures = {key: pool.submit(one, key) for key in cppp.FEEDS}
+    with ThreadPoolExecutor(max_workers=len(names)) as pool:
+        futures = {key: pool.submit(one, key) for key in names}
         for key, fut in futures.items():
             try:
                 res = fut.result()
             except Exception as e:
-                log.error("%s failed: %s", cppp.FEEDS[key].name, e)
-                errors.append(str(e)[:200])
+                log.error("%s failed: %s", names[key], e)
+                errors.append(f"{names[key]}: {e}"[:200])
                 continue
-            state[f"{key}_cursor"] = res.next_cursor
-            if res.newest_published:
-                state[f"{key}_newest_published"] = res.newest_published
+            if key in cppp.FEEDS:
+                state[f"{key}_cursor"] = res.next_cursor
+                if res.newest_published:
+                    state[f"{key}_newest_published"] = res.newest_published
             results.append(res)
     return results, errors
 
@@ -68,7 +78,7 @@ def run() -> int:
     full = (os.getenv("SCRAPE_MODE") or "").strip().lower() == "full"
     log.info("Store: %d tenders", len(store))
 
-    results, errors = collect(state, full)
+    results, errors = collect(state, full, store, rejected)
     if errors:
         run_info.update(ok=False, error=" | ".join(errors)[:300])
 

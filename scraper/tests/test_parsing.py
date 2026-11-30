@@ -233,3 +233,41 @@ class PageParserTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# The page structure TenderDetail served on 30 Nov 2026, read as HTML (no browser)
+HTML_NOV_2026 = """<html><head><script>var x = "Closing in 99 days";</script>
+<style>.dh-h1{color:red}</style></head><body>
+<div class="dh-meta-top"><span class="dh-badge cyan">Information and Broadcasting</span>
+  <span class="dh-badge">Local Bodies</span> <span class="dh-badge orange">Closing in 8 days</span>
+  <span class="dh-tid">TDR #58341523</span></div>
+<h1 class="dh-h1">Request For Proposal (RFP) For The Selection Of A Public Relations (PR) Agency For Bihar Samvad Samiti</h1>
+<div class="dh-authority"><span>Issued by <strong>Local Bodies</strong> &middot; Chamber, Bihar</span></div>
+<div class="ks-cell"><div class="ks-lbl">Tender Value</div><div class="ks-val">Ref. Documents</div><div class="ks-sub">Estimated cost</div></div>
+<div class="ks-cell"><div class="ks-lbl">Bid Submission</div><div class="ks-val orange">
+   08 Dec 2026 </div><div class="ks-sub">8 days left</div></div>
+<div class="ks-cell"><div class="ks-lbl">EMD</div><div class="ks-val">5 Lakhs</div></div>
+<div class="ai-sum-sec-hd">Authority</div><div class="ai-sum-row"><span class="ai-sum-lbl">Authority Name</span>
+  <span class="ai-sum-val">Department Of Information And Public Relations</span></div>
+<div class="ai-sum-row"><span class="ai-sum-lbl">Publish Date</span><span class="ai-sum-val">02 Nov 2026</span></div>
+</body></html>"""
+
+
+class HtmlPageTests(unittest.TestCase):
+    def test_html_page_parses_without_a_browser(self):
+        from datetime import date
+        from page_parser import html_to_text, parse_detail
+        text = html_to_text(HTML_NOV_2026)
+        self.assertNotIn("99 days", text)          # scripts are not page text
+        p = parse_detail(text, date(2026, 11, 30))
+        self.assertTrue(p["title"].startswith("Request For Proposal (RFP) For The Selection Of A Public Relations"))
+        self.assertEqual((p["deadline"], p["deadline_source"], p["published"]), ("2026-12-08", "stated", "2026-11-02"))
+        self.assertEqual(p["authority"], "Department Of Information And Public Relations")
+        self.assertEqual((p["location"], p["state"]), ("Chamber, Bihar", "Bihar"))
+        self.assertEqual((p["emd_inr"], p["value_inr"]), (500000, None))
+        self.assertFalse(p["closed"])
+
+    def test_sector_label_is_not_taken_as_the_authority(self):
+        from page_parser import html_to_text, parse_where
+        page = HTML_NOV_2026.replace("Department Of Information And Public Relations", "Local Bodies")
+        self.assertEqual(parse_where(html_to_text(page))["authority"], "")

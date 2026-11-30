@@ -1,13 +1,14 @@
 """
 TenderRadar: TenderDetail.com page parser.
 
-Pure functions over a detail page's visible text (document.body.innerText),
-so they can be tested without a browser. Handles both page layouts:
+Pure functions over a detail page's visible text (html_to_text of the HTML,
+or a browser's document.body.innerText), so they can be tested offline.
+Handles both page layouts:
 
   before July 2026   "TDR : 55145448 / Tender Notice / 3 Days Left / Jaipur , Rajasthan /
                       Tender Brief : <title> / … Submission Date …"
   since July 2026    "Closing in 13 days / TDR #57185957 / <title> /
-                      Issued by <authority> · <city>, <state>"
+                      Issued by <sector> · <city>, <state> / … / Authority Name / <buyer>"
 """
 import html
 import re
@@ -55,6 +56,9 @@ _VALUE = re.compile(
 _EMD = re.compile(r"\bEMD\b(?:\s+Amount)?\s*[:\-]?[ \t]*" + _AMOUNT, re.I)
 
 # ── Where ─────────────────────────────────────────────────────────────
+# "Authority Name" (the buyer) is on every page since late 2026; "Issued by"
+# usually only names a sector there
+_AUTHORITY_NAME = re.compile(r"^\s*Authority Name\s*:?\s*\n\s*([^\n]{3,200})", re.I | re.M)
 _ISSUED_BY = re.compile(r"Issued by\s+([^\n·]+?)\s*·\s*([^\n]+)", re.I)
 _OLD_LOCATION = re.compile(r"View Tendering Authority\.?\s*\n\s*([^\n]{3,80})", re.I)
 # TenderDetail's "Issued by" often names a sector, not the buyer
@@ -78,6 +82,19 @@ def is_bot_check(text: str) -> bool:
 
 def is_sector_label(s: str) -> bool:
     return bool(_SECTOR_LABEL.match((s or "").strip()))
+
+
+_BLOCK_END = re.compile(r"<(?:br|/p|/div|/li|/tr|/h\d|/td|/th|/span|/a|/label|/dt|/dd|/section)\b[^>]*>", re.I)
+
+
+def html_to_text(page_html: str) -> str:
+    """A page's visible text, one block per line, roughly as a browser's innerText."""
+    h = re.sub(r"<(script|style|noscript|svg|template)\b.*?</\1\s*>", " ", page_html or "", flags=re.S | re.I)
+    h = re.sub(r"<!--.*?-->", " ", h, flags=re.S)
+    h = _BLOCK_END.sub("\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    lines = (re.sub(r"[ \t\r\f\v\xa0]+", " ", ln).strip() for ln in t.splitlines())
+    return "\n".join(ln for ln in lines if ln)
 
 
 def _clean(s: str) -> str:
@@ -198,6 +215,7 @@ def split_location(loc: str) -> tuple[str, str]:
 
 def parse_where(text: str) -> dict:
     out = {"authority": "", "location": "", "state": ""}
+    named = _AUTHORITY_NAME.search(text)
     m = _ISSUED_BY.search(text)
     if m:
         name = _clean(m.group(1))
@@ -207,6 +225,9 @@ def parse_where(text: str) -> dict:
         m = _OLD_LOCATION.search(text)
         if m:
             out["location"], out["state"] = split_location(m.group(1))
+    if named and not is_sector_label(_clean(named.group(1))):
+        name = _clean(named.group(1))[:200]
+        out["authority"] = name.title() if name.islower() else name
     return out
 
 

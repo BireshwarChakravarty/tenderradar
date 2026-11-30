@@ -13,6 +13,8 @@ Runs daily, separately from the scraper. Read-only: nothing is saved.
      fails the audit.
   3. Any published tender that appears in the sample is compared with its
      stored closing date.
+  4. A sample of published TenderDetail tenders is read again from
+     TenderDetail and each closing date compared with the one shown.
 
 Exits 1 on any problem, so the GitHub run turns red and the owner is emailed.
 
@@ -24,12 +26,15 @@ import os
 import random
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 import cppp
+import tenderdetail
 from dates import today_ist
 from integrity import MAX_VERIFY_AGE_HOURS, _hours_since
+from page_parser import html_to_text, parse_detail
 from store import load_published
 
 log = logging.getLogger("Audit")
@@ -110,13 +115,31 @@ def main() -> None:
         if len(b) >= 5 and len(a) < len(b) // 2:
             problems.append(f"page {p}: collector read {len(a)} rows, the page has {len(b)}")
 
+    # TenderDetail: re-read a sample of the published tenders
+    td = [t for t in published if t.source == tenderdetail.SOURCE]
+    td_sample = random.sample(td, min(int(os.getenv("AUDIT_TD_PAGES") or 25), len(td)))
+    td_read = td_failed = 0
+    for t in td_sample:
+        time.sleep(random.uniform(2, 4))
+        status, body = tenderdetail.fetch(t.url)
+        p = parse_detail(html_to_text(body)) if status == 200 and not tenderdetail.refused(status, body) else {}
+        if not p.get("title"):
+            td_failed += 1
+            log.warning("TenderDetail %s: HTTP %s, not readable", t.id, status)
+            continue
+        td_read += 1
+        if p["deadline"] != t.deadline:
+            problems.append(f"{t.id}: site shows closing {t.deadline}, TenderDetail now says {p['deadline'] or 'none'}")
+
     print("\n==== AUDIT ====")
     for pr in problems:
         print("PROBLEM", pr)
     print(f"{len(published)} published tenders re-checked against the rules; {rows} rows on {len(htmls)} "
           f"CPPP pages parsed twice; {matched} published tenders found in the sample; {failed} pages didn't load; "
           f"{len(problems)} problems")
-    if problems or failed > max(3, len(pages) // 10):
+    print(f"TenderDetail: {td_read} of {len(td_sample)} sampled published tenders re-read "
+          f"({len(td)} published); {td_failed} didn't load")
+    if problems or failed > max(3, len(pages) // 10) or td_failed > max(3, len(td_sample) // 5):
         sys.exit(1)
 
 

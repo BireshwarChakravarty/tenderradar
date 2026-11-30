@@ -124,7 +124,11 @@ def merge(store: dict[str, Tender], scraped: list[Tender]) -> dict:
     today = today_ist()
     stats = {"new": 0, "updated": 0, "excluded": 0, "closed_on_arrival": 0, "duplicates": 0,
              "new_ids": [], "rejected_ids": []}
-    seen = {dupe_key(t) for t in store.values() if t.source not in LEGACY_SOURCES}
+    # A tender from a direct source (CPPP, GeM) is added even when an aggregator
+    # copy is already stored (prune() then keeps the direct one); an aggregator
+    # copy of anything already stored is a duplicate
+    seen_all = {dupe_key(t) for t in store.values()}
+    seen_direct = {dupe_key(t) for t in store.values() if t.source not in AGGREGATOR_SOURCES}
     for t in scraped:
         known = store.get(t.id)
         if known:
@@ -150,20 +154,23 @@ def merge(store: dict[str, Tender], scraped: list[Tender]) -> dict:
             stats["closed_on_arrival"] += 1     # closed, or a pre-2026 notice
             stats["rejected_ids"].append(t.id)
             continue
-        if dupe_key(t) in seen:
+        k = dupe_key(t)
+        if k in (seen_all if t.source in AGGREGATOR_SOURCES else seen_direct):
             stats["duplicates"] += 1
             stats["rejected_ids"].append(t.id)
             continue
-        seen.add(dupe_key(t))
+        seen_all.add(k)
+        if t.source not in AGGREGATOR_SOURCES:
+            seen_direct.add(k)
         store[t.id] = t
         stats["new"] += 1
         stats["new_ids"].append(t.id)
     return stats
 
 
-# Sources TenderRadar used to read and no longer can. Their records stay
-# published only until their last verification expires.
-LEGACY_SOURCES = ("TenderDetail",)
+# Sources that copy tenders from the official portals. When the same tender
+# also comes straight from an official list (CPPP, GeM), that record is kept.
+AGGREGATOR_SOURCES = ("TenderDetail",)
 _ASSESSMENT = ("headline", "score", "recommendation", "kind", "fit", "reason", "eligibility",
                "scored_at", "scoring_version")
 
@@ -199,11 +206,11 @@ def prune(store: dict[str, Tender]) -> int:
         elif exclusion_reason(t.title):  # rules may have been tightened since it was stored
             doomed.append(tid)
     # Collapse duplicates already in the store, keeping the first one found, but
-    # always preferring a record from a source that is still read (LEGACY_SOURCES
-    # can no longer be re-verified). Two keys: the source wording, and the AI
-    # headline (catches corrigenda worded differently).
+    # always preferring the official source's record over an aggregator's copy.
+    # Two keys: the source wording, and the AI headline (catches corrigenda
+    # worded differently).
     first: dict[str, str] = {}
-    for t in sorted(store.values(), key=lambda t: (t.source in LEGACY_SOURCES, t.first_seen, t.id)):
+    for t in sorted(store.values(), key=lambda t: (t.source in AGGREGATOR_SOURCES, t.first_seen, t.id)):
         keys = [dupe_key(t)]
         if t.headline and t.deadline:
             keys.append("h|" + re.sub(r"[^a-z0-9]+", " ", t.headline.lower()).strip() + "|" + t.deadline + "|" + t.state)
