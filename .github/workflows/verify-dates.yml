@@ -5,10 +5,8 @@ name: Audit published tenders
 # parser. Nothing is committed. The run fails, and GitHub emails the owner,
 # if anything is wrong.
 on:
-  # ON HOLD since 24 Oct 2026: schedule removed so nothing runs automatically.
-  # To resume, restore:
-  #   schedule:
-  #   - cron: '17 22 * * *'      # 03:47 IST, between scrape runs
+  schedule:
+    - cron: '17 22 * * *'      # 03:47 IST, between scrape runs
   workflow_dispatch: {}
 
 permissions:
@@ -33,8 +31,4 @@ jobs:
       - name: Install dependencies
         run: pip install -r scraper/requirements.txt
       - name: Audit published closing dates
-        env:
-          # TEMPORARY: matches scrape.yml while the last TenderDetail tenders
-          # are still shown. Remove with the line in scrape.yml.
-          MAX_VERIFY_AGE_HOURS: '96'
         run: python scraper/verify_dates.py
