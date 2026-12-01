@@ -1,19 +1,43 @@
 {
- "checked_at": "2026-11-30T11:45:06Z",
- "published": 75,
- "held_back": 233,
+ "checked_at": "2026-12-01T01:14:10Z",
+ "published": 61,
+ "held_back": 245,
  "held_reasons": {
+  "not relevant (goods, works or auction)": 134,
   "not relevant (fit under 3)": 35,
-  "not relevant (goods, works or auction)": 132,
+  "closed": 130,
   "no closing date stated": 4,
   "not yet assessed": 2,
-  "closed": 96,
-  "not re-verified recently": 96,
+  "not re-verified recently": 84,
   "never verified against the source": 2
  },
  "fields_fixed": 0,
  "ai_text_reset": 0,
  "held": [
+  {
+   "id": "td-58783385",
+   "title": "Bids Are invited for Demand Of Signal Store",
+   "deadline": "2026-12-10",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58784551",
+   "title": "Bids Are Invited For Pr 100280192 00010 M4801164756 Tube, Strt, As, A213- T91, 51Mm, 7.1Mm, 4-7M , Pr 100280192 00020 M4",
+   "deadline": "2026-12-11",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58783825",
+   "title": "Bids Are Invited For Winch Pr 100282914 North Karanpura",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
   {
    "id": "td-58776784",
    "title": "Bids Are invited for E-Content Service Subscription Based Model - Is Code As Per Tender; Websites; Yes - Renewal Online ",
@@ -27,6 +51,7 @@
    "title": "Bids Are invited for Procurement Of Aws Cloud Services",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
    ]
   },
@@ -92,7 +117,24 @@
    "title": "Ttps – Mech.Ii – Bm – Full Reconditioning Of Worn Out Coal Nozzle Tips Released From Unit V Boiler During 2026 - 2027 Ov",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58549991",
+   "title": "Tender For Annual Website Maintenance Contract For University 2026-27 And 2027-28",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58517958",
+   "title": "Bids Are invited for Examination Service - Online; Candidate Registration, Payment Process To Be Handled By Service Prov",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -108,7 +150,16 @@
    "title": "Ttps – Mech.Ii – Bm – Complete Overhauling And Reconditioning Of Radial Drilling Machine (Hmt Make /Type Rm 62) Availabl",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58781725",
+   "title": "Short Dated Tender - Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Selection Of Service Provid",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -116,6 +167,7 @@
    "title": "Bids Are Invited For Procurement Of Lifting Tools And Tackles - Shackles , M Pulley Block, Chain, Rope, Fibre, Sling Wir",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -124,7 +176,24 @@
    "title": "Bids Are invited for Mobile Application - Designed For Field Enumerators To Conduct Door To Door Surveys Housing Listing",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58365666",
+   "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Request For Proposal (Rfp) Design, Development, ",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58113868",
+   "title": "Tender For Empanelment Of Companies/Firms As Start-Up Company For Solution Design, Development Of Application Software/ ",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -140,15 +209,8 @@
    "title": "Tender For Selection Of System Integrator For Establishment Of Command & Control Centre, Sub Command Centres Including W",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
-   ]
-  },
-  {
-   "id": "td-58754088",
-   "title": "Tender For Rates Of Different Type Of Plantation / Nursery / Display Board / Construction Related Materials Of Vb-G Ram ",
-   "deadline": "2026-12-03",
-   "reasons": [
-    "not relevant (goods, works or auction)"
    ]
   },
   {
@@ -164,6 +226,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Pipulberia-Ii Under Tamluk Development Block",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -172,6 +235,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-I Under Tamluk Development Block (",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -180,6 +244,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-Ii Under Tamluk Development Block (",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -188,6 +253,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Padumpur-I Under Tamluk Development Block (W",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -196,6 +262,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Bishnubar-Ii Under Tamluk Development Block ",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -204,6 +271,7 @@
    "title": "Tender For Supply Rate Of Different Type Of Materials Under Vb-G Ram G Works For Sidhi-Jamra Gp Under Joypur Development",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -212,6 +280,7 @@
    "title": "Tender For Material Procurement Under Vb-G Ram G Scheme For 08 (Eight) Gram Panchayats Under Haringhata Development Bloc",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -228,7 +297,32 @@
    "title": "Bids Are invited for Upha Development Works At Anjengo Fort At Anjnego Thiruvananthapuram Dist Keralam",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58507489",
+   "title": "Tender For Empanelment Information, Education And Communication (Iec), Including Communication Strategy, Content Develop",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58294869",
+   "title": "Bids Are invited for E-Learning Content Development - Non-Igot; Storyboarding And Conversion Of Content To Multimedia Fo",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58548669",
+   "title": "Corrigendum Engagement Of Specialist Consultant For Specification Generation And Content Development For Apj Abdul Kalam",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -236,6 +330,7 @@
    "title": "Tender For Supply Of Departmental Library Books 1 Advanced Accounting(Vol 1) 2 Advanced Accounting(Vol Ii) 3 Management ",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -268,7 +363,16 @@
    "title": "Tender For Selection Of Advertising Agency For Publication Of Mfl’S Recruitment Notifications For One Year With Extensio",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58551226",
+   "title": "Tender For Limited Tender Enquiry For Selection Of Advertising Agency For Publication Of Mfl Recruitment Notifications F",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -296,6 +400,14 @@
    ]
   },
   {
+   "id": "td-58643654",
+   "title": "Tender For Selection Of An Integrated Advertising, Branding, periodical renewal And Media Buying Agency For Internationa",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
    "id": "td-58780262",
    "title": "Tender for Bot Aadhaar 09 Site (Gantry, T-Gantry, Unipol) Advertising Work",
    "deadline": "2026-12-14",
@@ -308,6 +420,7 @@
    "title": "Tender For The Collection Of Advertising And Publicity-Related Charges",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -320,11 +433,43 @@
    ]
   },
   {
+   "id": "td-58633260",
+   "title": "Corrigendum : Tender for Services of Digital Marketing, Creative Media and Video Production Agency for a period of one y",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58633290",
+   "title": "Corrigendum Tender For Request For Proposal (Rfp) For Engagement Of Agency For Providing Digital Marketing And Creative ",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
+   "id": "td-58634936",
+   "title": "Corrigendum Tender For Engagement Of Agency For Providing Digital Marketing And Creative Services",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
    "id": "td-58772561",
    "title": "Bids Are invited for Manpower Outsourcing Services - Fixed Remuneration - Admin; Team Leader; As Per Rfp , Manpower Outs",
    "deadline": "2026-12-18",
    "reasons": [
     "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58211422",
+   "title": "Bids Are invited for Hiring Of Social Media Agency - Content Creation, Content Response And Content Moderation, Response",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -342,6 +487,14 @@
    "reasons": [
     "no closing date stated",
     "not yet assessed"
+   ]
+  },
+  {
+   "id": "td-58483913",
+   "title": "Tender For Selection Of An Agency For Social Media Management For Hci Colombo",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
    ]
   },
   {
@@ -381,6 +534,7 @@
    "title": "Tender For Provide Computer Maintainance Service At V.P. Sajgaon Tal Khalapur Dist Raigad",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
    ]
   },
@@ -445,6 +599,7 @@
    "title": "Tender For Provision Of Electronic Interlocking System With Digital Axle Counter (Msdac) In Station Yard, Along With S&T",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -521,6 +676,14 @@
    ]
   },
   {
+   "id": "td-58646006",
+   "title": "Tender For Expression Of Interest Document For Selection Of A Prebid Partner For Providing Various Services Under Implem",
+   "deadline": "2026-11-30",
+   "reasons": [
+    "closed"
+   ]
+  },
+  {
    "id": "td-58776342",
    "title": "Tender For Implementation Of Integrated Computerized Education Using Information & Communication Technology (Ict) In 200",
    "deadline": "2026-12-03",
@@ -565,6 +728,7 @@
    "title": "Tender For Provision Of Power Supply & Data Communication For Rvr At Runway-26, Dehradun Airport",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -581,6 +745,7 @@
    "title": "Supply Of upply & Installation of Two way Counter Communication System",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -637,6 +802,7 @@
    "title": "Bids Are invited for Wired Headphones, Earphones And Communication Headsets (Q2)",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -765,6 +931,7 @@
    "title": "Bids Are invited for Limestone (Ntpc) , Pr 100279203 Schedule 2 - 20 - Freight Charges",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (fit under 3)"
    ]
   },
@@ -821,6 +988,7 @@
    "title": "Tender For Providing And Fixing I Block And Beautification Of Idgah Parisar At Mominpura In Pr No-8",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -829,6 +997,7 @@
    "title": "Regarding Tender No. Pr.28, This Pertains To The Resurfacing Work (Bituminization) Of The Madhil Hing Road",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -837,6 +1006,7 @@
    "title": "Tender For Providing And Laying Sewer Line Near Hansapuri At Mominpura In Pr No-8D",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -861,6 +1031,7 @@
    "title": "Tender For Providing And Laying Sewer Line At Mahatma Phule Nagar In Pr. No. 01",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -869,6 +1040,7 @@
    "title": "Bids Are invited for M3381700015 Pr-60: Complete Pump Assembly, Model: - Pr6",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -901,6 +1073,7 @@
    "title": "Tender For Providing And Laying Sewer Line At Natraj Society In Pr. No. 01",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1037,6 +1210,7 @@
    "title": "Supply Of LAMOTRIGINE PR 50 MG TAB => Limited",
    "deadline": "2026-11-30",
    "reasons": [
+    "closed",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1070,7 +1244,7 @@
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1080,7 +1254,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1089,7 +1263,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1098,7 +1272,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1107,7 +1281,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1117,7 +1291,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1126,26 +1300,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8184785",
-   "title": "Event or Seminar or Workshop or Exhibition or Expo Management Service - National; Trade shows and expos; Complete Execut",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 915 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8184604",
-   "title": "SUPPLY AND DELIVERY OF CUSTOMIZED PROMOTIONAL GIFT PACKS WITH BALMER LAWRIE BRANDING AT CFS CHENNAI",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 915 hours",
-    "not relevant (goods, works or auction)"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1154,16 +1309,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8184505",
-   "title": "Event or Seminar or Workshop or Exhibition or Expo Management Service - National; Theme Based Events; Participation arra",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1172,27 +1318,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8182409",
-   "title": "Standalone Digital Media Processing Console",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 915 hours",
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "cppp-gem-8182306",
-   "title": "Repair of PA eqpt for publicity,Sticker for publicity to reduce bird hits,Reflective tapes,Maintenance of Bird deterrent",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 915 hours",
-    "not relevant (fit under 3)"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1201,7 +1327,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1210,7 +1336,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1220,7 +1346,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1230,7 +1356,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1239,7 +1365,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1248,7 +1374,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1258,7 +1384,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1267,7 +1393,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours",
+    "not re-verified for 928 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1277,7 +1403,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1286,7 +1412,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1295,7 +1421,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1304,16 +1430,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
-   ]
-  },
-  {
-   "id": "cppp-14218374",
-   "title": "LAST MILE CONNECTIVITY (LMC), DIRECT MARKETING AGENCY (DMA) AND ASSOCIATED WORKS FOR CGD PROJECT AT GOPALGANJ GA (PHASE ",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1322,7 +1439,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1331,7 +1448,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 963 hours"
+    "not re-verified for 976 hours"
    ]
   },
   {
@@ -1340,7 +1457,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours",
+    "not re-verified for 933 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1350,7 +1467,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours"
+    "not re-verified for 933 hours"
    ]
   },
   {
@@ -1359,7 +1476,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours",
+    "not re-verified for 933 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1369,7 +1486,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours"
+    "not re-verified for 933 hours"
    ]
   },
   {
@@ -1378,7 +1495,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours"
+    "not re-verified for 933 hours"
    ]
   },
   {
@@ -1387,7 +1504,7 @@
    "deadline": "2026-11-07",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours"
+    "not re-verified for 933 hours"
    ]
   },
   {
@@ -1396,26 +1513,8 @@
    "deadline": "2026-11-25",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours",
+    "not re-verified for 933 hours",
     "not relevant (fit under 3)"
-   ]
-  },
-  {
-   "id": "cppp-gem-8171713",
-   "title": "Event or Seminar or Workshop or Exhibition or Expo Management Service - National; Recruitment Drive; IT related work, Co",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 925 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8169843",
-   "title": "Manpower Outsourcing Services - Fixed Remuneration - Others; Graduation in Fine Arts/Graphic Design or Design or Animati",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 925 hours"
    ]
   },
   {
@@ -1424,7 +1523,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1433,7 +1532,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1442,7 +1541,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours"
+    "not re-verified for 933 hours"
    ]
   },
   {
@@ -1451,17 +1550,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8147056",
-   "title": "POWER TOOL FOR FASTENING,Knurling tool Diamond AND straight AND Diagonal,DRILLS GUAGE STRAIGHT SHANK,DRILLS GUAGE STRAIG",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 925 hours",
-    "not relevant (goods, works or auction)"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1470,7 +1559,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 920 hours",
+    "not re-verified for 933 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1480,7 +1569,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 955 hours"
+    "not re-verified for 968 hours"
    ]
   },
   {
@@ -1489,7 +1578,7 @@
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1498,7 +1587,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1507,7 +1596,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1516,7 +1605,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 931 hours"
+    "not re-verified for 944 hours"
    ]
   },
   {
@@ -1525,7 +1614,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 925 hours"
+    "not re-verified for 938 hours"
    ]
   },
   {
@@ -1534,7 +1623,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 931 hours"
+    "not re-verified for 944 hours"
    ]
   },
   {
@@ -1543,7 +1632,7 @@
    "deadline": "2026-11-27",
    "reasons": [
     "closed",
-    "not re-verified for 931 hours",
+    "not re-verified for 944 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1553,7 +1642,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 931 hours"
+    "not re-verified for 944 hours"
    ]
   },
   {
@@ -1562,7 +1651,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1571,7 +1660,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1580,7 +1669,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours",
+    "not re-verified for 952 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1590,7 +1679,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours",
+    "not re-verified for 952 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1600,7 +1689,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1609,7 +1698,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1618,7 +1707,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1627,7 +1716,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1636,16 +1725,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours"
-   ]
-  },
-  {
-   "id": "cppp-gem-8137761",
-   "title": "Hiring of Social Media Agency - Hiring of Media Consultancy Firm; Hindi, English; As per Bid",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 939 hours"
+    "not re-verified for 952 hours"
    ]
   },
   {
@@ -1654,7 +1734,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 944 hours"
+    "not re-verified for 957 hours"
    ]
   },
   {
@@ -1663,7 +1743,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 944 hours"
+    "not re-verified for 957 hours"
    ]
   },
   {
@@ -1672,7 +1752,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 944 hours"
+    "not re-verified for 957 hours"
    ]
   },
   {
@@ -1681,7 +1761,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 944 hours"
+    "not re-verified for 957 hours"
    ]
   },
   {
@@ -1690,7 +1770,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1699,7 +1779,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1708,7 +1788,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 915 hours"
+    "not re-verified for 928 hours"
    ]
   },
   {
@@ -1717,7 +1797,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 944 hours"
+    "not re-verified for 957 hours"
    ]
   },
   {
@@ -1726,7 +1806,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours",
+    "not re-verified for 952 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1736,7 +1816,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 939 hours",
+    "not re-verified for 952 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1746,7 +1826,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1755,7 +1835,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1765,7 +1845,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1775,7 +1855,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1152 hours"
+    "not re-verified for 1166 hours"
    ]
   },
   {
@@ -1784,7 +1864,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1152 hours"
+    "not re-verified for 1166 hours"
    ]
   },
   {
@@ -1793,7 +1873,7 @@
    "deadline": "2026-11-09",
    "reasons": [
     "closed",
-    "not re-verified for 1152 hours",
+    "not re-verified for 1166 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1803,7 +1883,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1140 hours",
+    "not re-verified for 1154 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1813,7 +1893,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1822,17 +1902,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
-   ]
-  },
-  {
-   "id": "td-57975162",
-   "title": "Bids Are invited for Educational Software Portals For Enhanced Learning And Firewall Hardware",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 1145 hours",
-    "not relevant (goods, works or auction)"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1841,7 +1911,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1152 hours",
+    "not re-verified for 1166 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1871,7 +1941,7 @@
    "deadline": "2026-11-02",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1881,7 +1951,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1890,7 +1960,7 @@
    "deadline": "2026-11-05",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1899,7 +1969,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1908,7 +1978,7 @@
    "deadline": "2026-11-04",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1925,7 +1995,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours"
+    "not re-verified for 1158 hours"
    ]
   },
   {
@@ -1934,18 +2004,8 @@
    "deadline": "2026-11-09",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (fit under 3)"
-   ]
-  },
-  {
-   "id": "td-48304923",
-   "title": "Tender For Providing Hybrid Hearing/ Streaming Equipments At Delhi District Courts",
-   "deadline": "2026-10-31",
-   "reasons": [
-    "closed",
-    "not re-verified for 1145 hours",
-    "not relevant (goods, works or auction)"
    ]
   },
   {
@@ -1954,7 +2014,7 @@
    "deadline": "2026-11-06",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1964,7 +2024,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1974,7 +2034,7 @@
    "deadline": "2026-11-03",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1984,30 +2044,78 @@
    "deadline": "2026-11-13",
    "reasons": [
     "closed",
-    "not re-verified for 1145 hours",
+    "not re-verified for 1158 hours",
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58783825",
-   "title": "Bids Are Invited For Winch Pr 100282914 North Karanpura",
+   "id": "td-58786965",
+   "title": "Tender For Supplying Of Baricades At Various Places In Pr. No.21 C",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58786968",
+   "title": "Tender For Development And Beautification Work At Shobhakhet, Pachpaoli Tea Point In Pr. No.20",
+   "deadline": "2026-12-07",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58766268",
+   "title": "Tender For Proposed Repairing And Renovation Of Yashwant Mandai Pr. No. 22, Nashik Road Div",
+   "deadline": "2026-12-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58608478",
+   "title": "Tender For Concreting Work At Various Locations In The Mirekar Vasti Area (Pr. Kar. 18 C)",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58638390",
+   "title": "Tender For Annual Plan- Pr No. 315/26-27 Chalil Thazhe Thattuparamb Road Retarring",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58638949",
+   "title": "Supply Of Inter communication door of AC Coaches without door closure for RCF coaches",
+   "deadline": "2026-12-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58694997",
+   "title": "Tender For Providing Technical Assistance For Operation And Maintenance Of Telemetry, Control Room And Communication Sys",
+   "deadline": "2026-12-14",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58753094",
+   "title": "Bids Are invited for Video Conferencing Camera / Web Camera (V2) (Q2) , Wired Headphones, Earphones And Communication He",
    "deadline": "2026-12-12",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58784551",
-   "title": "Bids Are Invited For Pr 100280192 00010 M4801164756 Tube, Strt, As, A213- T91, 51Mm, 7.1Mm, 4-7M , Pr 100280192 00020 M4",
-   "deadline": "2026-12-11",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58783385",
-   "title": "Bids Are invited for Demand Of Signal Store",
-   "deadline": "2026-12-10",
+   "id": "td-58788582",
+   "title": "Tender for PWD/SD/BDR/AE2/KKRDB/02",
+   "deadline": "2026-12-14",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
