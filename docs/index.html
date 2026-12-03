@@ -224,10 +224,14 @@ kbd { font: 500 11px/1 var(--font); padding: 3px 5px; border-radius: 5px; border
 .radar .ring-l.week { stroke-dasharray: 3 4; stroke: color-mix(in srgb, var(--bad) 35%, transparent); }
 .radar .axis-l { stroke: var(--radar-line); stroke-width: 1; }
 .radar text { font: 500 10.5px var(--font); fill: var(--text-3); }
+/* The sweep turns by animating the gradient angle, not by rotating the box,
+   so its corners never reach past the screen edge on phones */
+@property --sweep { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes sweep { to { --sweep: 360deg; } }
 .radar .sweep { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
-  background: conic-gradient(from 0deg, transparent 0deg, transparent 280deg, var(--radar-sweep) 358deg, transparent 360deg);
+  background: conic-gradient(from var(--sweep), transparent 0deg, transparent 280deg, var(--radar-sweep) 358deg, transparent 360deg);
   -webkit-mask: radial-gradient(closest-side, #000 90.5%, transparent 91%); mask: radial-gradient(closest-side, #000 90.5%, transparent 91%);
-  animation: spin 6s linear infinite; }
+  animation: sweep 6s linear infinite; }
 .radar .blip { cursor: pointer; }
 .radar .blip circle.core { transition: r .2s var(--spring); }
 .radar .blip:hover circle.core, .radar .blip.hot circle.core, .radar .blip:focus circle.core { r: 8; }
@@ -420,7 +424,8 @@ td.c-qa .qa:has([aria-pressed="true"]) { opacity: 1; }
 .sheet { position: fixed; top: 10px; right: 10px; bottom: 10px; width: min(580px, calc(100vw - 20px)); z-index: 60; display: flex; flex-direction: column;
   background: var(--surface); border: 1px solid var(--border-2); border-radius: var(--r-xl); box-shadow: var(--shadow-lg); overflow: hidden;
   transform: translateX(calc(100% + 24px)); visibility: hidden; transition: transform .5s var(--spring), visibility .5s; }
-.sheet.open { transform: none; visibility: visible; }
+/* Visible from the first frame when opening, so focus can move into it at once */
+.sheet.open { transform: none; visibility: visible; transition: transform .5s var(--spring), visibility 0s; }
 .sheet:focus { outline: none; }
 .sheet.open .stag > * { animation: rise .5s var(--ease) both; }
 .sheet.open .stag > *:nth-child(2) { animation-delay: .05s; } .sheet.open .stag > *:nth-child(3) { animation-delay: .1s; }
@@ -486,9 +491,9 @@ textarea.field { width: 100%; height: 96px; padding: 10px 12px; resize: vertical
 .toast button { border: 0; border-radius: 999px; height: 28px; padding: 0 12px; font-weight: 600; cursor: pointer; background: color-mix(in srgb, var(--bg) 14%, transparent); color: var(--bg); }
 
 /* Command palette */
-.palette { position: fixed; inset: 0; z-index: 95; display: grid; place-items: start center; padding-top: 12vh; background: rgba(3, 5, 9, .5); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; pointer-events: none; transition: opacity .2s; }
+.palette { position: fixed; inset: 0; z-index: 95; display: grid; place-items: start center; padding-top: 12vh; background: rgba(3, 5, 9, .5); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .2s, visibility 0s .2s; }
 :root[data-theme="light"] .palette { background: rgba(15, 20, 35, .22); }
-.palette.open { opacity: 1; pointer-events: auto; }
+.palette.open { opacity: 1; pointer-events: auto; visibility: visible; transition: opacity .2s, visibility 0s; }
 .pal { width: min(640px, calc(100vw - 24px)); background: var(--surface); border: 1px solid var(--border-2); border-radius: 18px; box-shadow: var(--shadow-lg); overflow: hidden; transform: translateY(-8px) scale(.98); transition: transform .35s var(--spring); }
 .palette.open .pal { transform: none; }
 .pal-in { display: flex; align-items: center; gap: 10px; padding: 0 16px; border-bottom: 1px solid var(--border); }
@@ -919,7 +924,7 @@ function renderOverview() {
   if (urgent.length) parts.push(`<button type="button" class="hot" data-kpi="week">${urgent.length} recommended ${urgent.length === 1 ? "tender closes" : "tenders close"} within 48 hours</button>`);
   if (fresh.length) parts.push(`<button type="button" data-attn="new">${fresh.length} new ${fresh.length === 1 ? "match" : "matches"} since your last visit</button>`);
   parts.push(`<b>${rec.length}</b> of ${open.length} open tenders in PR and communications are worth a look`);
-  $("#brief").innerHTML = tenders.length ? parts.join(", ").replace(/, ([^,]*)$/, parts.length > 1 ? ", and $1" : "$1") + "." : "No open tenders right now. New ones appear after the next sync, every 4 hours.";
+  $("#brief").innerHTML = tenders.length ? parts.join(", ").replace(/, ([^,]*)$/, parts.length > 1 ? ", and $1" : "$1") + "." : "No open tenders right now. New ones appear after the next sync, every 2 hours.";
 
   countUp($("#k1"), rec.length, { suffix: `<small>of ${open.length}</small>` });
   $("#k1s").textContent = `Fit ${meta.min_score ?? 6}+ and not Skip`;
@@ -1167,7 +1172,7 @@ function renderTenders() {
   $("#t-sub").textContent = short ? "Drag a card to move it through your bid pipeline" : `${list.length} shown · sorted by ${$("#f-sort").selectedOptions[0].text.toLowerCase()}`;
   const out = $("#results");
   if (!list.length) {
-    const msg = !tenders.length ? ["No tenders yet", `Tenders appear after the next sync (every 4 hours).${meta.last_updated ? " Last sync " + ago(meta.last_updated) + "." : ""}`]
+    const msg = !tenders.length ? ["No tenders yet", `Tenders appear after the next sync (every 2 hours).${meta.last_updated ? " Last sync " + ago(meta.last_updated) + "." : ""}`]
       : short ? ["Your shortlist is empty", "Star a tender anywhere on the dashboard, or press S on a highlighted row, to track it here."]
       : hasFilters() ? ["No tenders match these filters", "Remove a filter above, or clear them all."]
       : ["Nothing here yet", "Tenders in this view will appear after the next sync."];
@@ -1387,7 +1392,7 @@ function openSettings() {
       <span><kbd>J</kbd><kbd>K</kbd></span><span>Move through the list</span><span><kbd>S</kbd></span><span>Star (shortlist) the highlighted tender</span>
       <span><kbd>X</kbd></span><span>Set it aside (not pursuing)</span><span><kbd>←</kbd><kbd>→</kbd></span><span>Previous or next tender while one is open</span></div>
     <div class="lbl">How tenders are chosen</div>
-    <div class="prose"><p>Every 4 hours new notices are collected from three sources: the Central Public Procurement Portal (CPPP, eprocure.gov.in) list of open tenders from central ministries and PSUs; CPPP's copy of the GeM bid list; and TenderDetail.com, which adds state, municipal and PSU portals. When the same tender appears twice, the official listing is kept. Every listing is re-read about once a day. Auctions, works and goods supply are removed, and each remaining tender is assessed against your company profile. New recommended tenders go out by email, Telegram and WhatsApp, with a digest at 8 AM IST.</p></div></div>`;
+    <div class="prose"><p>Every 2 hours new notices are collected from three sources: the Central Public Procurement Portal (CPPP, eprocure.gov.in) list of open tenders from central ministries and PSUs; CPPP's copy of the GeM bid list; and TenderDetail.com, which adds state, municipal and PSU portals. When the same tender appears twice, the official listing is kept. Every listing is re-read about once a day. Auctions, works and goods supply are removed, and each remaining tender is assessed against your company profile. New recommended tenders go out by email, Telegram and WhatsApp, with a morning digest from 8 AM IST.</p></div></div>`;
   $("#sheet-foot").innerHTML = "";
   showSheet();
 }
@@ -1409,7 +1414,7 @@ function openPalette() {
   lastFocus = document.activeElement;
   $("#palette").classList.add("open"); $("#pal-q").value = ""; renderPalette(); setTimeout(() => $("#pal-q").focus(), 10);
 }
-function closePalette() { $("#palette").classList.remove("open"); if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true }); }
+function closePalette() { $("#pal-q").blur(); $("#palette").classList.remove("open"); if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true }); }
 function hl(s, q) { s = esc(s); if (!q) return s; const i = s.toLowerCase().indexOf(esc(q).toLowerCase()); return i < 0 ? s : s.slice(0, i) + "<mark>" + s.slice(i, i + esc(q).length) + "</mark>" + s.slice(i + esc(q).length); }
 function renderPalette() {
   const q = $("#pal-q").value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
