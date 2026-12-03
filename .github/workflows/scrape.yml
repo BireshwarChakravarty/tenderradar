@@ -2,7 +2,10 @@ name: TenderRadar Scraper
 
 on:
   schedule:
-    - cron: '0 */4 * * *'      # every 4 hours; every listing is re-read about once a day
+    # Every 2 hours, off the hour: GitHub delays and drops scheduled runs, worst at :00,
+    # and keeps only one waiting run, so frequent slots keep the data fresh even when
+    # some are lost. Most runs take a few minutes (pages are re-read only when due).
+    - cron: '37 */2 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -67,6 +70,19 @@ jobs:
           WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
           WHATSAPP_TO:              ${{ secrets.WHATSAPP_TO }}
         run: python scraper/alerts.py
+
+      - name: Morning digest (first scan from 8 AM IST, once a day)
+        if: always()
+        env:
+          SMTP_USER:          ${{ secrets.SMTP_USER }}
+          SMTP_PASS:          ${{ secrets.SMTP_PASS }}
+          ALERT_EMAIL_TO:     ${{ secrets.ALERT_EMAIL_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+          WHATSAPP_TOKEN:           ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_TO:              ${{ secrets.WHATSAPP_TO }}
+        run: python scraper/daily_digest.py --if-due
 
       - name: Commit updated data
         if: always()

@@ -111,4 +111,6 @@ STORE_FILE     = STORE_DIR / "store.json"
 QUALITY_FILE   = STORE_DIR / "quality.json"   # what was held back or corrected, and why
 ALERT_LOG_FILE = STORE_DIR / "alert_log.json" # tenders already alerted on
 REJECTED_FILE  = STORE_DIR / "rejected.json"  # notices not worth storing, so they aren't re-fetched
+DIGEST_FILE    = STORE_DIR / "digest.json"    # the date the morning digest last went out
+DIGEST_HOUR    = _int("DIGEST_HOUR", 8)       # IST: the first scan from this hour on sends the digest
 

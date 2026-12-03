@@ -46,9 +46,9 @@ single date disagrees, the audit fails and the repository owner is notified by e
 ## Architecture
 
 ```
-GitHub Actions   every 4 hours   discover, verify, assess, publish, alert
+GitHub Actions   every 2 hours   discover, verify, assess, publish, alert
                                  (every listing re-read about once a day)
-                 08:00 IST       morning digest
+                 from 08:00 IST  morning digest, with the first scan of the day
                  03:47 IST       independent audit of published data
 GitHub Pages     dashboard (docs/), reading only the published data
 ```
