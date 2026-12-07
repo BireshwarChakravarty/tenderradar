@@ -1,14 +1,14 @@
 {
  "meta": {
   "schema": 2,
-  "last_updated": "2026-12-06T22:06:46Z",
+  "last_updated": "2026-12-07T03:50:07Z",
   "total": 62,
   "open": 62,
   "min_score": 6.0,
   "oldest_check": "2026-12-06T13:55:00Z",
   "held_back": 263,
   "last_run": {
-   "started": "2026-12-06T22:01:51Z",
+   "started": "2026-12-07T03:45:12Z",
    "ok": true,
    "source_errors": [
     "CPPP tenders: CPPP could not be read: <urlopen error timed out>",
@@ -16,17 +16,17 @@
    ],
    "error": "CPPP tenders: CPPP could not be read: <urlopen error timed out> | GeM bids: CPPP could not be read: <urlopen error timed out>",
    "listed": 0,
-   "pages": 29,
+   "pages": 16,
    "rows": 0,
    "new": 0,
-   "updated": 13,
+   "updated": 0,
    "excluded": 0,
    "duplicates": 0,
    "closed_on_arrival": 0,
    "unparsed": 0,
    "backlog": 0,
-   "pruned": 8,
-   "finished": "2026-12-06T22:06:46Z"
+   "pruned": 0,
+   "finished": "2026-12-07T03:50:07Z"
   }
  },
  "tenders": [
