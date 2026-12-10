@@ -924,7 +924,7 @@ function renderOverview() {
   if (urgent.length) parts.push(`<button type="button" class="hot" data-kpi="week">${urgent.length} recommended ${urgent.length === 1 ? "tender closes" : "tenders close"} within 48 hours</button>`);
   if (fresh.length) parts.push(`<button type="button" data-attn="new">${fresh.length} new ${fresh.length === 1 ? "match" : "matches"} since your last visit</button>`);
   parts.push(`<b>${rec.length}</b> of ${open.length} open tenders in PR and communications are worth a look`);
-  $("#brief").innerHTML = tenders.length ? parts.join(", ").replace(/, ([^,]*)$/, parts.length > 1 ? ", and $1" : "$1") + "." : "No open tenders right now. New ones appear after the next sync, every 2 hours.";
+  $("#brief").innerHTML = tenders.length ? parts.join(", ").replace(/, ([^,]*)$/, parts.length > 1 ? ", and $1" : "$1") + "." : "No open tenders right now. New ones appear after the next sync, every 6 hours.";
 
   countUp($("#k1"), rec.length, { suffix: `<small>of ${open.length}</small>` });
   $("#k1s").textContent = `Fit ${meta.min_score ?? 6}+ and not Skip`;
@@ -1172,7 +1172,7 @@ function renderTenders() {
   $("#t-sub").textContent = short ? "Drag a card to move it through your bid pipeline" : `${list.length} shown · sorted by ${$("#f-sort").selectedOptions[0].text.toLowerCase()}`;
   const out = $("#results");
   if (!list.length) {
-    const msg = !tenders.length ? ["No tenders yet", `Tenders appear after the next sync (every 2 hours).${meta.last_updated ? " Last sync " + ago(meta.last_updated) + "." : ""}`]
+    const msg = !tenders.length ? ["No tenders yet", `Tenders appear after the next sync (every 6 hours).${meta.last_updated ? " Last sync " + ago(meta.last_updated) + "." : ""}`]
       : short ? ["Your shortlist is empty", "Star a tender anywhere on the dashboard, or press S on a highlighted row, to track it here."]
       : hasFilters() ? ["No tenders match these filters", "Remove a filter above, or clear them all."]
       : ["Nothing here yet", "Tenders in this view will appear after the next sync."];
@@ -1392,7 +1392,7 @@ function openSettings() {
       <span><kbd>J</kbd><kbd>K</kbd></span><span>Move through the list</span><span><kbd>S</kbd></span><span>Star (shortlist) the highlighted tender</span>
       <span><kbd>X</kbd></span><span>Set it aside (not pursuing)</span><span><kbd>←</kbd><kbd>→</kbd></span><span>Previous or next tender while one is open</span></div>
     <div class="lbl">How tenders are chosen</div>
-    <div class="prose"><p>Every 2 hours new notices are collected from three sources: the Central Public Procurement Portal (CPPP, eprocure.gov.in) list of open tenders from central ministries and PSUs; CPPP's copy of the GeM bid list; and TenderDetail.com, which adds state, municipal and PSU portals. When the same tender appears twice, the official listing is kept. Every listing is re-read about once a day. Auctions, works and goods supply are removed, and each remaining tender is assessed against your company profile. New recommended tenders go out by email, Telegram and WhatsApp, with a morning digest from 8 AM IST.</p></div></div>`;
+    <div class="prose"><p>Every 6 hours new notices are collected from three sources: the Central Public Procurement Portal (CPPP, eprocure.gov.in) list of open tenders from central ministries and PSUs; CPPP's copy of the GeM bid list; and TenderDetail.com, which adds state, municipal and PSU portals. When the same tender appears twice, the official listing is kept. Every listing is re-read about once a day. Auctions, works and goods supply are removed, and each remaining tender is assessed against your company profile. New recommended tenders go out by email, Telegram and WhatsApp, with a morning digest from 8 AM IST.</p></div></div>`;
   $("#sheet-foot").innerHTML = "";
   showSheet();
 }

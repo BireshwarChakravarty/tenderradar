@@ -2,10 +2,9 @@ name: TenderRadar Scraper
 
 on:
   schedule:
-    # Every 2 hours, off the hour: GitHub delays and drops scheduled runs, worst at :00,
-    # and keeps only one waiting run, so frequent slots keep the data fresh even when
-    # some are lost. Most runs take a few minutes (pages are re-read only when due).
-    - cron: '37 */2 * * *'
+    # Every 6 hours, at 08:07, 14:07, 20:07 and 02:07 IST (off the busy top of the
+    # hour), so the first scan of the day sends the morning digest just after 8 AM.
+    - cron: '37 2,8,14,20 * * *'
   workflow_dispatch:
     inputs:
       mode:
