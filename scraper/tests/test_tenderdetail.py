@@ -41,6 +41,17 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(t.authority, "Department Of Information And Public Relations")
         self.assertTrue(t.url.startswith("https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58341523/"))
 
+    def test_tender_that_lost_its_date_is_read_again(self):
+        from models import Tender
+        url = "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58341523/c209d95d216462c9a0c08778b7335c97"
+        stuck = Tender(id="td-58341523", ref_no="58341523", url=url, title="PR agency", source="TenderDetail",
+                       deadline="", verified_at="2026-11-29T10:00:00Z", last_seen="2026-11-29T10:00:00Z", score=8.0)
+        with mock.patch("tenderdetail.fetch", side_effect=site()) as f, \
+             mock.patch("page_parser.today_ist", return_value=__import__("datetime").date(2026, 11, 30)):
+            res = tenderdetail.crawl({stuck.id: stuck}, {})
+        self.assertTrue(any(c.args[0] == url for c in f.call_args_list))
+        self.assertEqual([(t.id, t.deadline) for t in res.tenders], [("td-58341523", "2026-12-08")])
+
     def test_rejected_notices_are_not_fetched(self):
         with mock.patch("tenderdetail.fetch", side_effect=site()) as f:
             res = tenderdetail.crawl({}, {"td-58341523": "2026-11-29"})
