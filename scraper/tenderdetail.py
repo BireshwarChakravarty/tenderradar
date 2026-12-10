@@ -22,6 +22,7 @@ import urllib.error
 import urllib.request
 import urllib.robotparser
 from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
 
 from config import CRAWL_BUDGET_MIN, MAX_DETAIL_PAGES, REVERIFY_HOURS
 from dates import iso_now, today_ist
@@ -155,7 +156,16 @@ def crawl(store: dict[str, Tender], rejected=frozenset(), full: bool = False,
          if t.source == SOURCE and t.deadline >= today and t.url
          and ((age := _hours_since(t.verified_at)) is None or age >= REVERIFY_HOURS)),
         key=lambda t: t.verified_at)
-    refresh = [(t.url, listed_kw.get(t.id, "")) for t in due]
+    # A page read without a closing date (the site sometimes serves pages without
+    # one for a while) hides the tender until a read states one again. Re-read
+    # those every run while the site still lists them or saw them this week,
+    # or a passing glitch would hide an open tender for good.
+    week_ago = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    undated = [t for t in store.values()
+               if t.source == SOURCE and not t.deadline and t.url
+               and (t.id in listed_kw or t.last_seen >= week_ago)
+               and ((age := _hours_since(t.verified_at)) is None or age >= 1)]
+    refresh = [(t.url, listed_kw.get(t.id, "")) for t in undated + due]
     queue = new + refresh
     if not full:
         queue = queue[:MAX_DETAIL_PAGES]

@@ -21,6 +21,7 @@ Exits 1 on any problem, so the GitHub run turns red and the owner is emailed.
 Run: python scraper/verify_dates.py   (AUDIT_PAGES sets the sample size)
 """
 import base64
+import json
 import logging
 import os
 import random
@@ -32,7 +33,8 @@ from datetime import datetime
 
 import cppp
 import tenderdetail
-from dates import today_ist
+from config import TENDERS_FILE
+from dates import IST, today_ist
 from integrity import MAX_VERIFY_AGE_HOURS, _hours_since
 from page_parser import html_to_text, parse_detail
 from store import load_published
@@ -61,16 +63,31 @@ def text_rows(page_html: str) -> dict[str, tuple[str, str, str]]:
     return out
 
 
+def meta_day() -> str:
+    """The IST date of the last published update (today if unknown)."""
+    try:
+        ts = json.loads(TENDERS_FILE.read_text())["meta"]["last_updated"]
+        return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(IST).date().isoformat()
+    except (OSError, ValueError, KeyError):
+        return today_ist().isoformat()
+
+
 def main() -> None:
     today = today_ist().isoformat()
     problems = []
 
     published = load_published()
     log.info("Website shows %d tenders", len(published))
+    # Tenders that close after the last update stay in the file until the next
+    # one, but the dashboard hides them from their closing day: not a problem
+    updated_day = meta_day()
+    closed_since = 0
     for t in published:
         age = _hours_since(t.verified_at)
-        if not t.deadline or t.deadline < today:
-            problems.append(f"{t.id}: closing date {t.deadline or 'missing'} is not open")
+        if not t.deadline or t.deadline < updated_day:
+            problems.append(f"{t.id}: closing date {t.deadline or 'missing'} was not open when published")
+        elif t.deadline < today:
+            closed_since += 1
         if age is None or age > MAX_VERIFY_AGE_HOURS:
             problems.append(f"{t.id}: last verified {t.verified_at or 'never'}")
 
@@ -85,7 +102,8 @@ def main() -> None:
     last = max(1, -(-cppp.total_tenders(first) // 10)) if first else 0
     n = int(os.getenv("AUDIT_PAGES") or 60)
     pages = sorted(set(range(2, min(last, 10) + 1)) | set(random.sample(range(2, last + 1), min(n, last - 1)))) if last > 1 else []
-    log.info("Re-reading %d of %d CPPP list pages", len(pages) + 1, last)
+    if first:
+        log.info("Re-reading %d of %d CPPP list pages", len(pages) + 1, last)
 
     def get(p):
         try:
@@ -144,6 +162,8 @@ def main() -> None:
     print(f"{len(published)} published tenders re-checked against the rules; {rows} rows on {len(htmls)} "
           f"CPPP pages parsed twice; {matched} published tenders found in the sample; {failed} pages didn't load; "
           f"{len(problems)} problems")
+    if closed_since:
+        print(f"{closed_since} published tenders closed after the last update; the dashboard hides them")
     print(f"TenderDetail: {td_read} of {len(td_sample)} sampled published tenders re-read "
           f"({len(td)} published); {td_failed} didn't load")
     if problems or failed > max(3, len(pages) // 10) or td_failed > max(3, len(td_sample) // 5):
