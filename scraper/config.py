@@ -62,7 +62,7 @@ CRAWL_BUDGET_MIN = _int("CRAWL_BUDGET_MIN", 30)
 # Every stored open tender is re-read from the source once its last check is
 # older than this, to catch extensions, cancellations and closures. The
 # publish gate (integrity.py) hides anything not re-read within 36 hours.
-REVERIFY_HOURS   = _int("REVERIFY_HOURS", 18)
+REVERIFY_HOURS   = _int("REVERIFY_HOURS", 12)   # every second 6-hourly scan; leaves room for a skipped run
 USER_AGENT = os.getenv("USER_AGENT") or (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
