@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-11T07:28:49Z",
- "published": 61,
- "held_back": 343,
+ "checked_at": "2026-12-11T10:28:09Z",
+ "published": 64,
+ "held_back": 346,
  "held_reasons": {
-  "not relevant (fit under 3)": 45,
-  "not relevant (goods, works or auction)": 202,
+  "not relevant (goods, works or auction)": 203,
+  "not relevant (fit under 3)": 47,
   "closed": 228,
-  "not re-verified recently": 209,
+  "not re-verified recently": 222,
   "no closing date stated": 3,
   "not yet assessed": 3,
   "published before 2026": 1
@@ -14,6 +14,102 @@
  "fields_fixed": 0,
  "ai_text_reset": 0,
  "held": [
+  {
+   "id": "td-58923860",
+   "title": "Tender For Selection Of Private Partner For Establishment, Operation, Maintenance And Management Of Pradhan Mantri Bhart",
+   "deadline": "2026-12-28",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58924881",
+   "title": "Tender For Selection Of Private Partner For Establishment, Operation, Maintenance And Management Of Pradhan Mantri Bhart",
+   "deadline": "2027-01-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58505391",
+   "title": "Tender For Picture Archieving And Communication System For Hamidia And Tb Hospital Bhopal",
+   "deadline": "2026-12-12",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58921888",
+   "title": "Tender For Supply Of Sensors, Data Acquisition Modules And Solar-Powered Communication Components",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922556",
+   "title": "Tender For Providing And Fixing I-Block At Vinayak Nagar And Other Places In Pr. No. 29C",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922642",
+   "title": "Tender For Providing And Fixing Paving Block At Near Pushpanjali Appartment Reshimbagh In Pr. No. 31D",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922046",
+   "title": "Tender For Providing And Fixing 1-Block Atayodhya Nagar And Various Places In Pr. No. 32",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922112",
+   "title": "Tender For Various Civilworks At Trikoni Maidan Ground At Hanuman Nagar In Pr. No. 31A",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922279",
+   "title": "Tender For Artistic Painting On Compound Walls At Mahatma Gandhi Garden In Pr. No. 31A",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922432",
+   "title": "Tender For Providing And Laying Of Storm Line At Kashi Nagar In Pr. No. 34A",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58922685",
+   "title": "Tender For Developmenat And Beautification Work At Reshimbagh Garden In Pr. No. 31D",
+   "deadline": "2026-12-17",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58925417",
+   "title": "Supply Of ALFUZOSIN 10 MG PR TAB. => Limited",
+   "deadline": "2026-12-19",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
   {
    "id": "td-58909862",
    "title": "Bids Are invited for Customized Amc/Cmc For Pre-Owned Products - Annual Maintenance Contract Of Aaqms Stations Accessori",
@@ -149,6 +245,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -238,7 +335,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 50 hours",
+    "not re-verified for 53 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -248,7 +345,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -256,7 +353,8 @@
    "title": "Bids Are invited for E-Learning Content Development - Igot; Restructure Rewrite Content, Storyboarding With Production S",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -265,7 +363,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -274,7 +372,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -283,7 +381,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -316,6 +414,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -408,7 +507,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -425,7 +524,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -509,7 +608,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -542,6 +641,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -559,7 +659,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -569,7 +669,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -579,7 +679,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -613,7 +713,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -638,7 +738,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -648,7 +748,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours",
+    "not re-verified for 170 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -658,7 +758,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -676,7 +776,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -814,6 +914,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -823,6 +924,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -832,7 +934,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 246 hours"
+    "not re-verified for 249 hours"
    ]
   },
   {
@@ -865,7 +967,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 246 hours",
+    "not re-verified for 249 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -875,7 +977,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 246 hours",
+    "not re-verified for 249 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -885,7 +987,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -894,7 +996,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 246 hours",
+    "not re-verified for 249 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -904,7 +1006,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours",
+    "not re-verified for 170 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -914,7 +1016,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -924,7 +1026,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -934,7 +1036,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -943,7 +1045,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -952,6 +1054,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -977,7 +1080,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -987,7 +1090,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -997,7 +1100,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1007,7 +1110,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1026,7 +1129,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1036,7 +1139,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1046,7 +1149,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1055,7 +1158,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1064,7 +1167,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1073,7 +1176,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1083,7 +1186,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1092,7 +1195,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1102,7 +1205,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1112,7 +1215,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1120,7 +1223,8 @@
    "title": "Bids Are Invited For Hiring Of Agency For It Projects- Milestone Basis, Request For Proposal (Rfp) For Selection Of Serv",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -1129,7 +1233,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1138,7 +1242,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours"
+    "not re-verified for 143 hours"
    ]
   },
   {
@@ -1147,7 +1251,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1156,7 +1260,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1165,7 +1269,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1174,7 +1278,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1183,7 +1287,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1192,7 +1296,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1202,7 +1306,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1212,7 +1316,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours"
+    "not re-verified for 228 hours"
    ]
   },
   {
@@ -1221,7 +1325,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1230,7 +1334,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours"
+    "not re-verified for 170 hours"
    ]
   },
   {
@@ -1239,7 +1343,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1249,7 +1353,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1259,7 +1363,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1268,7 +1372,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1277,7 +1381,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1286,7 +1390,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1295,7 +1399,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1304,7 +1408,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1313,7 +1417,8 @@
    "title": "Tender For Formation, Design, Development, And Hosting Of The Official Hospital Website At District Hospital, Howrah",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -1321,7 +1426,8 @@
    "title": "Bids Are Invited For Custom Bid For Services - Redesign And Development And Development Of Website Of Cbmr",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -1330,7 +1436,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours"
+    "not re-verified for 143 hours"
    ]
   },
   {
@@ -1339,7 +1445,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours"
+    "not re-verified for 228 hours"
    ]
   },
   {
@@ -1348,7 +1454,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1357,7 +1463,8 @@
    "title": "Bids Are invited for Event Or Seminar Or Workshop Or Exhibition Or Expo Management Service - National; Aero India 2027; ",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -1366,7 +1473,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1376,7 +1483,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1386,7 +1493,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1396,7 +1503,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1406,7 +1513,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1416,7 +1523,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1426,7 +1533,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1436,7 +1543,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1446,7 +1553,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1456,7 +1563,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1466,7 +1573,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1475,7 +1582,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1484,7 +1591,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -1493,7 +1600,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1502,7 +1609,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1511,7 +1618,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1520,7 +1627,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1529,7 +1636,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1538,7 +1645,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1547,7 +1654,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1557,7 +1664,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1567,7 +1674,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1577,7 +1684,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours",
+    "not re-verified for 170 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1587,7 +1694,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1597,7 +1704,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1606,7 +1713,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -1615,7 +1722,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1641,7 +1748,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1658,7 +1765,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1667,7 +1774,8 @@
    "title": "Tender For Nit For For Empanelment Of Advertising Agencies",
    "deadline": "2026-12-10",
    "reasons": [
-    "closed"
+    "closed",
+    "not re-verified for 37 hours"
    ]
   },
   {
@@ -1676,7 +1784,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1686,7 +1794,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours"
+    "not re-verified for 63 hours"
    ]
   },
   {
@@ -1695,7 +1803,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1704,7 +1812,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1713,7 +1821,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1730,7 +1838,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours"
+    "not re-verified for 228 hours"
    ]
   },
   {
@@ -1739,7 +1847,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours"
+    "not re-verified for 228 hours"
    ]
   },
   {
@@ -1748,7 +1856,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1757,7 +1865,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1766,7 +1874,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1775,7 +1883,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1784,7 +1892,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours"
+    "not re-verified for 228 hours"
    ]
   },
   {
@@ -1793,7 +1901,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1810,7 +1918,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -1828,7 +1936,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -1837,7 +1945,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1847,7 +1955,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1857,7 +1965,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours"
+    "not re-verified for 170 hours"
    ]
   },
   {
@@ -1866,7 +1974,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1876,7 +1984,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1886,7 +1994,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -1896,7 +2004,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1914,7 +2022,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1924,7 +2032,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -1933,7 +2041,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours",
+    "not re-verified for 170 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1943,7 +2051,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1970,7 +2078,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1980,7 +2088,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1990,7 +2098,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2000,7 +2108,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2010,7 +2118,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2028,7 +2136,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2062,7 +2170,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -2071,7 +2179,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -2080,7 +2188,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2089,7 +2197,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2098,7 +2206,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2108,7 +2216,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2118,7 +2226,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2128,7 +2236,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2137,7 +2245,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2147,7 +2255,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2157,7 +2265,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2167,7 +2275,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2177,7 +2285,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2187,7 +2295,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2205,7 +2313,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2231,7 +2339,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2241,7 +2349,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2251,7 +2359,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2261,7 +2369,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2279,7 +2387,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2289,7 +2397,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2299,7 +2407,7 @@
    "deadline": "2026-12-09",
    "reasons": [
     "closed",
-    "not re-verified for 60 hours",
+    "not re-verified for 63 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2317,7 +2425,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours"
+    "not re-verified for 143 hours"
    ]
   },
   {
@@ -2326,7 +2434,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2344,7 +2452,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2354,7 +2462,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2364,7 +2472,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2374,7 +2482,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2384,6 +2492,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
+    "not re-verified for 37 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2393,7 +2502,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2403,7 +2512,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2413,7 +2522,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2423,7 +2532,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2433,7 +2542,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2443,7 +2552,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2453,7 +2562,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2463,7 +2572,7 @@
    "deadline": "2026-12-05",
    "reasons": [
     "closed",
-    "not re-verified for 140 hours",
+    "not re-verified for 143 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2473,7 +2582,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2483,7 +2592,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2493,7 +2602,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2503,7 +2612,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2521,7 +2630,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2531,7 +2640,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2549,7 +2658,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2567,7 +2676,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2585,7 +2694,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2611,7 +2720,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2621,7 +2730,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2631,7 +2740,7 @@
    "deadline": "2026-12-04",
    "reasons": [
     "closed",
-    "not re-verified for 167 hours",
+    "not re-verified for 170 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2657,7 +2766,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2667,7 +2776,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2677,7 +2786,7 @@
    "deadline": "2026-12-02",
    "reasons": [
     "closed",
-    "not re-verified for 225 hours",
+    "not re-verified for 228 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2687,7 +2796,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2697,7 +2806,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2707,7 +2816,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2717,7 +2826,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2727,7 +2836,7 @@
    "deadline": "2026-11-30",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours",
+    "not re-verified for 263 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2737,7 +2846,7 @@
    "deadline": "2026-12-01",
    "reasons": [
     "closed",
-    "not re-verified for 260 hours"
+    "not re-verified for 263 hours"
    ]
   },
   {
@@ -2754,7 +2863,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours",
+    "not re-verified for 90 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2764,7 +2873,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2774,7 +2883,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2783,7 +2892,7 @@
    "deadline": "2026-12-07",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2792,7 +2901,7 @@
    "deadline": "2026-12-08",
    "reasons": [
     "closed",
-    "not re-verified for 87 hours"
+    "not re-verified for 90 hours"
    ]
   },
   {
@@ -2801,7 +2910,7 @@
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours",
+    "not re-verified for 1177 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2811,7 +2920,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours"
+    "not re-verified for 1177 hours"
    ]
   },
   {
@@ -2820,7 +2929,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours"
+    "not re-verified for 1177 hours"
    ]
   },
   {
@@ -2829,7 +2938,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours"
+    "not re-verified for 1177 hours"
    ]
   },
   {
@@ -2838,7 +2947,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours",
+    "not re-verified for 1177 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2848,7 +2957,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours"
+    "not re-verified for 1177 hours"
    ]
   },
   {
@@ -2857,7 +2966,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1174 hours"
+    "not re-verified for 1177 hours"
    ]
   },
   {
@@ -2866,7 +2975,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1184 hours"
+    "not re-verified for 1187 hours"
    ]
   },
   {
@@ -2875,7 +2984,7 @@
    "deadline": "2026-11-11",
    "reasons": [
     "closed",
-    "not re-verified for 1222 hours"
+    "not re-verified for 1225 hours"
    ]
   },
   {
@@ -2884,7 +2993,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1180 hours",
+    "not re-verified for 1183 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2894,7 +3003,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1180 hours"
+    "not re-verified for 1183 hours"
    ]
   },
   {
@@ -2903,7 +3012,7 @@
    "deadline": "2026-11-25",
    "reasons": [
     "closed",
-    "not re-verified for 1180 hours",
+    "not re-verified for 1183 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -2913,7 +3022,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1180 hours"
+    "not re-verified for 1183 hours"
    ]
   },
   {
@@ -2922,7 +3031,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1180 hours",
+    "not re-verified for 1183 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2932,7 +3041,7 @@
    "deadline": "2026-11-14",
    "reasons": [
     "closed",
-    "not re-verified for 1184 hours"
+    "not re-verified for 1187 hours"
    ]
   },
   {
@@ -2941,7 +3050,7 @@
    "deadline": "2026-11-27",
    "reasons": [
     "closed",
-    "not re-verified for 1191 hours",
+    "not re-verified for 1194 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2951,7 +3060,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1198 hours"
+    "not re-verified for 1201 hours"
    ]
   },
   {
@@ -2960,7 +3069,7 @@
    "deadline": "2026-11-16",
    "reasons": [
     "closed",
-    "not re-verified for 1412 hours"
+    "not re-verified for 1415 hours"
    ]
   },
   {
@@ -2969,7 +3078,7 @@
    "deadline": "2026-11-12",
    "reasons": [
     "closed",
-    "not re-verified for 1404 hours"
+    "not re-verified for 1407 hours"
    ]
   },
   {
@@ -2978,7 +3087,7 @@
    "deadline": "2026-11-18",
    "reasons": [
     "closed",
-    "not re-verified for 1404 hours"
+    "not re-verified for 1407 hours"
    ]
   },
   {
@@ -2987,7 +3096,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours",
+    "not re-verified for 206 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2997,7 +3106,7 @@
    "deadline": "2026-12-03",
    "reasons": [
     "closed",
-    "not re-verified for 203 hours"
+    "not re-verified for 206 hours"
    ]
   },
   {
@@ -3006,104 +3115,32 @@
    "deadline": "2026-11-13",
    "reasons": [
     "closed",
-    "not re-verified for 1404 hours",
+    "not re-verified for 1407 hours",
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58925417",
-   "title": "Supply Of ALFUZOSIN 10 MG PR TAB. => Limited",
-   "deadline": "2026-12-19",
+   "id": "td-58931948",
+   "title": "Bids Are invited for E 146242 Stationary Items And It Accessories",
+   "deadline": "2026-12-31",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58922685",
-   "title": "Tender For Developmenat And Beautification Work At Reshimbagh Garden In Pr. No. 31D",
-   "deadline": "2026-12-17",
+   "id": "td-58931788",
+   "title": "Bids Are invited for Amc For Intrusion Detection System",
+   "deadline": "2026-12-25",
    "reasons": [
-    "not relevant (goods, works or auction)"
+    "not relevant (fit under 3)"
    ]
   },
   {
-   "id": "td-58922432",
-   "title": "Tender For Providing And Laying Of Storm Line At Kashi Nagar In Pr. No. 34A",
-   "deadline": "2026-12-17",
+   "id": "td-58932255",
+   "title": "Bids Are invited for Custom Bid For Services - 9040C26d73 Auditing Of Vendors Labour Laws Compliance Documents Through W",
+   "deadline": "2026-12-24",
    "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58922279",
-   "title": "Tender For Artistic Painting On Compound Walls At Mahatma Gandhi Garden In Pr. No. 31A",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58922112",
-   "title": "Tender For Various Civilworks At Trikoni Maidan Ground At Hanuman Nagar In Pr. No. 31A",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58922046",
-   "title": "Tender For Providing And Fixing 1-Block Atayodhya Nagar And Various Places In Pr. No. 32",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58922642",
-   "title": "Tender For Providing And Fixing Paving Block At Near Pushpanjali Appartment Reshimbagh In Pr. No. 31D",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58922556",
-   "title": "Tender For Providing And Fixing I-Block At Vinayak Nagar And Other Places In Pr. No. 29C",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58921888",
-   "title": "Tender For Supply Of Sensors, Data Acquisition Modules And Solar-Powered Communication Components",
-   "deadline": "2026-12-17",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58505391",
-   "title": "Tender For Picture Archieving And Communication System For Hamidia And Tb Hospital Bhopal",
-   "deadline": "2026-12-12",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58924881",
-   "title": "Tender For Selection Of Private Partner For Establishment, Operation, Maintenance And Management Of Pradhan Mantri Bhart",
-   "deadline": "2027-01-04",
-   "reasons": [
-    "not relevant (goods, works or auction)"
-   ]
-  },
-  {
-   "id": "td-58923860",
-   "title": "Tender For Selection Of Private Partner For Establishment, Operation, Maintenance And Management Of Pradhan Mantri Bhart",
-   "deadline": "2026-12-28",
-   "reasons": [
-    "not relevant (goods, works or auction)"
+    "not relevant (fit under 3)"
    ]
   }
  ],
