@@ -47,9 +47,13 @@ single date disagrees, the audit fails and the repository owner is notified by e
 
 ```
 GitHub Actions   every 6 hours   discover, verify, assess, publish, alert
+                                 (08:07, 14:07, 20:07, 02:07 IST, started by the timer)
                                  (every listing re-read about once a day)
                  from 08:00 IST  morning digest, with the first scan of the day
                  03:47 IST       independent audit of published data
+                 every 20 min    timer: starts any scan or audit whose time has passed
+                                 (GitHub skips most scheduled runs; runs started by a
+                                 workflow are never skipped)
 GitHub Pages     dashboard (docs/), reading only the published data
 ```
 

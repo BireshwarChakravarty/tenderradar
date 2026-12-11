@@ -1,10 +1,9 @@
 name: TenderRadar Scraper
 
 on:
-  schedule:
-    # Every 6 hours, at 08:07, 14:07, 20:07 and 02:07 IST (off the busy top of the
-    # hour), so the first scan of the day sends the morning digest just after 8 AM.
-    - cron: '37 2,8,14,20 * * *'
+  # Started by the timer (timer.yml) at 08:07, 14:07, 20:07 and 02:07 IST: GitHub
+  # skips most scheduled runs, but not runs a workflow starts. The first scan of
+  # the day sends the morning digest.
   workflow_dispatch:
     inputs:
       mode:

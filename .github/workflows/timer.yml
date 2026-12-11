@@ -1,0 +1,34 @@
+name: TenderRadar Timer
+
+# GitHub skips most scheduled runs of this repository and starts the rest
+# hours late, but never drops a run that a workflow starts through the API.
+# This small job is scheduled every 20 minutes; whenever one of its runs gets
+# through, it starts any scan or audit whose slot has passed without a run
+# (scraper/timer.py: scans 08:07, 14:07, 20:07, 02:07 IST; audit 03:47 IST).
+on:
+  schedule:
+    - cron: '7,27,47 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  actions: write       # start the scan and audit workflows
+  contents: read
+
+concurrency:
+  group: tenderradar-timer
+  cancel-in-progress: true
+
+jobs:
+  timer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scraper/timer.py
+          sparse-checkout-cone-mode: false
+      - name: Start whatever is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 scraper/timer.py
