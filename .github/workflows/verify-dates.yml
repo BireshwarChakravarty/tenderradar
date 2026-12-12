@@ -5,7 +5,9 @@ name: Audit published tenders
 # parser. Nothing is committed. The run fails, and GitHub emails the owner,
 # if anything is wrong.
 on:
-  # Started by the timer (timer.yml) at 03:47 IST, between scans
+  # 03:47 IST, between scans; the timer (timer.yml) also starts it if this is skipped
+  schedule:
+    - cron: '17 22 * * *'
   workflow_dispatch: {}
 
 permissions:
