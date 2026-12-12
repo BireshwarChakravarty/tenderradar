@@ -1,9 +1,11 @@
 name: TenderRadar Scraper
 
 on:
-  # Started by the timer (timer.yml) at 08:07, 14:07, 20:07 and 02:07 IST: GitHub
-  # skips most scheduled runs, but not runs a workflow starts. The first scan of
-  # the day sends the morning digest.
+  # 08:07, 14:07, 20:07 and 02:07 IST. GitHub skips many scheduled runs, so the
+  # timer (timer.yml) also starts any slot that passed without a run. The first
+  # scan of the day sends the morning digest.
+  schedule:
+    - cron: '37 2,8,14,20 * * *'
   workflow_dispatch:
     inputs:
       mode:
