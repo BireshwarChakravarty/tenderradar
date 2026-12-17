@@ -216,7 +216,7 @@ def crawl(store: dict[str, Tender], rejected=frozenset(), full: bool = False,
         now = iso_now()
         res.tenders.append(Tender(
             id=tid, ref_no=ref_from_url(url), url=url, title=p["title"], source=SOURCE,
-            portal=p["portal"], authority=p["authority"], location=p["location"],
+            portal=p["portal"], official_ref=p["official_ref"], authority=p["authority"], location=p["location"],
             state=p["state"], category=categorise(p["title"], kw),
             value_inr=p["value_inr"], emd_inr=p["emd_inr"],
             published=p["published"], deadline=p["deadline"],

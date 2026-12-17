@@ -231,9 +231,6 @@ class PageParserTests(unittest.TestCase):
         self.assertEqual(split_location("multi state, Multi State"), ("Multi State", ""))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 # The page structure TenderDetail served on 30 Nov 2026, read as HTML (no browser)
 HTML_NOV_2026 = """<html><head><script>var x = "Closing in 99 days";</script>
@@ -250,6 +247,7 @@ HTML_NOV_2026 = """<html><head><script>var x = "Closing in 99 days";</script>
 <div class="ai-sum-sec-hd">Authority</div><div class="ai-sum-row"><span class="ai-sum-lbl">Authority Name</span>
   <span class="ai-sum-val">Department Of Information And Public Relations</span></div>
 <div class="ai-sum-row"><span class="ai-sum-lbl">Publish Date</span><span class="ai-sum-val">02 Nov 2026</span></div>
+<div class="ai-sum-row"><span class="ai-sum-lbl">Tender No</span><span class="ai-sum-val">IPRD_PR_210951/26-27</span></div>
 </body></html>"""
 
 
@@ -265,9 +263,27 @@ class HtmlPageTests(unittest.TestCase):
         self.assertEqual(p["authority"], "Department Of Information And Public Relations")
         self.assertEqual((p["location"], p["state"]), ("Chamber, Bihar", "Bihar"))
         self.assertEqual((p["emd_inr"], p["value_inr"]), (500000, None))
+        self.assertEqual(p["official_ref"], "IPRD_PR_210951/26-27")
         self.assertFalse(p["closed"])
 
     def test_sector_label_is_not_taken_as_the_authority(self):
         from page_parser import html_to_text, parse_where
         page = HTML_NOV_2026.replace("Department Of Information And Public Relations", "Local Bodies")
         self.assertEqual(parse_where(html_to_text(page))["authority"], "")
+
+
+class OfficialRefTests(unittest.TestCase):
+    def test_gem_bid_number_marks_the_portal(self):
+        from page_parser import html_to_text, parse_detail
+        page = HTML_NOV_2026.replace("IPRD_PR_210951/26-27", "GEM/2026/B/8314984")
+        p = parse_detail(html_to_text(page), date(2026, 11, 30))
+        self.assertEqual((p["official_ref"], p["portal"]), ("GEM/2026/B/8314984", "GeM"))
+
+    def test_prompts_and_labels_are_not_references(self):
+        from page_parser import parse_official_ref
+        for value in ("Click here to view tender id", "Ref. Documents", "Not Available"):
+            self.assertEqual(parse_official_ref(f"Tender No\n{value}\n"), "", value)
+        self.assertEqual(parse_official_ref("Tender No\n126/F/apdu/reg\n"), "126/F/apdu/reg")
+
+if __name__ == "__main__":
+    unittest.main()

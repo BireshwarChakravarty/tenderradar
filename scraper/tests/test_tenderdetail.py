@@ -40,6 +40,7 @@ class CollectorTests(unittest.TestCase):
         t = res.tenders[0]
         self.assertEqual((t.id, t.ref_no, t.source, t.deadline), ("td-58341523", "58341523", "TenderDetail", "2026-12-08"))
         self.assertEqual(t.authority, "Department Of Information And Public Relations")
+        self.assertEqual(t.official_ref, "IPRD_PR_210951/26-27")
         self.assertTrue(t.url.startswith("https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58341523/"))
 
     def test_tender_that_lost_its_date_is_read_again(self):
@@ -145,6 +146,17 @@ class ExtensionTests(unittest.TestCase):
         t = self.stored(verified=recent)
         _, fetched = self.crawl({t.id: t})
         self.assertFalse(fetched)
+
+    def test_a_known_tender_gains_its_official_reference_on_the_next_read(self):
+        from store import merge
+        t = self.stored(deadline="2026-12-08")
+        t.official_ref = ""
+        t.verified_at = "2026-11-28T05:00:00Z"
+        store = {t.id: t}
+        res, fetched = self.crawl(store)
+        self.assertTrue(fetched)
+        merge(store, res.tenders)
+        self.assertEqual(store[t.id].official_ref, "IPRD_PR_210951/26-27")
 
 
 if __name__ == "__main__":

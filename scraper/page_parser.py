@@ -68,6 +68,22 @@ _SECTOR_LABEL = re.compile(
     r"|banks?\b|educational institutions?|research institutes?)", re.I)
 
 
+# The official reference ("Tender No" in TenderDetail's summary): a GeM bid
+# number such as GEM/2026/B/8314984, or the buyer's own reference number
+_TENDER_NO = re.compile(r"^\s*Tender\s+No\.?\s*:?\s*\n\s*([^\n]{3,80})", re.I | re.M)
+
+
+def parse_official_ref(text: str) -> str:
+    m = _TENDER_NO.search(text or "")
+    if not m:
+        return ""
+    ref = _clean(m.group(1))
+    # a value, not another label or a sign-up prompt
+    if not re.search(r"\d", ref) or re.search(r"click|view|login|register|not available", ref, re.I):
+        return ""
+    return ref[:80]
+
+
 # A bot-protection interstitial (Cloudflare and similar) served instead of the page
 _BOT_CHECK = re.compile(
     r"Performing security verification|verifies you are not a bot|Verify you are human"
@@ -246,7 +262,8 @@ def parse_detail(text: str, today: date | None = None) -> dict:
         return {}
     return {
         "title": parse_title(text),
-        "portal": detect_portal(text),
+        "portal": detect_portal(text) or ("GeM" if re.match(r"GEM/\d{4}/", parse_official_ref(text)) else ""),
+        "official_ref": parse_official_ref(text),
         **parse_where(text),
         **parse_dates(text, today),
         **parse_money(text),

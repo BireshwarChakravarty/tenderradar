@@ -475,6 +475,13 @@ td.c-qa .qa:has([aria-pressed="true"]) { opacity: 1; }
 :root[data-theme="light"] .track .ink { background: var(--surface); box-shadow: 0 1px 3px rgba(15, 20, 35, .12); }
 textarea.field { width: 100%; height: 96px; padding: 10px 12px; resize: vertical; line-height: 1.5; }
 .share { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0 4px; }
+/* Get the documents: official reference plus where to download it free */
+.getdocs { border: 1px solid var(--border); border-radius: var(--r); background: var(--surface-2); padding: 14px 16px; margin-bottom: 20px; }
+.getdocs .lbl { margin: 0 0 6px; }
+.getdocs .refno { font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.getdocs .refno span { color: var(--text-3); font-weight: 400; margin-right: 6px; }
+.getdocs .row2 { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.getdocs p { margin: 8px 0 0; font-size: 12.5px; color: var(--text-3); line-height: 1.5; }
 .sheet-foot { padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); display: flex; gap: 8px; }
 .sheet-foot:empty { display: none; }
 .sheet-foot .btn { height: 42px; font-size: 14.5px; }
@@ -1119,7 +1126,7 @@ function filtered() {
   return tenders.filter(t => inView(t, v) && (!cat || t.category === cat) && (!st || t.state === st) && (!src || sourceOf(t) === src)
     && (!F.week || ((n => n !== null && n >= 0 && n <= 7)(daysLeft(t.deadline))))
     && (!F.fresh || isNew(t, 7))
-    && (!q || [t.headline, t.title, t.authority, t.location, t.ref_no, t.category].join(" ").toLowerCase().includes(q)));
+    && (!q || [t.headline, t.title, t.authority, t.location, t.ref_no, t.official_ref, t.category].join(" ").toLowerCase().includes(q)));
 }
 const hasFilters = () => !!($("#q").value.trim() || $("#f-cat").value || $("#f-state").value || $("#f-src").value || F.week || F.fresh);
 function clearFilters() { $("#q").value = ""; $("#f-cat").value = ""; $("#f-state").value = ""; $("#f-src").value = ""; F.week = F.fresh = false; }
@@ -1295,9 +1302,72 @@ function shareText(t) {
   return [`*${title(t)}*`, buyer(t), `Closes ${fmtDay(t.deadline)} (${relDays(n).toLowerCase()})${t.score != null ? ` · Fit ${t.score.toFixed(1)} ${t.recommendation || ""}` : ""}`,
     t.value_inr ? `Value ${fmtINR(t.value_inr)}` : "", tenderLink(t)].filter(Boolean).join("\n");
 }
+/* Where each tender's documents can be downloaded free: GeM's bid search for GeM
+   bids, otherwise the state's e-procurement portal (or the central portal) */
+const PORTALS = {
+  "Andhra Pradesh": "tender.apeprocurement.gov.in",
+  "Arunachal Pradesh": "arunachaltenders.gov.in",
+  "Assam": "assamtenders.gov.in",
+  "Bihar": "eproc2.bihar.gov.in",
+  "Chandigarh": "etenders.chd.nic.in",
+  "Chhattisgarh": "eproc.cgstate.gov.in",
+  "Dadra And Nagar Haveli And Daman And Diu": "ddtenders.gov.in",
+  "Delhi": "govtprocurement.delhi.gov.in",
+  "Goa": "eprocure.goa.gov.in",
+  "Gujarat": "www.nprocure.com",
+  "Haryana": "etenders.hry.nic.in",
+  "Himachal Pradesh": "hptenders.gov.in",
+  "Jammu And Kashmir": "jktenders.gov.in",
+  "Jharkhand": "jharkhandtenders.gov.in",
+  "Karnataka": "kppp.karnataka.gov.in",
+  "Kerala": "etenders.kerala.gov.in",
+  "Ladakh": "tenders.ladakh.gov.in",
+  "Lakshadweep": "tendersutl.gov.in",
+  "Madhya Pradesh": "mptenders.gov.in",
+  "Maharashtra": "mahatenders.gov.in",
+  "Manipur": "manipurtenders.gov.in",
+  "Meghalaya": "meghalayatenders.gov.in",
+  "Mizoram": "mizoramtenders.gov.in",
+  "Nagaland": "nagalandtenders.gov.in",
+  "Odisha": "tendersodisha.gov.in",
+  "Puducherry": "pudutenders.gov.in",
+  "Punjab": "eproc.punjab.gov.in",
+  "Rajasthan": "eproc.rajasthan.gov.in",
+  "Sikkim": "sikkimtender.gov.in",
+  "Tamil Nadu": "tntenders.gov.in",
+  "Telangana": "tender.telangana.gov.in",
+  "Tripura": "tripuratenders.gov.in",
+  "Uttar Pradesh": "etender.up.nic.in",
+  "Uttarakhand": "uktenders.gov.in",
+  "West Bengal": "wbtenders.gov.in"
+};
+const GEM_SEARCH = "https://bidplus.gem.gov.in/all-bids";
+const officialRef = t => t.official_ref || (isCPPP(t) ? t.ref_no : "");
+const isGeMBid = t => /^GEM\/\d{4}\//i.test(officialRef(t)) || t.portal === "GeM";
+function portalFor(t) {
+  if (t.state && PORTALS[t.state]) return { name: `${t.state} portal`, url: `https://${PORTALS[t.state]}/` };
+  return { name: "CPPP", url: "https://eprocure.gov.in/eprocure/app" };
+}
+function docsBlock(t) {
+  const ref = officialRef(t);
+  if (isGeMBid(t)) return `<div class="getdocs"><div class="lbl">Get the documents</div>
+    <div class="refno">${ref ? `<span>GeM bid</span>${esc(ref)}` : `<span>GeM bid number not read yet; it appears after the next scan</span>`}</div>
+    <div class="row2">${ref ? `<button class="btn sm" type="button" data-act="copy-id" data-ref="${esc(ref)}" data-what="Bid number"><svg class="i"><use href="#i-copy"/></svg>Copy bid number</button>` : ""}
+      <a class="btn sm" href="${GEM_SEARCH}" target="_blank" rel="noopener"><svg class="i"><use href="#i-search"/></svg>Open GeM bid search <svg class="i"><use href="#i-ext"/></svg></a></div>
+    <p>Paste the bid number into GeM's search to open the bid and download its documents, free and without logging in.</p></div>`;
+  const portal = portalFor(t), buyerName = tidy(t.authority);
+  const q = ref ? `"${ref}" ${buyerName}` : `${title(t)} ${buyerName} tender`;
+  return `<div class="getdocs"><div class="lbl">Get the documents</div>
+    <div class="refno">${ref ? `<span>Reference</span>${esc(ref)}` : `<span>Official reference not read yet; it appears after the next scan</span>`}</div>
+    <div class="row2">${ref ? `<button class="btn sm" type="button" data-act="copy-id" data-ref="${esc(ref)}" data-what="Reference"><svg class="i"><use href="#i-copy"/></svg>Copy reference</button>` : ""}
+      <a class="btn sm" href="${esc(portal.url)}" target="_blank" rel="noopener">Find on ${esc(portal.name)} <svg class="i"><use href="#i-ext"/></svg></a>
+      <a class="btn sm" href="https://www.google.com/search?q=${encodeURIComponent(q.trim())}" target="_blank" rel="noopener"><svg class="i"><use href="#i-search"/></svg>Search the web <svg class="i"><use href="#i-ext"/></svg></a></div>
+    <p>Search for the reference on the portal (it may ask you to solve a captcha), or on the web: buyers often post the same documents on their own website.</p></div>`;
+}
 function openTender(id, push = true, keepScroll = false) {
   const t = tenders.find(x => x.id === id); if (!t) return;
   if (!navList.includes(id)) navList = currentList().map(x => x.id);
+  if (!navList.includes(id)) navList = [id];          // opened from a link to a tender outside the current list
   const fresh = openId !== id; openId = id;
   const n = daysLeft(t.deadline), tr = track(id), pos = navList.indexOf(id), u = urgency(n);
   const sheet = $("#sheet"), body = $("#sheet-body"), top = keepScroll ? body.scrollTop : 0;
@@ -1325,6 +1395,7 @@ function openTender(id, push = true, keepScroll = false) {
       ${fact("Published", esc(fmtDate(t.published)))}
       ${fact("Source", esc(sourceOf(t)), t.ref_no ? `${isCPPP(t) ? (isGeM(t) ? "Bid" : "Tender ID") : "TDR"} ${esc(t.ref_no)}` : "")}
     </dl>
+    ${docsBlock(t)}
     <div class="ai"><div class="ai-in">
       <div class="ai-h"><svg class="i"><use href="#i-spark"/></svg>AI assessment</div>
       ${t.score != null ? `${t.fit ? `<p><b>Fit.</b> ${esc(t.fit)}</p>` : ""}${t.reason ? `<p><b>Worth pursuing?</b> ${esc(t.reason)}</p>` : ""}${t.eligibility ? `<p><b>Eligibility.</b> ${esc(t.eligibility)}</p>` : ""}
@@ -1420,7 +1491,7 @@ function closePalette() { $("#pal-q").blur(); $("#palette").classList.remove("op
 function hl(s, q) { s = esc(s); if (!q) return s; const i = s.toLowerCase().indexOf(esc(q).toLowerCase()); return i < 0 ? s : s.slice(0, i) + "<mark>" + s.slice(i, i + esc(q).length) + "</mark>" + s.slice(i + esc(q).length); }
 function renderPalette() {
   const q = $("#pal-q").value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
-  const hit = t => { const h = [t.headline, t.title, t.authority, t.location, t.ref_no, t.category, sourceOf(t)].join(" ").toLowerCase(); return words.every(w => h.includes(w)); };
+  const hit = t => { const h = [t.headline, t.title, t.authority, t.location, t.ref_no, t.official_ref, t.category, sourceOf(t)].join(" ").toLowerCase(); return words.every(w => h.includes(w)); };
   const ts = (q ? tenders.filter(t => !isFiltered(t) && hit(t)) : recommended().sort(byDeadline))
     .sort((a, b) => (isRecommended(b) - isRecommended(a)) || (b.score ?? 0) - (a.score ?? 0)).slice(0, q ? 12 : 6);
   const cmds = COMMANDS.filter(c => !q || words.every(w => c.label.toLowerCase().includes(w)));
@@ -1446,7 +1517,7 @@ function exportCSV() {
   const cols = [["Title", title], ["Original title", t => t.title], ["Buyer", t => tidy(t.authority)], ["Location", t => tidy(t.location)], ["State", t => t.state],
     ["Category", t => t.category], ["Fit", t => t.score ?? ""], ["Recommendation", t => t.recommendation], ["Eligibility", t => t.eligibility || ""], ["Deadline", t => t.deadline],
     ["Published", t => t.published], ["Value (INR)", t => t.value_inr ?? ""], ["EMD (INR)", t => t.emd_inr ?? ""], ["Source", sourceOf],
-    ["Status", t => track(t.id).status ? statusLabel(track(t.id).status) : ""], ["Notes", t => track(t.id).notes || ""], ["Reference", t => t.ref_no], ["Link", t => t.url]];
+    ["Status", t => track(t.id).status ? statusLabel(track(t.id).status) : ""], ["Notes", t => track(t.id).notes || ""], ["Official reference", officialRef], ["Reference", t => t.ref_no], ["Link", t => t.url]];
   const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
   const rows = sorted(filtered()).map(t => cols.map(([, f]) => cell(f(t))).join(","));
   download(`tenders-${TODAY}.csv`, "﻿" + [cols.map(([h]) => cell(h)).join(","), ...rows].join("\r\n"), "text/csv");
