@@ -24,7 +24,7 @@ import urllib.robotparser
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from config import CRAWL_BUDGET_MIN, MAX_DETAIL_PAGES, REVERIFY_HOURS
+from config import CRAWL_BUDGET_MIN, KEEP_CLOSED_DAYS, MAX_DETAIL_PAGES, REVERIFY_HOURS
 from dates import iso_now, today_ist
 from integrity import _hours_since
 from models import Tender, tender_id
@@ -165,13 +165,22 @@ def crawl(store: dict[str, Tender], rejected=frozenset(), full: bool = False,
                if t.source == SOURCE and not t.deadline and t.url
                and (t.id in listed_kw or t.last_seen >= week_ago)
                and ((age := _hours_since(t.verified_at)) is None or age >= 1)]
-    refresh = [(t.url, listed_kw.get(t.id, "")) for t in undated + due]
+    # A tender past its stored closing date is re-read while the site still
+    # lists it (for up to KEEP_CLOSED_DAYS), so an extension is caught: the
+    # fresh read replaces the date, and the publish gate decides as usual.
+    closed_since = (today_ist() - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
+    expired = sorted(
+        (t for t in store.values()
+         if t.source == SOURCE and t.url and t.id in listed_kw and closed_since <= t.deadline < today
+         and ((age := _hours_since(t.verified_at)) is None or age >= REVERIFY_HOURS)),
+        key=lambda t: t.verified_at)
+    refresh = [(t.url, listed_kw.get(t.id, "")) for t in undated + due + expired]
     queue = new + refresh
     if not full:
         queue = queue[:MAX_DETAIL_PAGES]
     budget = (budget_min or CRAWL_BUDGET_MIN) * 60
-    log.info("%d notices listed: %d new, %d due for re-verification, fetching up to %d",
-             len(listed), len(new), len(refresh), len(queue))
+    log.info("%d notices listed: %d new, %d due for re-verification (%d past their closing date "
+             "but still listed), fetching up to %d", len(listed), len(new), len(refresh), len(expired), len(queue))
 
     started = time.monotonic()
     read = 0
