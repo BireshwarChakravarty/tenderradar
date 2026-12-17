@@ -1,0 +1,9 @@
+# TenderRadar: direct Python dependencies (Python 3.11+).
+# requirements.txt is generated from this file with exact versions and
+# checksums. To update, change a version here, then run from the repo root:
+#   uv pip compile scraper/requirements.in --python-version 3.11 \
+#     --python-platform x86_64-unknown-linux-gnu --generate-hashes \
+#     --no-header --annotation-style line -o scraper/requirements.txt
+anthropic==1.17.0
+pydantic==2.14.4
+python-dotenv==1.2.4
