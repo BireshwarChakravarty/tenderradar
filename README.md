@@ -128,7 +128,7 @@ from the Actions tab if that happens.
 ## Local development
 
 ```bash
-pip install -r scraper/requirements.txt
+pip install -r scraper/requirements.txt                # exact versions, checksum-verified; update via scraper/requirements.in
 cp .env.example .env                                   # add keys
 python -m unittest discover -s scraper/tests -t scraper
 python scraper/main.py
