@@ -32,6 +32,7 @@ class Tender:
     title:          str                         # as published
     source:         str = "TenderDetail"
     portal:         str = ""                    # "GeM", "CPPP" or "" when not stated
+    official_ref:   str = ""                    # the buyer's own reference or GeM bid number ("GEM/2026/B/8314984")
     authority:      str = ""                    # issuing organisation
     location:       str = ""                    # "Gorakhpur, Uttar Pradesh"
     state:          str = ""                    # "Uttar Pradesh"

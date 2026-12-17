@@ -137,7 +137,7 @@ def merge(store: dict[str, Tender], scraped: list[Tender]) -> dict:
             known.deadline, known.deadline_source = t.deadline, t.deadline_source
             known.verified_at = t.verified_at
             # Other fields: refresh what the page states, keep the rest
-            for f in ("published", "value_inr", "emd_inr", "authority", "location", "state", "portal"):
+            for f in ("published", "value_inr", "emd_inr", "authority", "location", "state", "portal", "official_ref"):
                 v = getattr(t, f)
                 if v not in ("", None):
                     setattr(known, f, v)

@@ -221,7 +221,7 @@ def tender_id(key: str) -> str:
 def to_tender(r: Row, now: str, feed: Feed | None = None) -> Tender:
     feed = feed or FEEDS["cppp"]
     return Tender(
-        id=tender_id(r.key), ref_no=r.tender_id, url=feed.lookup, title=r.title,
+        id=tender_id(r.key), ref_no=r.tender_id, official_ref=r.tender_id, url=feed.lookup, title=r.title,
         source=SOURCE, portal=feed.portal, authority=r.organisation,
         category=categorise(r.title), published=r.published[:10], deadline=r.closing[:10],
         deadline_source="stated", first_seen=now, last_seen=now, verified_at=now,
