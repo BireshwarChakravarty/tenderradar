@@ -1,14 +1,14 @@
 {
  "meta": {
   "schema": 2,
-  "last_updated": "2026-12-24T01:08:15Z",
+  "last_updated": "2026-12-24T03:33:39Z",
   "total": 21,
   "open": 21,
   "min_score": 6.0,
   "oldest_check": "2026-12-23T17:54:05Z",
   "held_back": 633,
   "last_run": {
-   "started": "2026-12-24T00:46:44Z",
+   "started": "2026-12-24T03:11:52Z",
    "ok": true,
    "source_errors": [
     "CPPP tenders: CPPP could not be read: HTTP Error 404: Not Found",
@@ -26,7 +26,7 @@
    "unparsed": 0,
    "backlog": 0,
    "pruned": 0,
-   "finished": "2026-12-24T01:08:15Z"
+   "finished": "2026-12-24T03:33:39Z"
   }
  },
  "tenders": [
