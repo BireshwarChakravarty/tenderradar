@@ -1,14 +1,14 @@
 {
  "meta": {
   "schema": 2,
-  "last_updated": "2026-12-23T23:13:01Z",
+  "last_updated": "2026-12-24T01:08:15Z",
   "total": 21,
   "open": 21,
   "min_score": 6.0,
   "oldest_check": "2026-12-23T17:54:05Z",
   "held_back": 633,
   "last_run": {
-   "started": "2026-12-23T22:51:05Z",
+   "started": "2026-12-24T00:46:44Z",
    "ok": true,
    "source_errors": [
     "CPPP tenders: CPPP could not be read: HTTP Error 404: Not Found",
@@ -16,17 +16,17 @@
    ],
    "error": "CPPP tenders: CPPP could not be read: HTTP Error 404: Not Found | GeM bids: CPPP could not be read: HTTP Error 404: Not Found",
    "listed": 0,
-   "pages": 228,
+   "pages": 222,
    "rows": 0,
    "new": 0,
-   "updated": 212,
+   "updated": 206,
    "excluded": 0,
    "duplicates": 0,
    "closed_on_arrival": 0,
    "unparsed": 0,
    "backlog": 0,
-   "pruned": 6,
-   "finished": "2026-12-23T23:13:01Z"
+   "pruned": 0,
+   "finished": "2026-12-24T01:08:15Z"
   }
  },
  "tenders": [
