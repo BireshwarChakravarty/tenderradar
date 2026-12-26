@@ -140,8 +140,23 @@ def _labelled_date(text: str, label: re.Pattern) -> date | None:
 # box "BID SUBMISSION 15 Jun 2019" and most a summary "LAST DATE 15-06-2019";
 # other labels (including corrigendum tables, whose first date is the
 # corrigendum's own date) are only a fallback.
-_HEADER_DEADLINE = re.compile(r"\bBid\s+Submission\b(?!\s+(?:Start|Opening|Open)\b)", re.I)
+_HEADER_DEADLINE = re.compile(r"\bBid\s+Submission\b(?!\s+(?:Start|Opening|Open|Deadline)\b)", re.I)
 _LAST_DATE = re.compile(r"\bLast\s+Date\b", re.I)
+# Since December 2026 the "Tender Timeline" puts the date BEFORE its label:
+#   "Jan 06, 2027 / 17:00 IST / Bid Submission Deadline / <note> / Upcoming · 11 days"
+# and some pages show only this (the header box reads "Bid Submission / Ref Document").
+_TIMELINE_DEADLINE = re.compile(
+    r"^[ \t]*([A-Za-z]{3,9}\.?[ \t]+\d{1,2},?[ \t]+\d{4}|\d{1,2}[ \t-]+[A-Za-z]{3,9}[ \t,-]+\d{4})[ \t]*\n"
+    r"(?:[ \t]*\d{1,2}:\d{2}[^\n]{0,12}\n)?"
+    r"[ \t]*(?:Bid\s+Submission\s+(?:Deadline|End(?:\s+Date)?|Closing(?:\s+Date)?)|Submission\s+Deadline"
+    r"|Last\s+Date(?:\s+(?:of|for)\s+(?:Bid\s+)?Submission)?)(?:[ \t]*\([^)\n]{0,30}\))?[ \t]*$",
+    re.I | re.M)
+# A countdown counts only where it belongs to this tender: beside its "TDR #<id>"
+# (header "Closing in 13 days / TDR #57185957", old layout "TDR : 551 / Tender
+# Notice / 3 Days Left"). On 23 Dec 2026 pages carried a countdown that was not
+# the tender's, and every tender read that day got the same false closing date.
+_TDR = re.compile(r"\bTDR\s*[#:]\s*\d{5,}", re.I)
+_COUNTDOWN_NEAR_TDR = 60
 
 
 def _stated_date(text: str, label: re.Pattern, today: date) -> date | None:
@@ -153,29 +168,47 @@ def _stated_date(text: str, label: re.Pattern, today: date) -> date | None:
     return None
 
 
+def _timeline_date(text: str, today: date) -> date | None:
+    """Latest "Bid Submission Deadline" in the Tender Timeline (an extension is listed after the original)."""
+    found = [d for m in _TIMELINE_DEADLINE.finditer(text)
+             if (d := parse_date(m.group(1))) and date(2000, 1, 1) <= d <= today + timedelta(days=2 * 365)]
+    return max(found) if found else None
+
+
+def _countdown(text: str, today: date) -> date | None:
+    """The tender's own countdown ("Closing in N days" beside its TDR number), or None."""
+    tdrs = [m.start() for m in _TDR.finditer(text)]
+    for m in _COUNTDOWN.finditer(text):
+        if not any(abs(m.start() - t) <= _COUNTDOWN_NEAR_TDR for t in tdrs):
+            continue
+        n_in, is_today, is_tomorrow, n_left, last_day = m.groups()
+        days = int(n_in or n_left) if (n_in or n_left) else (1 if is_tomorrow else 0)
+        return today + timedelta(days=days)
+    return None
+
+
 def parse_dates(text: str, today: date | None = None) -> dict:
     """
     {"deadline", "published", "closed"}: deadline/published are "YYYY-MM-DD" or "".
 
-    The date the page states wins. A countdown ("Closing in 13 days") is only
-    used when the page states no date, or when the stated date is past but the
-    countdown says the tender is still open (an extension the summary missed).
-    TenderDetail shows "Closing in 0 days" for every expired tender, however
-    old, so a zero countdown never makes a tender look open: without a stated
-    date it leaves the deadline unknown.
+    The date the page states wins: the header box, then the Tender Timeline,
+    then "LAST DATE", then other labels. A countdown ("Closing in 13 days") is
+    only used when the page states no date, or when the stated date is past but
+    the countdown says the tender is still open (an extension the summary
+    missed); either way the source is "countdown", which the publish gate
+    holds back, because a countdown is not a date anyone stated. Only the
+    tender's own countdown, beside its TDR number, is read. TenderDetail shows
+    "Closing in 0 days" for every expired tender, however old, so a zero
+    countdown never makes a tender look open.
     """
     today = today or today_ist()
     stated = (_stated_date(text, _HEADER_DEADLINE, today)
+              or _timeline_date(text, today)
               or _stated_date(text, _LAST_DATE, today)
               or _labelled_date(text, _DEADLINE_LABEL))
     published = _labelled_date(text, _PUBLISHED_LABEL)
 
-    countdown = None
-    m = _COUNTDOWN.search(text)
-    if m:
-        n_in, is_today, is_tomorrow, n_left, last_day = m.groups()
-        days = int(n_in or n_left) if (n_in or n_left) else (1 if is_tomorrow else 0)
-        countdown = today + timedelta(days=days)
+    countdown = _countdown(text, today)
     live = countdown is not None and countdown > today   # at least a day left
 
     if stated and (stated >= today or not live):

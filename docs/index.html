@@ -459,6 +459,7 @@ td.c-qa .qa:has([aria-pressed="true"]) { opacity: 1; }
 .countdown .bar i { display: block; height: 100%; border-radius: inherit; background: var(--good); transition: width 1s var(--ease); }
 .countdown.soon .bar i { background: var(--warn); } .countdown.urgent .bar i { background: var(--bad); }
 .countdown.urgent { border-color: color-mix(in srgb, var(--bad) 35%, transparent); background: var(--bad-soft); }
+.countdown + .note { font-size: 12px; color: var(--text-3); margin: -4px 2px 14px; line-height: 1.45; }
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 20px; }
 .fact { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--r); padding: 12px 14px; min-width: 0; }
 .fact dt { font-size: 12px; color: var(--text-3); }
@@ -1393,7 +1394,8 @@ function openTender(id, push = true, keepScroll = false) {
   const idx = Math.max(0, STATUSES.findIndex(s => s.id === (tr.status || "")));
   body.innerHTML = `<div class="${fresh ? "stag" : ""}">
     ${t.deadline ? `<div class="countdown ${u}"><div><div class="big">${n === 0 ? "Today" : n}</div><div class="lbl2">${n === 0 ? "closes today" : n === 1 ? "day left" : "days left"}</div></div>
-      <div class="bar"><i style="width:${Math.max(3, 100 - Math.min(n, 30) / 30 * 100)}%"></i></div><div style="text-align:right"><div style="font-weight:600">${esc(fmtDay(t.deadline))}</div><div class="lbl2">Bid deadline</div></div></div>` : ""}
+      <div class="bar"><i style="width:${Math.max(3, 100 - Math.min(n, 30) / 30 * 100)}%"></i></div><div style="text-align:right"><div style="font-weight:600">${esc(fmtDay(t.deadline))}</div><div class="lbl2">Bid deadline</div></div></div>
+    <p class="note">Closing date as listed by ${esc(sourceOf(t))}. Confirm it on the buyer's portal or in the tender document before planning a submission.</p>` : ""}
     <dl class="facts">
       ${fact("Estimated value", esc(fmtINR(t.value_inr)))}
       ${fact("EMD", esc(fmtINR(t.emd_inr)))}

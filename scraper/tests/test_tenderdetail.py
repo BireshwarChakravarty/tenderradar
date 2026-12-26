@@ -54,6 +54,16 @@ class CollectorTests(unittest.TestCase):
         self.assertTrue(any(c.args[0] == url for c in f.call_args_list))
         self.assertEqual([(t.id, t.deadline) for t in res.tenders], [("td-58341523", "2026-12-08")])
 
+    def test_listings_with_no_notices_stop_the_run_before_any_reread(self):
+        from models import Tender
+        url = "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58341523/c209d95d216462c9a0c08778b7335c97"
+        due = Tender(id="td-58341523", ref_no="58341523", url=url, title="PR agency", source="TenderDetail",
+                     deadline="2026-12-08", deadline_source="stated", verified_at="2026-11-28T10:00:00Z")
+        with mock.patch("tenderdetail.fetch", side_effect=site(listing="<html><body>No results</body></html>")) as f:
+            with self.assertRaises(tenderdetail.LayoutChanged):
+                tenderdetail.crawl({due.id: due}, {})
+        self.assertFalse(any("/TenderNotice/" in c.args[0] for c in f.call_args_list))
+
     def test_rejected_notices_are_not_fetched(self):
         with mock.patch("tenderdetail.fetch", side_effect=site()) as f:
             res = tenderdetail.crawl({}, {"td-58341523": "2026-11-29"})

@@ -142,6 +142,16 @@ def crawl(store: dict[str, Tender], rejected=frozenset(), full: bool = False,
     if res.blocked and not listed:
         raise SourceBlocked(f"TenderDetail refused {res.blocked} of {res.pages} listing pages "
                             "(bot check or HTTP 403/429), so nothing could be read.")
+    loaded = res.pages - res.blocked
+    if not listed and loaded >= 3:
+        # Every keyword normally lists hundreds of notices. Listing pages that load
+        # but list none mean the site is serving something unusual (it did on 23 Dec
+        # 2026, and detail pages read then gave false closing dates), so nothing is
+        # re-read: tenders keep their last verified dates until those are 36h old.
+        raise LayoutChanged(
+            f"{loaded} TenderDetail listing pages loaded but listed no notices, so no "
+            "pages were re-read this run. If this repeats, update the patterns in "
+            "scraper/tenderdetail.py and scraper/page_parser.py.")
     res.listed_ids = {tender_id(ref_from_url(u)) for u in listed}
     res.seen_rows = len(listed)
 

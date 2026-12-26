@@ -109,6 +109,39 @@ PUBLISH DATE
 """
 
 
+# Real page, Dec 2026: no date in the header box ("Bid Submission / Ref Document"),
+# no countdown, the closing date only in the Tender Timeline, date before label.
+TIMELINE_ONLY_DEC_2026 = """Home
+Indian Tenders
+Tender #59201156
+Health and Family Welfare
+Government Departments
+TDR #59201156
+Tender For Maintenance, Up Gradation, Hosting And Technical Support Of The Official Website Of Jkmcl
+Issued by Government Departments · Jammu, Jammu And Kashmir
+Tender Value
+Ref. Documents
+Bid Submission
+Ref Document
+EMD
+Ref. Documents
+Tender Type
+Offline
+Tender Timeline
+Dec 22, 2026
+11:30 IST
+Tender Published
+Tender notice published.
+Completed
+Jan 06, 2027
+17:00 IST
+Bid Submission Deadline
+Offline submission at the designated office.
+Upcoming · 11 days
+Tender Documents
+"""
+
+
 class DateTests(unittest.TestCase):
     def test_formats_are_day_first(self):
         self.assertEqual(parse_date("15-10-2026"), date(2026, 10, 15))
@@ -183,6 +216,40 @@ class PageParserTests(unittest.TestCase):
         self.assertEqual(p["deadline"], "2026-10-12")
         self.assertEqual(p["published"], "2026-09-19")
         self.assertFalse(p["closed"])
+
+    def test_timeline_date_when_the_header_has_none(self):
+        p = parse_detail(TIMELINE_ONLY_DEC_2026, date(2026, 12, 26))
+        self.assertEqual((p["deadline"], p["deadline_source"]), ("2027-01-06", "stated"))
+        self.assertFalse(p["closed"])
+
+    def test_timeline_takes_the_latest_deadline(self):
+        extended = TIMELINE_ONLY_DEC_2026.replace(
+            "Tender Documents", "Jan 13, 2027\n17:00 IST\nBid Submission Deadline (Extended)\nCorrigendum 1.\nTender Documents")
+        p = parse_detail(extended, date(2026, 12, 26))
+        self.assertEqual(p["deadline"], "2027-01-13")
+
+    def test_timeline_opening_date_is_not_a_deadline(self):
+        text = TIMELINE_ONLY_DEC_2026.replace("Bid Submission Deadline", "Bid Opening Date")
+        p = parse_detail(text, date(2026, 12, 26))
+        self.assertEqual(p["deadline"], "")
+
+    def test_header_label_does_not_borrow_a_timeline_date(self):
+        # "Bid Submission Deadline" with a short note must not read the next entry's date
+        text = ("TDR #58917375\nTender For Selection Of Agency For Integrated Communication\n"
+                "Tender Timeline\nDec 31, 2026\n17:00 IST\nBid Submission Deadline\nOnline.\n"
+                "Jan 02, 2027\nBid Opening Date\n")
+        p = parse_detail(text, date(2026, 12, 26))
+        self.assertEqual(p["deadline"], "2026-12-31")
+
+    def test_countdown_away_from_the_tender_is_ignored(self):
+        # 23 Dec 2026: a countdown that was not the tender's gave 21 tenders 31 Dec
+        text = NEW_LAYOUT.replace("Closing in 6 days\n", "") + "Year-end plans\nOffer closing in 8 days\n8 Days Left\n"
+        p = parse_detail(text, TODAY)
+        self.assertEqual((p["deadline"], p["deadline_source"]), ("", ""))
+
+    def test_countdown_beside_the_tender_number_is_read_as_countdown(self):
+        p = parse_detail(NEW_LAYOUT, TODAY)
+        self.assertEqual((p["deadline"], p["deadline_source"]), ("2026-10-16", "countdown"))
 
     def test_zero_countdown_without_a_date_is_unknown(self):
         text = NEW_LAYOUT.replace("Closing in 6 days", "Closing in 0 days")
