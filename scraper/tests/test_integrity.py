@@ -39,6 +39,10 @@ class GateTests(unittest.TestCase):
     def test_no_closing_date_is_held(self):
         self.assertIn("no closing date stated", blockers(good(deadline=""), TODAY))
 
+    def test_countdown_only_date_is_held(self):
+        self.assertIn("closing date not stated (countdown only)",
+                      blockers(good(deadline_source="countdown"), TODAY))
+
     def test_pre_2026_notice_is_held(self):
         self.assertIn("published before 2026", blockers(good(published="2025-06-27"), TODAY))
 

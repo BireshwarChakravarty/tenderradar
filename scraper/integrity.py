@@ -7,7 +7,8 @@ website, alerts and digest read. Anything that fails is held back with a
 reason in data/quality.json, never shown.
 
 A tender is published only when:
-  - the source states a closing date, and it is today or later (IST)
+  - the source states a closing date (a countdown alone is not enough), and it
+    is today or later (IST)
   - the closing date is within a year (anything later is a mis-read)
   - it was published in 2026 or later, when the source states a publish date
   - its page was re-read from the source within MAX_VERIFY_AGE_HOURS
@@ -132,6 +133,10 @@ def blockers(t: Tender, today: date) -> list[str]:
         out.append("closed")
     elif dl > today + timedelta(days=MAX_DAYS_AHEAD):
         out.append("closing date more than a year away")
+    if dl and t.deadline_source == "countdown":
+        # "Closing in N days" is not a date anyone stated; on 23 Dec 2026 such a
+        # countdown gave 21 tenders the same false closing date
+        out.append("closing date not stated (countdown only)")
     pub = from_str(t.published)
     if pub and pub < MIN_PUBLISHED:
         out.append("published before 2026")
