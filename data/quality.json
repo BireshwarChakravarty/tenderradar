@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-29T09:59:51Z",
- "published": 116,
- "held_back": 613,
+ "checked_at": "2026-12-29T10:09:03Z",
+ "published": 119,
+ "held_back": 653,
  "held_reasons": {
-  "not relevant (fit under 3)": 83,
-  "not relevant (goods, works or auction)": 371,
+  "not relevant (fit under 3)": 84,
+  "not relevant (goods, works or auction)": 410,
   "closed": 470,
   "not re-verified recently": 420,
   "published before 2026": 1
@@ -12,6 +12,62 @@
  "fields_fixed": 0,
  "ai_text_reset": 0,
  "held": [
+  {
+   "id": "td-58927135",
+   "title": "Tender For One-Year Contract For Performing Dissolved Gas Analysis (Dga), Water Content, Breakdown Voltage, And Other Ph",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58899477",
+   "title": "Tender For Kswmp-Printing And Supply Of 10000 No Multi-Colour Swichithwa Sandesha Brochure To Spread Key Messages As Fin",
+   "deadline": "2027-01-02",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59316731",
+   "title": "Bids Are invited for Testing Service For On-Board /Commissioned Equipment/ Instrument Related To Plant - Residual Life A",
+   "deadline": "2027-01-18",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-59304522",
+   "title": "Short dated tender - Supply Of Designing, supplying and erection of 3D Acrylic letter self illuminated display outfit at",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58312739",
+   "title": "Bids Are invited for Design Installation And Maintenance Of Educational Lab/Centre - Smart Class Lab; As Per Rfp; Buyer ",
+   "deadline": "2027-01-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59151803",
+   "title": "Tender For Establish A Reliable And Scalable Audio Encoding Infrastructure For Delivering Live Audio Streams Of All All ",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-58334969",
+   "title": "Bids Are invited for Design Installation And Maintenance Of Educational Lab/Centre - Ict Lab; As Per Rfp; Buyer - Comput",
+   "deadline": "2027-01-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
   {
    "id": "td-59320022",
    "title": "Tender For Empanelment Of Advertising Agencies For Outdoor Publicity Works (Temporary Hoardings, Standees, Printing And ",
@@ -962,7 +1018,7 @@
    "deadline": "2026-12-24",
    "reasons": [
     "closed",
-    "not re-verified for 120 hours",
+    "not re-verified for 121 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1019,7 +1075,7 @@
    "deadline": "2026-12-21",
    "reasons": [
     "closed",
-    "not re-verified for 195 hours",
+    "not re-verified for 196 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1064,7 +1120,7 @@
    "deadline": "2026-12-24",
    "reasons": [
     "closed",
-    "not re-verified for 120 hours",
+    "not re-verified for 121 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2474,7 +2530,7 @@
    "deadline": "2026-12-10",
    "reasons": [
     "closed",
-    "not re-verified for 468 hours",
+    "not re-verified for 469 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2976,7 +3032,7 @@
    "deadline": "2026-12-25",
    "reasons": [
     "closed",
-    "not re-verified for 96 hours",
+    "not re-verified for 97 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5116,7 +5172,7 @@
    "deadline": "2026-12-21",
    "reasons": [
     "closed",
-    "not re-verified for 195 hours",
+    "not re-verified for 196 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5552,7 +5608,7 @@
    "deadline": "2026-12-22",
    "reasons": [
     "closed",
-    "not re-verified for 154 hours"
+    "not re-verified for 155 hours"
    ]
   },
   {
@@ -5593,59 +5649,323 @@
    ]
   },
   {
-   "id": "td-58334969",
-   "title": "Bids Are invited for Design Installation And Maintenance Of Educational Lab/Centre - Ict Lab; As Per Rfp; Buyer - Comput",
-   "deadline": "2027-01-04",
+   "id": "td-59239219",
+   "title": "Tender For Construction Work Of A Community Center For The Prajapati Community In Falaida",
+   "deadline": "2026-12-29",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-59151803",
-   "title": "Tender For Establish A Reliable And Scalable Audio Encoding Infrastructure For Delivering Live Audio Streams Of All All ",
+   "id": "td-59239538",
+   "title": "Tender For Construction Work Of A Community Center For The Baghel Community In Tirthali",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58961778",
+   "title": "Tender For Contruction Of Community Sanitary Complex For Community At Matiswar Bazar Sitarambati",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58930680",
+   "title": "Bids Are invited for Radar Level Transmitter (Ff) , Radar Level Transmitter (Hart)",
    "deadline": "2027-01-05",
    "reasons": [
-    "not relevant (fit under 3)"
+    "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58312739",
-   "title": "Bids Are invited for Design Installation And Maintenance Of Educational Lab/Centre - Smart Class Lab; As Per Rfp; Buyer ",
+   "id": "td-58952883",
+   "title": "Tender For Contruction Of Community Sanitary Complex For Community At Hemanta Roy Lokomancha Debipur",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59268258",
+   "title": "Tender for Community Toilet Community Sanitary Complex Construction Work R.U.M.V. Bhudiyawas",
+   "deadline": "2026-12-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59304549",
+   "title": "Tender For 1. Boraidih – Community Hall Construction",
+   "deadline": "2027-01-18",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59304510",
+   "title": "Supply Of RADAR LENS CAP",
+   "deadline": "2027-01-08",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59244699",
+   "title": "Tender For Maintenance Work To Existing Toilets (Kundrathur Bus Stand Common Toilet, Manacheri Community Toilet, Moondra",
+   "deadline": "2027-01-19",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59154671",
+   "title": "Tender For Community Toilet At Murmah Community Hall, Ps-6, Under Mirik Panchayat Samiti",
+   "deadline": "2026-12-31",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58542095",
+   "title": "Bids Are Invited For 1 Level Tx,Radar,Monel,2In,300,0-360Mm 2 Guided Wave Radar Level Transmiter,4,300 3 Lev,Tran,Guid,W",
+   "deadline": "2027-01-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59056223",
+   "title": "Tender For Extension Of Facility In Community Building, Repairing Of Stage, Community Building, Plain Cement Concrete Wo",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59259629",
+   "title": "Tender For Painting Of Community Hall Village Panchayat Querim, Installation / Fixing Of Collapsible Doors To Community ",
+   "deadline": "2027-01-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59311767",
+   "title": "Tender For Construction Work Of Community Hall In Village Singar Of Development Block Bamor. Construction Work Of Commun",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59257982",
+   "title": "Tender For Community Vermicomposting (Yahiyapur). :-Community And Institutional Compost Pits (Yahiyapur). :- Individual ",
+   "deadline": "2027-01-01",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-58593642",
+   "title": "Tender For Development Of Dr. Ambedkar Community Ce",
    "deadline": "2027-01-04",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-59304522",
-   "title": "Short dated tender - Supply Of Designing, supplying and erection of 3D Acrylic letter self illuminated display outfit at",
+   "id": "td-59053677",
+   "title": "Bids Are invited for Radar Hardware Integration Testing Facility At Site",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59278509",
+   "title": "Tender For 180/27 - Installing Air Conditioning In The Community Hall",
+   "deadline": "2026-12-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59041125",
+   "title": "Bids Are invited for Customized Integration And Test Setup For Radar Rooftop Operation",
+   "deadline": "2026-12-30",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59291711",
+   "title": "Tender For Construction And Development Of A Community Lawn For Organizing Public And Social Events",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59171752",
+   "title": "Tender For Installation Of Community Drinking Water System Katra Near Mallik",
    "deadline": "2026-12-29",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-59316731",
-   "title": "Bids Are invited for Testing Service For On-Board /Commissioned Equipment/ Instrument Related To Plant - Residual Life A",
-   "deadline": "2027-01-18",
-   "reasons": [
-    "not relevant (fit under 3)"
-   ]
-  },
-  {
-   "id": "td-58899477",
-   "title": "Tender For Kswmp-Printing And Supply Of 10000 No Multi-Colour Swichithwa Sandesha Brochure To Spread Key Messages As Fin",
-   "deadline": "2027-01-02",
+   "id": "td-59160605",
+   "title": "Tender For Development Work Of Muslim Community Center W No. 13 Dhanaula",
+   "deadline": "2026-12-30",
    "reasons": [
     "not relevant (goods, works or auction)"
    ]
   },
   {
-   "id": "td-58927135",
-   "title": "Tender For One-Year Contract For Performing Dissolved Gas Analysis (Dga), Water Content, Breakdown Voltage, And Other Ph",
-   "deadline": "2026-12-29",
+   "id": "td-59313345",
+   "title": "Tender For Construction Work Of Community Building In Village Evoni Of Development Block Gursarai",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59327705",
+   "title": "Tender For Development Work In Community Centre At Eco Home-1 Ward No. 7",
+   "deadline": "2027-01-15",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59313352",
+   "title": "Tender For Construction Work Of Community Building In Village Shahjanhapur Of Development Block Bamour",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59322859",
+   "title": "Tender For Construction Work Of Community Building In Village Chuta Of Moth Development Block",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59322830",
+   "title": "Tender For Construction Work Of Community Building In Village Kakarbai Of Development Block Bamour",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59322858",
+   "title": "Tender For Construction Work Of Community Building In Village Basobai Of Development Block Moth",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59313349",
+   "title": "Tender For Construction Work Of Community Building In Village Singer Of Development Block Bamour",
+   "deadline": "2027-01-05",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59062633",
+   "title": "Tender for Repairing Of Sewing Centre And Development Work Of Community Centre At Porascole West Colliery",
+   "deadline": "2027-01-03",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59320611",
+   "title": "Short dated tender - Bids Are invited for Software Integration And Testing For Synthetic Aperture Radar",
+   "deadline": "2026-12-30",
    "reasons": [
     "not relevant (fit under 3)"
+   ]
+  },
+  {
+   "id": "td-59278143",
+   "title": "Tender For Installing Community Drinking Water Plants (Ro & Water Cooler ) At Mahala Chowk",
+   "deadline": "2027-01-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59278142",
+   "title": "Tender For Installing Community Drinking Water Plants (Ro & Water Cooler ) At Kaberwacha Road",
+   "deadline": "2027-01-04",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59275278",
+   "title": "Tender For Construction & Internal Development Of Community Centre In Sector Mu-2, Greater Noida",
+   "deadline": "2027-01-14",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59332073",
+   "title": "Tender For Site Development For Community Toilet Cum W.C Near Middle School Tarkwari",
+   "deadline": "2027-01-11",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59275186",
+   "title": "Tender For Construction & Internal Development Of Community Centre In Sector Omicron-2, Greater Noida",
+   "deadline": "2027-01-14",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59155357",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Naipur Iv 5 At Naipur Gp Under Patashpur I D",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59154926",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Naipur Xv 17 At Naipur Gp Under Patashpur I ",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59154887",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Gopalpur Vi 7 At Gopalpur Gp Under Patashpur",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
+  {
+   "id": "td-59154932",
+   "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Gokulpur Xv 17 At Gokulpur Gp Under Patashpu",
+   "deadline": "2026-12-29",
+   "reasons": [
+    "not relevant (goods, works or auction)"
    ]
   }
  ],
