@@ -1,17 +1,25 @@
 {
- "checked_at": "2027-01-01T10:17:06Z",
+ "checked_at": "2027-01-01T10:19:16Z",
  "published": 110,
  "held_back": 658,
  "held_reasons": {
-  "not relevant (fit under 3)": 82,
   "not relevant (goods, works or auction)": 396,
-  "closed": 512,
-  "not re-verified recently": 485,
+  "not relevant (fit under 3)": 82,
+  "closed": 511,
+  "not re-verified recently": 484,
   "published before 2026": 1
  },
  "fields_fixed": 0,
  "ai_text_reset": 0,
  "held": [
+  {
+   "id": "td-59396943",
+   "title": "Bids Are invited for Divers Underwater Communication System Ducs Yd 1280 - Ducs , Wireless Underwater Communication Syst",
+   "deadline": "2027-01-21",
+   "reasons": [
+    "not relevant (goods, works or auction)"
+   ]
+  },
   {
    "id": "td-59390822",
    "title": "Tender For Expression Of Interest For Development Of Analog And Mixed Signal Asic For Spacecraft Avionics Expression Of ",
@@ -648,7 +656,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 54 hours"
+    "not re-verified for 55 hours"
    ]
   },
   {
@@ -714,10 +722,8 @@
   {
    "id": "td-59155144",
    "title": "Tender For Supply Rate Of Different Type Of Materials Of Vb-Ram G Works For Naipur Xiv 16 At Naipur Gp Under Patashpur I",
-   "deadline": "2026-12-29",
+   "deadline": "2027-01-05",
    "reasons": [
-    "closed",
-    "not re-verified for 64 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -784,7 +790,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -793,7 +799,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -828,7 +834,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -1029,7 +1035,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours",
+    "not re-verified for 40 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -1201,7 +1207,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -2676,7 +2682,7 @@
    "deadline": "2026-12-23",
    "reasons": [
     "closed",
-    "not re-verified for 184 hours",
+    "not re-verified for 185 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -2818,7 +2824,7 @@
    "deadline": "2026-12-23",
    "reasons": [
     "closed",
-    "not re-verified for 184 hours"
+    "not re-verified for 185 hours"
    ]
   },
   {
@@ -2934,7 +2940,7 @@
    "deadline": "2026-12-14",
    "reasons": [
     "closed",
-    "not re-verified for 442 hours"
+    "not re-verified for 443 hours"
    ]
   },
   {
@@ -3050,7 +3056,7 @@
    "deadline": "2026-12-24",
    "reasons": [
     "closed",
-    "not re-verified for 184 hours",
+    "not re-verified for 185 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -3069,7 +3075,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -3133,7 +3139,7 @@
    "deadline": "2026-12-14",
    "reasons": [
     "closed",
-    "not re-verified for 442 hours"
+    "not re-verified for 443 hours"
    ]
   },
   {
@@ -3270,7 +3276,7 @@
    "deadline": "2026-12-15",
    "reasons": [
     "closed",
-    "not re-verified for 412 hours",
+    "not re-verified for 413 hours",
     "not relevant (fit under 3)"
    ]
   },
@@ -3437,7 +3443,7 @@
    "deadline": "2026-12-14",
    "reasons": [
     "closed",
-    "not re-verified for 442 hours",
+    "not re-verified for 443 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -3663,7 +3669,7 @@
    "deadline": "2026-12-15",
    "reasons": [
     "closed",
-    "not re-verified for 412 hours",
+    "not re-verified for 413 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -3812,7 +3818,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours",
+    "not re-verified for 40 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -4290,7 +4296,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours",
+    "not re-verified for 40 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -4592,7 +4598,7 @@
    "deadline": "2026-12-12",
    "reasons": [
     "closed",
-    "not re-verified for 486 hours",
+    "not re-verified for 487 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -4689,7 +4695,7 @@
    "deadline": "2026-12-12",
    "reasons": [
     "closed",
-    "not re-verified for 486 hours",
+    "not re-verified for 487 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5079,7 +5085,7 @@
    "deadline": "2026-12-15",
    "reasons": [
     "closed",
-    "not re-verified for 412 hours",
+    "not re-verified for 413 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5572,7 +5578,7 @@
    "deadline": "2026-12-12",
    "reasons": [
     "closed",
-    "not re-verified for 486 hours",
+    "not re-verified for 487 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5662,7 +5668,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours"
+    "not re-verified for 40 hours"
    ]
   },
   {
@@ -5711,7 +5717,7 @@
    "deadline": "2026-12-30",
    "reasons": [
     "closed",
-    "not re-verified for 39 hours",
+    "not re-verified for 40 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -5809,7 +5815,7 @@
    "deadline": "2026-12-12",
    "reasons": [
     "closed",
-    "not re-verified for 486 hours",
+    "not re-verified for 487 hours",
     "not relevant (goods, works or auction)"
    ]
   },
@@ -6084,14 +6090,6 @@
    "reasons": [
     "closed",
     "not re-verified for 710 hours"
-   ]
-  },
-  {
-   "id": "td-59396943",
-   "title": "Bids Are invited for Divers Underwater Communication System Ducs Yd 1280 - Ducs , Wireless Underwater Communication Syst",
-   "deadline": "2027-01-21",
-   "reasons": [
-    "not relevant (goods, works or auction)"
    ]
   }
  ],
